@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Countdown to Chaos!</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#2a0a6b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Countdown">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="stylesheet" href="style.css?v=25">
+</head>
+<body class="phase-1">
+<div id="bg"></div>
+<div id="shade"></div>
+<canvas id="fx"></canvas>
+<div id="balloons" aria-hidden="true"></div>
+<div id="lights" aria-hidden="true"></div>
+
+<main id="stage">
+  <header class="top">
+    <div class="logo" id="logoText">🎆 Countdown to Chaos! 🎆</div>
+    <div class="chips">
+      <button id="warnSound" class="chip warn" hidden></button>
+      <span id="warnWake" class="chip warn" hidden>💡 Bildschirm kann dunkel werden</span>
+      <span id="clock" class="chip">--:--:--</span>
+      <button id="btnSettings" class="chip gear" aria-label="Einstellungen">⚙️</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div id="evTitle" class="ev-title">&nbsp;</div>
+    <div id="countdown" class="countdown">00:00:00</div>
+    <div id="celebrate" class="celebrate"></div>
+    <div id="finale" class="finale">
+      <div class="fin-big" id="finBig">🎊 FROHES NEUES JAHR! 🎊</div>
+      <div class="fin-small" id="finSmall">Die Party war ein riesiger Knaller – danke fürs Mitfeiern! 🥳</div>
+    </div>
+  </section>
+
+  <section class="track-wrap" id="trackWrap">
+    <div class="track">
+      <div class="lane">
+        <div class="rail"><div class="done" id="done"></div></div>
+        <div class="stations" id="stations"></div>
+        <div class="rocket" id="rocket"><span>🚀</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="next-up" id="nextUp"></footer>
+</main>
+
+<div id="rotate"><div>📱↔️<br>Bitte das iPad quer halten!</div></div>
+
+<div id="startOverlay" class="overlay">
+  <div class="start-box">
+    <h1 id="startTitle">Countdown to Chaos!</h1>
+    <p>Fröhliche Silvesterparty mit Raketen, Konfetti und Feuerwerk!</p>
+    <button id="btnStart" class="mega">🎉 PARTY STARTEN!</button>
+    <button id="btnStartMute" class="link">Ohne Ton starten</button>
+    <p class="small">Tipp: In den iPad-Einstellungen die Auto-Sperre auf „Nie“ stellen und den Ton-Schalter prüfen.</p>
+  </div>
+</div>
+
+<div id="demoBar" hidden>
+  <span id="demoLabel">🎭 DEMO</span>
+  <button id="btnDemoEnd" class="btn">⏹ Demo beenden</button>
+</div>
+
+<div id="settings" class="modal" hidden>
+  <div class="panel">
+    <div class="panel-head">
+      <h2>⚙️ Einstellungen</h2>
+      <button id="btnCloseSettings" class="btn big">✖ Schließen</button>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <h3>📅 Veranstaltung</h3>
+        <label class="row-l"><input type="checkbox" id="setDateAuto"> Immer heutiges Datum verwenden</label>
+        <label>Veranstaltungsdatum<input type="date" id="setDate"></label>
+        <label>Veranstaltungsbeginn<input type="time" id="setStart"></label>
+        <p class="hint">Ereignisse von 00:00 bis 05:59 Uhr gehören zum folgenden Tag. Bis 05:59 Uhr gilt noch das Datum des Vortags.</p>
+      </section>
+
+      <section class="card">
+        <h3>🎨 Titel &amp; Symbole</h3>
+        <label class="row-l"><input type="checkbox" id="setShowTitle"> Titel oben anzeigen</label>
+        <label>Titel<input type="text" id="setTitle" maxlength="40"></label>
+        <label>Symbol links<input type="text" id="setIconL" maxlength="8"></label>
+        <label>Symbol rechts<input type="text" id="setIconR" maxlength="8"></label>
+        <p class="hint">Der Titel erscheint oben und auf dem Startbildschirm.</p>
+        <label>Abschlussbildschirm: Haupttext<input type="text" id="setFinBig" maxlength="60"></label>
+        <label>Abschlussbildschirm: Nebentext<input type="text" id="setFinSmall" maxlength="120"></label>
+      </section>
+
+      <section class="card">
+        <h3>🔊 Ton &amp; Anzeige</h3>
+        <label class="row-l"><input type="checkbox" id="setSound"> Ton aktiv</label>
+        <label>Lautstärke<input type="range" id="setVol" min="0" max="1" step="0.05"></label>
+<label>Klangstil<select id="setStyle"></select></label>
+        <p class="hint">Soundeffekte anhören (im gewählten Klangstil):</p>
+        <div class="demo-grid">
+          <button class="btn" data-fx="fanfare">🎺 Fanfare</button>
+          <button class="btn" data-fx="bang">💥 Knall</button>
+          <button class="btn" data-fx="pop">🎈 Ballon</button>
+          <button class="btn" data-fx="chime">🔔 Startklang</button>
+        </div>
+        <button id="btnTestSound" class="btn">▶️ Alle nacheinander anhören</button>
+        <label class="row-l"><input type="checkbox" id="setShowNext"> Nächstes Ereignis (Uhrzeit und Name) anzeigen</label>
+        <label class="row-l"><input type="checkbox" id="setShowUpcoming"> „Danach:“-Vorschau unten anzeigen</label>
+        <label class="row-l"><input type="checkbox" id="setReduced"> Animationen reduzieren</label>
+        <p class="hint" id="wakeStatus"></p>
+      </section>
+
+      <section class="card">
+        <h3>🎅 Easteregg</h3>
+        <label class="row-l"><input type="checkbox" id="setEgg"> Easteregg aktiv</label>
+        <label>Jingle-Sound beim Antippen<select id="setJingle"></select></label>
+        <label>Ballons bis zum Weihnachtsmann (1–50)<input type="number" id="setEggCount" min="1" max="50" step="1" inputmode="numeric"></label>
+        <label>Flugdauer in Sekunden (2–60)<input type="number" id="setEggSecs" min="2" max="60" step="1" inputmode="numeric"></label>
+        <button id="btnEggTest" class="btn">🎅 Jetzt ausprobieren</button>
+      </section>
+
+      <section class="card wide">
+        <h3>🗓️ Ereignisse</h3>
+        <div id="evList"></div>
+        <div class="add-row">
+          <input type="time" id="newTime" value="21:00">
+          <input type="text" id="newIcon" class="ev-icon" value="⭐" maxlength="8" title="Symbol auf der Zeitleiste">
+          <input type="text" id="newTitle" maxlength="80" placeholder="Titel des neuen Ereignisses">
+          <button id="btnAdd" class="btn">➕ Hinzufügen</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>🎭 Demo-Modus</h3>
+        <p class="hint">Läuft in Echtzeit ab der gewählten Uhrzeit, ohne echte Ereignisse oder Einstellungen zu verändern. Die Rakete lässt sich verschieben.</p>
+        <div class="demo-grid">
+          <button class="btn" data-demo="1">Vor 20:00</button>
+          <button class="btn" data-demo="2">20:00 Uhr</button>
+          <button class="btn" data-demo="3">21:00 Uhr</button>
+          <button class="btn" data-demo="4">22:00 Uhr</button>
+          <button class="btn" data-demo="5">23:00 Uhr</button>
+          <button class="btn" data-demo="6">23:55 Uhr</button>
+          <button class="btn hot" data-demo="mid">🎆 Mitternachtsfeuerwerk</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>📦 Sichern &amp; Offline</h3>
+        <p class="hint" id="appVersion"></p>
+        <p id="offlineStatus" class="status">Prüfe…</p>
+        <button id="btnOfflineCheck" class="btn">🔄 Offline-Prüfung</button>
+        <div class="btn-row">
+          <button id="btnExport" class="btn">⬇️ Exportieren</button>
+          <button id="btnImport" class="btn">⬆️ Importieren</button>
+          <label class="btn file">📂 Datei wählen<input type="file" id="fileImport" accept=".json,application/json" hidden></label>
+        </div>
+        <textarea id="jsonBox" rows="4" spellcheck="false" placeholder="Hier erscheint der Export. Zum Importieren JSON einfügen oder Datei wählen."></textarea>
+        <button id="btnReset" class="btn danger">♻️ Einstellungen zurücksetzen</button>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div id="santa" hidden aria-hidden="true">
+  <span class="s-rocket">🚀</span>
+  <span class="s-man">🎅</span>
+  <span class="s-bubble" hidden>HoHoHo! 🎄</span>
+</div>
+
+<canvas id="trail" aria-hidden="true"></canvas>
+<div id="toast" role="status"></div>
+
+<script src="logic.js?v=25"></script>
+<script src="fx.js?v=25"></script>
+<script src="sound.js?v=25"></script>
+<script src="app.js?v=25"></script>
+</body>
+</html>

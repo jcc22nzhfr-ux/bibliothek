@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Zwischenspeicher zurücksetzen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; background: #2a0a6b; color: #fff; text-align: center; padding: 8vh 6vw; }
+  h1 { font-size: 5vh; margin: 0 0 3vh; }
+  p { font-size: 3vh; margin: 2vh 0; }
+  a { display: inline-block; margin-top: 3vh; padding: 2vh 4vw; background: #ff2d95; color: #fff; border-radius: 3vh; font-size: 3.4vh; font-weight: 800; text-decoration: none; }
+</style>
+</head>
+<body>
+<h1>🔧 Zwischenspeicher zurücksetzen</h1>
+<p id="msg">Bitte warten …</p>
+<a id="go" href="index.html" hidden>▶ Zur App</a>
+<script>
+/* Entfernt nur den Offline-Zwischenspeicher (Service Worker und Cache) dieser Adresse.
+   Deine Einstellungen (Ereignisse, Titel, Symbole …) bleiben erhalten. */
+(function () {
+  var msg = document.getElementById('msg'), go = document.getElementById('go'), n = 0;
+  function done(text) { msg.textContent = text; go.hidden = false; }
+  var jobs = [];
+  if ('serviceWorker' in navigator) {
+    jobs.push(navigator.serviceWorker.getRegistrations().then(function (regs) {
+      var mine = new URL('./', location.href).href;   // nur die Registrierung dieser App
+      regs = regs.filter(function (r) { return r.scope === mine; });
+      n += regs.length;
+      return Promise.all(regs.map(function (r) { return r.unregister(); }));
+    }));
+  }
+  if (window.caches) {
+    jobs.push(caches.keys().then(function (keys) {
+      keys = keys.filter(function (k) { return k.indexOf('countdown-chaos-') === 0; });   // nur eigene Caches
+      n += keys.length;
+      return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+    }));
+  }
+  Promise.all(jobs).then(function () {
+    done('✅ Fertig (' + n + ' Einträge entfernt). Die App lädt jetzt wieder die neueste Version.');
+  }).catch(function () {
+    done('⚠️ Das Zurücksetzen hat nicht vollständig geklappt. Bitte in den Browser-Einstellungen die Websitedaten dieser Adresse löschen.');
+  });
+})();
+</script>
+</body>
+</html>
