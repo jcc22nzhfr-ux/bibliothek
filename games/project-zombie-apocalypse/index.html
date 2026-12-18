@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Project Zombie Apocalypse</title>
+<meta name="description" content="Survive the Project. Defeat the Chaos. Ein humorvolles, rundenbasiertes IT-Projektmanagement-Survival-Spiel.">
+<meta name="theme-color" content="#0f1b19">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Zombie Projekt">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-zl="0">
+<header id="topbar">
+  <a class="btn small" id="libLink" href="../../">📚 Zur Bibliothek</a>
+  <div class="brand">PROJECT ZOMBIE APOCALYPSE<small>Survive the Project. Defeat the Chaos.</small></div>
+  <span class="badge" id="offBadge" role="status" aria-live="polite">Offline-Status wird geprüft …</span>
+  <button class="btn small" id="btnHome" type="button">🏠 Menü</button>
+</header>
+<div id="banner" hidden><span id="bannerText"></span><button class="btn small warn" id="bannerExport" type="button">📤 Jetzt exportieren</button></div>
+<main id="app">
+  <div id="stageHolder" hidden>
+    <div id="stage"><canvas id="scene" role="img" aria-label="Animiertes Projektbüro, das sich mit dem Zombie-Level verändert"></canvas><div id="ticker" aria-live="polite"></div></div>
+  </div>
+  <div id="view"></div>
+  <noscript><div class="panel">Bitte JavaScript aktivieren, damit das Spiel läuft.</div></noscript>
+</main>
+<div id="modal" hidden role="dialog" aria-modal="true"><div class="box" id="modalBox"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/core.js"></script>
+<script src="js/events.js"></script>
+<script src="js/game.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/profiles.js"></script>
+<script src="js/render.js"></script>
+<script src="js/pwa.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

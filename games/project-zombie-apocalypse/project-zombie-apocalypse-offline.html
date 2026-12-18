@@ -1,0 +1,2749 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Project Zombie Apocalypse</title>
+<meta name="description" content="Survive the Project. Defeat the Chaos. Ein humorvolles, rundenbasiertes IT-Projektmanagement-Survival-Spiel.">
+<meta name="theme-color" content="#0f1b19">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Zombie Projekt">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+/* Project Zombie Apocalypse - Stile */
+:root {
+  --bg: #0f1b19; --bg2: #172a26; --panel: #1f3731; --panel2: #274540; --ink: #f2f7ef; --muted: #a9c2b8;
+  --line: #0a1211; --green: #7fe34a; --orange: #ffb13b; --red: #ff4d5e; --blue: #5cc8ff; --purple: #b58cff;
+  --good: #7fe34a; --bad: #ff6b6b; --radius: 14px;
+  --font: "Trebuchet MS", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --display: Impact, "Haettenschweiler", "Arial Narrow Bold", "Arial Black", sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.4; -webkit-text-size-adjust: 100%; }
+body { min-height: 100vh; overflow-x: hidden; transition: background-color 1s; background-image: radial-gradient(ellipse at top, var(--bg2), var(--bg) 70%); }
+body[data-zl="2"] { --bg: #1d1a12; --bg2: #2b2616; }
+body[data-zl="3"] { --bg: #231418; --bg2: #35171f; }
+body[data-zl="4"], body[data-zl="5"] { --bg: #2a0c14; --bg2: #3d101b; }
+[hidden] { display: none !important; }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--blue); }
+
+/* Kopfzeile */
+#topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 8px 12px; padding-top: calc(8px + env(safe-area-inset-top)); background: rgba(10, 18, 17, 0.94); border-bottom: 3px solid var(--line); }
+#topbar .brand { font-family: var(--display); font-size: 1.15rem; letter-spacing: 1px; color: var(--green); flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#topbar .brand small { font-family: var(--font); color: var(--muted); font-size: 0.8rem; letter-spacing: 0; margin-left: 8px; }
+.badge { display: inline-block; padding: 6px 10px; border-radius: 99px; background: var(--panel); border: 2px solid var(--line); font-size: 0.85rem; white-space: nowrap; }
+
+/* Schaltflächen */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 18px; border-radius: var(--radius); border: 3px solid var(--line); background: var(--panel2); color: var(--ink); font-weight: bold; cursor: pointer; text-decoration: none; box-shadow: 0 4px 0 var(--line); transition: transform 0.08s, box-shadow 0.08s, filter 0.15s; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.btn:hover { filter: brightness(1.12); }
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line); }
+.btn:focus-visible, .opt:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.btn.primary { background: var(--green); color: #10230a; }
+.btn.warn { background: var(--orange); color: #2b1a00; }
+.btn.danger { background: var(--red); color: #2a0509; }
+.btn.small { min-height: 40px; padding: 6px 12px; font-size: 0.9rem; }
+.btn[disabled] { opacity: 0.45; cursor: not-allowed; }
+
+/* Layout */
+#app { max-width: 1240px; margin: 0 auto; padding: 12px; padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.screen { animation: fadein 0.25s ease; }
+@keyframes fadein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+h1, h2, h3 { font-family: var(--display); font-weight: normal; letter-spacing: 1px; margin: 0 0 8px; }
+h2 { font-size: 1.8rem; color: var(--green); }
+h3 { font-size: 1.3rem; }
+.panel { background: var(--panel); border: 3px solid var(--line); border-radius: var(--radius); padding: 14px; box-shadow: 0 5px 0 var(--line); margin-bottom: 14px; }
+.muted { color: var(--muted); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.center { text-align: center; }
+
+/* Bühne (Canvas) */
+#stage { border: 3px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 5px 0 var(--line); background: #000; margin-bottom: 14px; }
+#scene { display: block; width: 100%; height: auto; aspect-ratio: 960 / 330; }
+#ticker { padding: 8px 12px; background: rgba(0, 0, 0, 0.55); font-style: italic; color: #e8f3dd; min-height: 2.6em; }
+
+/* Startseite */
+.hero { text-align: center; padding: 6px 0 10px; }
+.hero .logo { font-family: var(--display); font-size: clamp(2rem, 7vw, 4rem); line-height: 1; color: var(--green); text-shadow: 3px 3px 0 var(--line), 0 0 18px rgba(127, 227, 74, 0.4); }
+.hero .logo span { color: var(--red); }
+.hero .sub { color: var(--muted); font-size: 1.1rem; margin-top: 6px; }
+.menu { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 8px; }
+.menu .btn { min-height: 60px; font-size: 1.05rem; }
+.input { width: 100%; min-height: 50px; padding: 10px 14px; border-radius: 12px; border: 3px solid var(--line); background: #0d1a18; color: var(--ink); font-size: 1.1rem; }
+label.field { display: block; font-weight: bold; margin: 8px 0; }
+
+/* Kennzahlen */
+#hud { display: grid; gap: 10px; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-bottom: 12px; }
+.stat { position: relative; background: var(--panel); border: 3px solid var(--line); border-radius: 12px; padding: 8px 10px; box-shadow: 0 4px 0 var(--line); overflow: hidden; min-width: 0; }
+.stat .lab { font-size: 0.78rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat .val { font-family: var(--display); font-size: 1.6rem; line-height: 1.1; letter-spacing: 1px; }
+.stat .bar { height: 9px; border-radius: 9px; background: rgba(0, 0, 0, 0.45); overflow: hidden; margin-top: 4px; }
+.stat .fill { height: 100%; width: 0; background: var(--green); transition: width 0.6s ease; }
+.stat.budget .fill { background: #ffd24a; } .stat.energy .fill { background: var(--blue); } .stat.trust .fill { background: var(--purple); }
+.stat.zombie .fill { background: linear-gradient(90deg, #7fe34a, #ffb13b 55%, #ff4d5e); } .stat.progress .fill { background: var(--green); }
+.stat.crit { border-color: var(--red); animation: pulse 1s infinite; }
+.stat .pop { position: absolute; right: 8px; top: 4px; font-family: var(--display); font-size: 1.2rem; animation: rise 1.6s ease forwards; pointer-events: none; text-shadow: 0 2px 0 #000; }
+.pop.good { color: var(--good); } .pop.bad { color: var(--bad); }
+@keyframes rise { 0% { opacity: 0; transform: translateY(8px) scale(0.7); } 15% { opacity: 1; transform: translateY(0) scale(1.2); } 100% { opacity: 0; transform: translateY(-16px); } }
+@keyframes pulse { 50% { box-shadow: 0 4px 0 var(--line), 0 0 14px var(--red); } }
+.lvl { font-size: 0.72rem; color: var(--orange); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Spielbereich */
+#gameLayout { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); grid-template-areas: "stage" "event" "hist" "bar"; }
+#gameLayout > .g-stage { grid-area: stage; } #gameLayout > .g-event { grid-area: event; }
+#gameLayout > .g-hist { grid-area: hist; } #gameLayout > .g-bar { grid-area: bar; }
+#gameLayout > * { min-width: 0; }
+@media (min-width: 900px) {
+  #gameLayout { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-areas: "stage event" "hist event" "hist bar"; align-items: start; }
+}
+.eventcard { background: #f6f0dc; color: #20201a; border: 4px solid var(--line); border-radius: 16px; padding: 14px; box-shadow: 0 6px 0 var(--line); animation: card 0.35s ease; }
+@keyframes card { from { opacity: 0; transform: translateY(14px) rotate(-1deg); } to { opacity: 1; transform: none; } }
+.eventcard .cat { display: inline-block; background: #20201a; color: #f6f0dc; border-radius: 99px; padding: 3px 12px; font-size: 0.8rem; margin-bottom: 6px; }
+.eventcard h3 { font-size: 1.55rem; color: #1b3a16; }
+.eventcard .txt { font-size: 1.05rem; margin: 4px 0 12px; }
+.opts { display: grid; gap: 10px; }
+.opt { text-align: left; display: block; width: 100%; padding: 12px 14px; min-height: 64px; border-radius: 12px; border: 3px solid #20201a; background: #fff; color: #20201a; cursor: pointer; box-shadow: 0 4px 0 #20201a; touch-action: manipulation; transition: transform 0.08s, background 0.15s; }
+.opt:hover { background: #e9ffd9; }
+.opt:active { transform: translateY(3px); box-shadow: 0 1px 0 #20201a; }
+.opt .k { display: inline-block; width: 28px; height: 28px; line-height: 24px; text-align: center; border-radius: 50%; background: #20201a; color: #fff; font-weight: bold; margin-right: 8px; }
+.opt .lbl { font-weight: bold; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.chip { display: inline-block; padding: 1px 8px; border-radius: 99px; font-size: 0.85rem; font-weight: bold; border: 2px solid #20201a; background: #eee; color: #20201a; }
+.chip.good { background: #c9f5a8; } .chip.bad { background: #ffc4c4; } .chip.neutral { background: #e2e2e2; }
+.result .res-title { font-weight: bold; margin-bottom: 4px; }
+.result .quote { font-style: italic; margin: 6px 0 10px; }
+.result .sect { font-size: 0.85rem; color: #555; margin-top: 8px; }
+.risks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.risk { background: #3a2410; color: #ffd9a0; border: 2px dashed var(--orange); border-radius: 99px; padding: 2px 10px; font-size: 0.82rem; }
+#history { max-height: 260px; overflow: auto; margin: 0; padding-left: 20px; font-size: 0.92rem; }
+#history li { margin-bottom: 4px; }
+details.panel summary { cursor: pointer; font-weight: bold; min-height: 32px; }
+#bottombar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+#bottombar .btn { flex: 1 1 140px; }
+
+/* Listen und Tabellen */
+.card { background: var(--panel2); border: 3px solid var(--line); border-radius: var(--radius); padding: 12px; box-shadow: 0 4px 0 var(--line); }
+.card h3 { margin-bottom: 4px; }
+.stars { color: var(--orange); letter-spacing: 2px; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 2px solid var(--line); font-size: 0.95rem; }
+th { color: var(--muted); font-weight: normal; }
+tr.me td { background: rgba(127, 227, 74, 0.12); }
+.savelist { display: grid; gap: 10px; }
+.save { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: space-between; }
+.save .info { flex: 1 1 240px; min-width: 0; }
+.tag { display: inline-block; font-size: 0.75rem; padding: 1px 8px; border-radius: 99px; border: 2px solid var(--line); background: var(--bg2); margin-right: 4px; }
+.tag.win { background: #2d6a1a; } .tag.lose { background: #7a1c24; } .tag.play { background: #1d4a6b; }
+.ach { display: flex; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 2px solid var(--line); }
+.ach.off { opacity: 0.4; filter: grayscale(1); }
+.ach .ic { font-size: 1.6rem; }
+
+/* Dialoge, Hinweise */
+#modal { position: fixed; inset: 0; z-index: 50; background: rgba(0, 0, 0, 0.7); display: flex; align-items: center; justify-content: center; padding: 14px; }
+#modal .box { width: min(560px, 100%); max-height: 90vh; overflow: auto; background: var(--panel); border: 4px solid var(--line); border-radius: 18px; padding: 16px; box-shadow: 0 8px 0 var(--line); animation: card 0.2s ease; }
+#modal .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; justify-content: flex-end; }
+#modal textarea { width: 100%; min-height: 160px; background: #0d1a18; color: var(--ink); border: 3px solid var(--line); border-radius: 10px; padding: 8px; font-family: monospace; font-size: 0.8rem; }
+#toasts { position: fixed; left: 0; right: 0; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 60; display: flex; flex-direction: column; align-items: center; gap: 8px; pointer-events: none; padding: 0 12px; }
+.toast { background: #10231f; border: 3px solid var(--green); border-radius: 12px; padding: 10px 16px; max-width: 520px; box-shadow: 0 4px 0 var(--line); animation: card 0.25s ease; }
+.toast.err { border-color: var(--red); }
+#banner { background: #5a1e22; border-bottom: 3px solid var(--line); padding: 8px 12px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+#banner span { flex: 1 1 260px; }
+
+/* Ergebnis */
+.result-head { text-align: center; }
+.result-head .big { font-family: var(--display); font-size: clamp(2rem, 6vw, 3.4rem); }
+.result-head .big.win { color: var(--green); } .result-head .big.lose { color: var(--red); }
+.score { font-family: var(--display); font-size: 2.4rem; color: var(--orange); }
+
+/* Zombie-Stufen: dezente Rahmen */
+body[data-zl="3"] .panel, body[data-zl="4"] .panel { border-color: #3a0a12; }
+
+/* Responsive */
+@media (max-width: 760px) {
+  html, body { font-size: 16px; }
+  #hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #topbar .brand small { display: none; }
+}
+@media (max-width: 420px) { #hud { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Reduzierte Bewegung */
+body.reduce *, body.reduce *::before, body.reduce *::after { animation: none !important; transition: none !important; }
+@media print { #topbar, #bottombar { display: none; } }
+
+</style>
+</head>
+<body data-zl="0">
+<header id="topbar">
+  <a class="btn small" id="libLink" href="../../">📚 Zur Bibliothek</a>
+  <div class="brand">PROJECT ZOMBIE APOCALYPSE<small>Survive the Project. Defeat the Chaos.</small></div>
+  <span class="badge" id="offBadge" role="status" aria-live="polite">Offline-Status wird geprüft …</span>
+  <button class="btn small" id="btnHome" type="button">🏠 Menü</button>
+</header>
+<div id="banner" hidden><span id="bannerText"></span><button class="btn small warn" id="bannerExport" type="button">📤 Jetzt exportieren</button></div>
+<main id="app">
+  <div id="stageHolder" hidden>
+    <div id="stage"><canvas id="scene" role="img" aria-label="Animiertes Projektbüro, das sich mit dem Zombie-Level verändert"></canvas><div id="ticker" aria-live="polite"></div></div>
+  </div>
+  <div id="view"></div>
+  <noscript><div class="panel">Bitte JavaScript aktivieren, damit das Spiel läuft.</div></noscript>
+</main>
+<div id="modal" hidden role="dialog" aria-modal="true"><div class="box" id="modalBox"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<script>
+﻿/* Project Zombie Apocalypse - Kern: Konfiguration, Zufall, Validierungshilfen */
+var PZA = PZA || {};
+(function (P) {
+  'use strict';
+
+  P.NAME = 'Project Zombie Apocalypse';
+  P.VERSION = '1.0.0';
+  P.FORMAT_VERSION = 1;
+  P.KEY_PREFIX = 'pza_';
+  P.DB_KEY = 'pza_save_v1';
+
+  P.STATS = ['budget', 'energy', 'trust', 'zombie', 'progress'];
+  P.SHORT = { b: 'budget', e: 'energy', t: 'trust', z: 'zombie', p: 'progress' };
+  P.STAT_INFO = {
+    budget: { icon: '💰', label: 'Budget' },
+    energy: { icon: '⚡', label: 'Teamenergie' },
+    trust: { icon: '🤝', label: 'Vertrauen' },
+    zombie: { icon: '🧟', label: 'Zombie-Level' },
+    progress: { icon: '📈', label: 'Fortschritt' }
+  };
+
+  /* Zentrale Spielregeln. Alle Balance-Werte stehen hier. */
+  P.CONFIG = {
+    weeks: 20,
+    /* Faktoren auf positive Fortschritts- und Zombie-Werte aus Ereignissen */
+    progressScale: 1.2,
+    zombieScale: 2.0,
+    start: { budget: 100, energy: 100, trust: 70, zombie: 10, progress: 0 },
+    /* Wochenroutine: wirkt jede Woche zusätzlich zur Entscheidung */
+    weekly: { budget: -2, energy: -2, trust: 0, zombie: 2, progress: 1 },
+    /* Bremsen für Fortschrittsgewinne bei Chaos, Erschöpfung, fehlendem Vertrauen */
+    gain: {
+      zombieCrisis: { from: 41, mult: 0.8 },
+      zombieHigh: { from: 61, mult: 0.55 },
+      zombieApoc: { from: 81, mult: 0.35 },
+      energyLow: { below: 25, mult: 0.8 },
+      trustLow: { below: 25, mult: 0.85 }
+    },
+    /* Zombie-Aura: Zusatzwirkung pro Woche bei hohem Zombie-Level */
+    aura: [
+      { from: 61, energy: -2 },
+      { from: 81, energy: -2, trust: -2, budget: -1 }
+    ],
+    /* Gnadenfrist: ein einzelnes Ereignis löst keine Sofortniederlage aus */
+    guard: { floor: 12, zombieCeil: 88 },
+    /* Score = Summe der Teile, danach mal Schwierigkeitsfaktor */
+    score: { progress: 8, win: 400, budget: 2, energy: 2, trust: 2, calm: 3, weekLeft: 20, diffBonus: 0.15 },
+    limits: { name: 20, importBytes: 1000000, manualSaves: 8, history: 40, highscores: 300, profiles: 30 }
+  };
+
+  P.LEVELS = [
+    { min: 0, name: 'Alles unter Kontrolle', idx: 0 },
+    { min: 21, name: 'Erste Warnzeichen', idx: 1 },
+    { min: 41, name: 'Projektkrise', idx: 2 },
+    { min: 61, name: 'Zombie-Projekt', idx: 3 },
+    { min: 81, name: 'Projektapokalypse', idx: 4 },
+    { min: 100, name: 'Game Over', idx: 5 }
+  ];
+  P.zombieLevel = function (z) {
+    var r = P.LEVELS[0];
+    for (var i = 0; i < P.LEVELS.length; i++) { if (z >= P.LEVELS[i].min) { r = P.LEVELS[i]; } }
+    return r;
+  };
+
+  P.clamp = function (v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); };
+  P.isObj = function (o) { return o !== null && typeof o === 'object' && !Array.isArray(o); };
+  P.isInt = function (v, lo, hi) { return typeof v === 'number' && isFinite(v) && Math.floor(v) === v && v >= lo && v <= hi; };
+  P.isNum = function (v, lo, hi) { return typeof v === 'number' && isFinite(v) && v >= lo && v <= hi; };
+
+  /* Reproduzierbarer Zufall (mulberry32). Der Zustand liegt im Spielstand (g.rng). */
+  P.rand = function (g) {
+    g.rng = (g.rng + 0x6D2B79F5) >>> 0;
+    var t = g.rng;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+
+  var nameRe;
+  try { nameRe = new RegExp('[^\\p{L}\\p{N} _.\'!\\-]', 'gu'); } catch (e) { nameRe = /[^A-Za-z0-9ÄÖÜäöüß _.'!\-]/g; }
+
+  P.Sec = {
+    uid: function (prefix) {
+      var r = '';
+      for (var i = 0; i < 3; i++) { r += Math.floor(Math.random() * 1679616).toString(36); }
+      return (prefix || 'x') + Date.now().toString(36) + r;
+    },
+    isId: function (s) { return typeof s === 'string' && /^[A-Za-z0-9_-]{4,48}$/.test(s); },
+    isKey: function (s) { return typeof s === 'string' && /^[A-Za-z][A-Za-z0-9]{0,31}$/.test(s); },
+    /* Bereinigt einen Fantasienamen. Liefert {ok, value} oder {ok:false, error}. */
+    cleanName: function (raw) {
+      if (typeof raw !== 'string') { return { ok: false, error: 'Bitte einen Namen eingeben.' }; }
+      var s = raw.normalize ? raw.normalize('NFC') : raw;
+      s = s.replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\ufeff]/g, ' ');
+      s = s.replace(/\s+/g, ' ').trim();
+      if (s.indexOf('@') >= 0) { return { ok: false, error: 'Bitte keine E-Mail-Adresse eingeben, sondern einen Fantasienamen.' }; }
+      s = s.replace(nameRe, '').replace(/\s+/g, ' ').trim();
+      if (/\d{5,}/.test(s)) { return { ok: false, error: 'Bitte keine langen Zahlenfolgen verwenden (z. B. Nummern).' }; }
+      if (s.length > P.CONFIG.limits.name) { s = s.slice(0, P.CONFIG.limits.name).trim(); }
+      if (s.length < 2) { return { ok: false, error: 'Der Name braucht mindestens 2 Zeichen (Buchstaben oder Ziffern).' }; }
+      return { ok: true, value: s };
+    },
+    cleanText: function (s, max) {
+      if (typeof s !== 'string') { return ''; }
+      return s.replace(/[\u0000-\u001f\u007f-\u009f\u2028-\u202e\ufeff]/g, ' ').slice(0, max || 80);
+    }
+  };
+})(PZA);
+
+</script>
+<script>
+/* Project Zombie Apocalypse - Szenarien, Ereignisse, Meldungen (alles frei erfunden) */
+var PZA = PZA || {};
+(function (P) {
+  'use strict';
+
+  P.CATEGORIES = {
+    scope: { name: 'Anforderungen & Scope Creep', icon: '📝' },
+    budget: { name: 'Budget & Finanzierung', icon: '💰' },
+    time: { name: 'Termine & Meilensteine', icon: '⏰' },
+    stake: { name: 'Stakeholder & Entscheidungen', icon: '🕴️' },
+    tech: { name: 'Technik & Entwicklung', icon: '🛠️' },
+    team: { name: 'Team & Ressourcen', icon: '👥' },
+    sec: { name: 'Security & Qualität', icon: '🛡️' },
+    live: { name: 'Go-live & Betrieb', icon: '🚀' }
+  };
+
+  /* Langfristige Merkmale (sichtbar als "Offene Risiken") */
+  P.FLAGS = {
+    technicalReviewSkipped: 'Technische Prüfung übersprungen',
+    stakeholderEscalated: 'Stakeholder eskaliert',
+    teamOverloaded: 'Team überlastet',
+    securityRiskAccepted: 'Sicherheitsrisiko akzeptiert',
+    goLiveAccelerated: 'Go-live beschleunigt',
+    scopeAccepted: 'Zusatzumfang zugesagt',
+    testsSkipped: 'Tests verschoben'
+  };
+
+  /* Szenarien. Eigene Regeln: start (Ausgangswerte), weekly (Wochenroutine),
+     gain (Fortschrittsfaktor), variance (Zufallsstreuung), bias (Ereignisgewichte),
+     flagDrift (Zusatzwirkung pro Woche, solange ein Merkmal aktiv ist). */
+  P.SCENARIOS = [
+    {
+      id: 'digital', title: 'The Digital Transformation', icon: '📄', diff: 1, diffName: 'Leicht',
+      desc: 'Der Aktenordner „Original“ soll digital werden. Die Belegschaft liebt Papier und hat dafür Argumente.',
+      challenge: 'Veränderungsmüdigkeit: Das Vertrauen sinkt jede Woche leicht. Viele Team- und Stakeholder-Ereignisse.',
+      start: { trust: 72 }, weekly: { trust: -1 }, gain: 1.0, variance: 1, weeks: 20,
+      bias: { team: 1.6, stake: 1.5, live: 1.2 }, flagDrift: {}
+    },
+    {
+      id: 'erp', title: 'ERP of Doom', icon: '🏢', diff: 2, diffName: 'Mittel',
+      desc: 'Ein neues ERP-System soll alles können. Wirklich alles. Die Wunschliste ist bereits länger als das Handbuch.',
+      challenge: 'Scope-Sumpf: Zugesagter Zusatzumfang kostet jede Woche zusätzlich Budget. Viele Anforderungs- und Budget-Ereignisse.',
+      start: { trust: 66 }, weekly: {}, gain: 1.0, variance: 1, weeks: 20,
+      bias: { scope: 2.0, budget: 1.6 }, flagDrift: { scopeAccepted: { budget: -2 } }
+    },
+    {
+      id: 'legacy', title: 'Legacy Never Dies', icon: '🗿', diff: 3, diffName: 'Schwer',
+      desc: 'Eine uralte Anwendung muss modernisiert werden. Niemand kennt sie. Sie kennt jeden.',
+      challenge: 'Altlasten: Das Chaos startet höher, und eine übersprungene technische Prüfung heizt es jede Woche an.',
+      start: { zombie: 16, trust: 70 }, weekly: { zombie: 0 }, gain: 1.0, variance: 1, weeks: 20,
+      bias: { tech: 2.0, sec: 1.4 }, flagDrift: { technicalReviewSkipped: { zombie: 1 } }
+    },
+    {
+      id: 'ai', title: 'AI Gone Wild', icon: '🤖', diff: 4, diffName: 'Sehr schwer',
+      desc: 'Eine neue KI-Anwendung soll entwickelt werden. Sie hat bereits eigene Ideen zum Projektplan.',
+      challenge: 'Wilde Ausschläge: Ergebnisse streuen stärker. Ein akzeptiertes Sicherheitsrisiko lässt das Chaos wöchentlich wachsen.',
+      start: { progress: 8, trust: 72 }, weekly: {}, gain: 1.0, variance: 3, weeks: 20,
+      bias: { sec: 2.0, tech: 1.5 }, flagDrift: { securityRiskAccepted: { zombie: 2 } }
+    },
+    {
+      id: 'golive', title: 'The Impossible Go-Live', icon: '⏳', diff: 5, diffName: 'Extrem',
+      desc: 'Die Pressemitteilung ist raus, das Datum steht, die Software ist es nicht. Viel Erfolg.',
+      challenge: 'Nur 16 Wochen, dafür 12 % Vorsprung. Ein beschleunigter Go-live kostet jede Woche Teamenergie.',
+      start: { progress: 12, trust: 66 }, weekly: {}, gain: 1.0, variance: 2, weeks: 16,
+      bias: { live: 2.0, time: 1.8 }, flagDrift: { goLiveAccelerated: { energy: -2 } }
+    }
+  ];
+
+  P.EVENTS = [];
+
+  function fx(s) {
+    var o = {}, m, re = /([bezpt])(-?\d+)/g;
+    while ((m = re.exec(s))) { o[P.SHORT[m[1]]] = parseInt(m[2], 10); }
+    return o;
+  }
+  /* E(id, Kategorie, Titel, Text, [[Label, Ergebnis, 'b-5 e-2 z3 p6', Merkmale], ...], Bedingung) */
+  function E(id, cat, title, text, opts, cond) {
+    P.EVENTS.push({
+      id: id, cat: cat, title: title, text: text, cond: cond || {},
+      opts: opts.map(function (o) {
+        var f = o[3] ? (typeof o[3] === 'string' ? [o[3]] : o[3]) : [];
+        return { label: o[0], res: o[1], fx: fx(o[2]), flags: f };
+      })
+    });
+  }
+
+  /* ---------- Anforderungen & Scope Creep ---------- */
+  E('scope_small', 'scope', 'Die kleine Zusatzanforderung',
+    '„Das ist wirklich nur eine Kleinigkeit“, sagt der Fachbereich. Es ist die dritte Kleinigkeit diese Woche. Sie hat 14 Unterpunkte.', [
+      ['Einfach einbauen', 'Das Team baut es nachts ein. Im Protokoll taucht es nie auf.', 'p6 e-6 z4 b-1', 'scopeAccepted'],
+      ['Change Request verlangen', 'Das Formular existiert. Das Ausfüllen dauert länger als die Umsetzung.', 'p3 t-4 z-2 b-2'],
+      ['Auf Phase 2 verschieben', 'Phase 2 ist ein sehr schöner, sehr ferner Ort.', 'p4 t-2 z1 e1']
+    ]);
+  E('scope_hallway', 'scope', 'Das Feature aus dem Flur',
+    'Ein Abteilungsleiter hat auf dem Weg zur Kaffeemaschine ein „kleines Dashboard“ erfunden. Mündlich zugesagt. Von dir. Angeblich.', [
+      ['Zusagen, um Ruhe zu haben', 'Es herrscht Ruhe. Die Ruhe vor dem Backlog.', 'p2 t7 z5 b-3', 'scopeAccepted'],
+      ['Aufwand schätzen und offenlegen', 'Die Zahl ist hoch. Das Dashboard wird plötzlich weniger dringend.', 'p4 t2 b-4 z-1'],
+      ['Freundlich ablehnen', 'Der Abteilungsleiter lächelt höflich. Das Lächeln hat einen Haftungsausschluss.', 'p5 t-6 z-3 e2']
+    ]);
+  E('scope_wishlist', 'scope', 'Die Wunschliste mit 112 Punkten',
+    'Der Workshop war ein voller Erfolg: Alle haben Wünsche. Niemand hat Prioritäten.', [
+      ['Alles in den Backlog', 'Der Backlog hat jetzt eine eigene Postleitzahl.', 'p3 z6 t4 e-3'],
+      ['Priorisierungs-Workshop', 'Zwei Stunden später sind alle Punkte „hoch“. Immerhin einvernehmlich.', 'p5 t3 e-4 b-4 z-4'],
+      ['Top 5 festlegen, Rest streichen', 'Mutig. Die Streichliste wird zum meistgelesenen Dokument der Firma.', 'p7 t-6 z-1 b-1']
+    ]);
+  E('scope_prio1', 'scope', 'Alles ist Priorität 1',
+    'Sieben Anforderungen sind „absolut kritisch“. Die achte ist „noch kritischer“.', [
+      ['Alle sieben starten', 'Sieben Baustellen, ein Team. Mathematik ist auch nur eine Meinung.', 'p7 e-8 z6 b-3', 'teamOverloaded'],
+      ['Eskalieren, damit jemand priorisiert', 'Die Eskalation ist raus. Eine Antwort ist unterwegs. Irgendwann.', 'p2 t-3 z-1 e1', 'stakeholderEscalated'],
+      ['Zwei wählen, Rest offen parken', 'Transparenz hat ihren Preis, aber auch einen Nutzen.', 'p5 t-2 e-2 z-2']
+    ]);
+  E('scope_workshop', 'scope', 'Der Workshop der Wahrheit',
+    'Ein Whiteboard, 23 Haftnotizen und die Erkenntnis, dass „Prozess“ für jeden etwas anderes bedeutet.', [
+      ['Alles vollständig dokumentieren', 'Das Protokoll ist 40 Seiten lang. Es wird gelesen. Von einer Person. Ein Mal.', 'p3 b-4 e-3 z-4 t2'],
+      ['Nur die Kernpunkte festhalten', 'Kurz, klar, leicht lückenhaft. Wie ein guter Plan.', 'p5 b-2'],
+      ['Abkürzen und einfach bauen', 'Bauen ist schneller als verstehen. Zumindest anfangs.', 'p7 z4 t-3 e-2']
+    ]);
+  E('scope_pivot', 'scope', 'Die strategische Neuausrichtung',
+    'Montag, 8:03 Uhr: „Wir denken das Projekt jetzt komplett neu.“ Es ist 8:04 Uhr.', [
+      ['Neuausrichtung mitgehen', 'Der Sponsor strahlt. Das Team studiert Fluchtwege.', 'p1 z5 t6 b-5'],
+      ['Auswirkungen beziffern', 'Die Zahlen sind unbequem, aber überzeugend.', 'p3 t-2 b-3 z-3'],
+      ['Teilweise übernehmen', 'Ein Kompromiss, bei dem alle ein bisschen unzufrieden sind. Das ist Diplomatie.', 'p5 t1 z2 e-3']
+    ]);
+  E('scope_bill', 'scope', 'Die Rechnung für das kleine Extra',
+    'Die „Kleinigkeiten“ haben ein Eigenleben entwickelt. Sie sind gewachsen. Sie haben Abhängigkeiten. Eine hat einen Newsletter.', [
+      ['Zusätzliches Personal organisieren', 'Hilfe naht, mit Einarbeitungsbedarf und Tagessatz.', 'b-9 p5 z-2 e3'],
+      ['Alles offenlegen und neu planen', 'Ehrlichkeit tut weh, aber zuverlässig.', 't-4 z-4 p3 e-2'],
+      ['Durchziehen', 'Das Team zieht. Die Frage ist nur, wie lange noch.', 'p6 e-7 z6', 'teamOverloaded']
+    ], { flag: 'scopeAccepted', after: 2 });
+
+  /* ---------- Budget & Finanzierung ---------- */
+  E('bud_cut', 'budget', 'Die überraschende Budgetkürzung',
+    '„Gute Nachrichten! Das Budget wurde reduziert. Der Leistungsumfang bleibt natürlich unverändert.“', [
+      ['Schlucken und weitermachen', 'Das Budget schrumpft. Die Erwartungen leisten Widerstand.', 'b-10 p4 z2 t3'],
+      ['Umfang verhandeln', 'Verhandelt wird hart, aber höflich. Und lange.', 'b-4 t-4 p2 z-3'],
+      ['Ressourcen kürzen, Tempo halten', 'Weniger Leute, gleiche Arbeit. Das Rezept klingt gesünder, als es ist.', 'b-6 e-8 p6 z3']
+    ]);
+  E('bud_license', 'budget', 'Die Lizenz, die niemand bestellt hat',
+    'Eine Rechnung über 400 „Premium-Seats“ ist eingetroffen. Niemand hat sie bestellt, außer dem Bestellsystem.', [
+      ['Zahlen', 'Bezahlt. Die Lizenzen liegen jetzt ungenutzt im Schrank. Digital.', 'b-10 t1 z-1 p1'],
+      ['Reklamieren', 'Das Reklamationsformular braucht ein Reklamationsformular.', 'b-3 e-4 z1'],
+      ['Premium-Funktionen nutzbar machen', 'Plötzlich hat das Projekt Features, die keiner angefordert hat.', 'b-4 p5 z3 e-3']
+    ]);
+  E('bud_consult', 'budget', 'Berater mit 140 Folien',
+    'Eine externe Beratung bietet Hilfe an. Die Folien sind schön. Der Tagessatz auch.', [
+      ['Beraten lassen', 'Die Folien zeigen deine Lage. In Pastellfarben.', 'b-10 p5 z-5 t3'],
+      ['Selbst herausfinden', 'Das Team tüftelt. Ohne Folien, aber mit Tatendrang.', 'b-1 p3 e-5 z2'],
+      ['Nur einen Workshop-Tag buchen', 'Ein Tag, ein Flipchart, drei brauchbare Erkenntnisse.', 'b-4 p4 z-2 t1']
+    ]);
+  E('bud_overtime', 'budget', 'Die Überstundenabrechnung',
+    'Das Team hat 380 Überstunden gesammelt. Es möchte sie „irgendwie“ verbucht sehen.', [
+      ['Vergüten', 'Die Kostenstelle weint, das Team lächelt.', 'b-9 e8 t1 z-2'],
+      ['Freizeitausgleich später zusagen', '„Später“ wird zum festen Bestandteil des Wortschatzes.', 'b-1 e3 z3 t-2'],
+      ['Ignorieren', 'Das Team kommuniziert nur noch per Abwesenheitsnotiz.', 'e-8 z5 p3', 'teamOverloaded']
+    ]);
+  E('bud_freeze', 'budget', 'Der Ausgabenstopp',
+    'Bis auf Weiteres sind alle Ausgaben gestoppt. „Bis auf Weiteres“ ist ein Zeitraum.', [
+      ['Sonderfreigabe erkämpfen', 'Nach 14 Mails und einem Anruf gibt es eine Freigabe. Unter Vorbehalt.', 'b-2 t-4 e-4 p4 z1'],
+      ['Mit Bordmitteln arbeiten', 'Es wird improvisiert. Mit Büroklammern und gutem Willen.', 'p2 z3 e-2'],
+      ['Kostenstelle der Nachbarabteilung nutzen', 'Technisch möglich, moralisch interessant.', 'b6 t-6 z3 p3']
+    ]);
+  E('bud_bonus', 'budget', 'Restmittel aus dem Vorjahr',
+    'Im Jahresabschluss tauchen unverplante Mittel auf. Alle Abteilungen haben plötzlich dringende Projekte.', [
+      ['Ins Projekt stecken', 'Ein seltener Moment: Das Geld landet dort, wo es gebraucht wird.', 'b12 p3 t-1 z-2'],
+      ['Für Notfälle zurücklegen', 'Ein Polster. Ein sehr beruhigendes Wort.', 'b7 t2 p1 z-1'],
+      ['Neue Ausstattung für das Team', 'Die neuen Stühle sind höhenverstellbar. Die Stimmung ebenfalls.', 'b3 e9 p2 z-2']
+    ], { maxB: 70 });
+
+  /* ---------- Termine & Meilensteine ---------- */
+  E('time_deadline', 'time', 'Der Stichtag, der nicht verschiebbar ist',
+    'Der Termin ist fix. Das war er letzte Woche auch, bis er sich verschoben hat. Diesmal wirklich.', [
+      ['Überstunden anordnen', 'Das Team liefert. Die Gesichter liefern auch: Ausdruck „tapfer“.', 'p8 e-9 z4 b-2', 'teamOverloaded'],
+      ['Umfang reduzieren', 'Weniger Funktionen, mehr Realität.', 'p4 t-4 z-3 e-1'],
+      ['Puffer verhandeln', 'Mit Charme und einer Excel-Tabelle werden zwei Tage freigekämpft.', 'p3 t-2 b-3 z-1 e2']
+    ]);
+  E('time_traffic', 'time', 'Die Ampel leuchtet gelb',
+    'Der Statusbericht ist gelb. Der Lenkungskreis mag nur Grün. Jemand schlägt „Orange“ vor.', [
+      ['Auf Grün schönen', 'Die Ampel ist grün. Das Projekt ist es weniger.', 't5 z6 p2'],
+      ['Ehrlich gelb melden', 'Ehrlichkeit, überraschend in diesem Raum.', 't-3 z-3 p3 e1'],
+      ['Gegenmaßnahmen mitliefern', 'Gelb mit Plan wirkt fast wie Grün.', 't3 z-1 p4 b-3 e-2']
+    ]);
+  E('time_holiday', 'time', 'Die Sommerpause beginnt',
+    'Drei Schlüsselpersonen haben „nur kurz“ Urlaub. Gleichzeitig. Natürlich.', [
+      ['Urlaub streichen', 'Der Urlaub ist gestrichen. Die Motivation gleich mit.', 'p7 e-9 z5', 'teamOverloaded'],
+      ['Vertretung organisieren', 'Die Vertretung kennt das Projekt nur aus Erzählungen.', 'p3 b-5 z-2 e1'],
+      ['Zeitplan anpassen', 'Der Zeitplan atmet auf. Der Sponsor eher nicht.', 'p1 t-4 e5']
+    ], { minWeek: 4 });
+  E('time_estimate', 'time', 'Die Schätzung: „ungefähr zwei Tage“',
+    'Die Aufgabe wurde auf zwei Tage geschätzt. Das war, bevor jemand sie sich angesehen hat.', [
+      ['Schätzung beibehalten', 'Optimismus ist auch eine Methode.', 'p5 z5 t2 e-4'],
+      ['Neu schätzen', 'Neue Schätzung: elf Tage. Die Stimmung sinkt, der Realitätssinn steigt.', 'p3 t-3 z-3 e-1'],
+      ['Aufgabe zerlegen, Teile liefern', 'Teilergebnisse sind das Pflaster der Planungswelt.', 'p5 z-1 b-3 e-2 t1']
+    ]);
+  E('time_dependency', 'time', 'Die Abhängigkeit zum anderen Projekt',
+    'Euer Zeitplan hängt von einem Projekt ab, dessen Zeitplan von eurem abhängt. Philosophisch interessant.', [
+      ['Abstimmungsrunde einberufen', 'Beide Projekte versprechen, bald zu liefern. Voneinander.', 'p2 e-3 z-2 t2'],
+      ['Eigene Zwischenlösung bauen', 'Zwei Wochen Arbeit, die niemand eingeplant hat. Aber sie läuft.', 'p6 b-5 z2 e-3'],
+      ['Auf die Lieferung warten', 'Warten ist keine Strategie, aber sehr entspannend.', 'p0 e4 z4 t-2']
+    ]);
+  E('time_parallel', 'time', 'Können wir das parallel machen?',
+    'Zwei Arbeitspakete, die logisch aufeinander aufbauen. „Das geht doch bestimmt parallel“, sagt jemand ohne Arbeitspaket.', [
+      ['Parallelisieren', 'Zwei Teams bauen gleichzeitig. Die Schnittstelle merkt man später.', 'p8 z6 e-6 b-2'],
+      ['Sauber nacheinander', 'Langsam, aber stabil. Das neue Lieblingswort des Projekts.', 'p3 z-2 e-1'],
+      ['Teilweise parallel mit Puffern', 'Der Plan ist ein Kompromiss mit Pfeilen.', 'p5 z1 b-3 e-3']
+    ]);
+
+  /* ---------- Stakeholder & Entscheidungen ---------- */
+  E('stake_meeting', 'stake', 'Das Meeting, das ein Meeting erzeugte',
+    '„Nach drei Stunden intensiver Diskussion wurde beschlossen, einen weiteren Termin zur Vorbereitung der eigentlichen Entscheidung zu vereinbaren.“', [
+      ['Weiteres Meeting akzeptieren', 'Drei Stunden Meeting. Zwei neue Termine. Null Entscheidungen. Produktivität erfolgreich simuliert.', 'p0 e-3 z3 t2'],
+      ['Entscheidung schriftlich einfordern', 'Die Mail ist höflich und unmissverständlich. Das macht sie gefährlich.', 'p3 t-2 z-1'],
+      ['Entscheidung selbst vorbereiten', 'Eine Vorlage, zwei Optionen, eine Empfehlung. Das fällt auf.', 'p5 e-3 z-2 t3 b-1']
+    ]);
+  E('stake_missing', 'stake', 'Der verschwundene Entscheider',
+    'Die Freigabe liegt bei einer einzigen Person. Diese ist auf Dienstreise, im Urlaub oder ein Gerücht.', [
+      ['Warten', 'Warten ist auch eine Aktivität. Wenn man es laut genug sagt.', 'p0 e3 z4 t-1'],
+      ['Stellvertreter suchen', 'Der Stellvertreter ist selbst nicht ganz sicher, ob er der Stellvertreter ist.', 'p4 t-2 z1 e-2'],
+      ['Auf eigenes Risiko entscheiden', 'Mut wird belohnt. Oder dokumentiert.', 'p7 t-5 z3']
+    ]);
+  E('stake_steering', 'stake', 'Der Lenkungskreis des Grauens',
+    'Vierzehn Personen, zwei Stunden, ein Tagesordnungspunkt: „Sonstiges“.', [
+      ['Bunte Folien vorbereiten', 'Es gibt Applaus für das Layout. Inhaltlich bleibt es nett.', 't6 e-5 z2 p1'],
+      ['Klare Entscheidungsvorlage', 'Drei Seiten, eine Frage, ein Beschluss. Fast schon verdächtig.', 't2 p5 z-3 e-3'],
+      ['Sponsor einschalten', 'Der Sponsor schaltet sich ein. Das Gespräch wird interessant.', 't-3 p4 z-1', 'stakeholderEscalated']
+    ]);
+  E('stake_presentation', 'stake', 'Die Präsentation ohne Entscheidung',
+    'Die Präsentation war großartig. Das Ergebnis: „Wir denken darüber nach.“', [
+      ['Nachhaken', 'Du bekommst einen Termin für ein Gespräch über einen Termin.', 't-2 p3 z-1'],
+      ['Annahme dokumentieren und loslegen', '„Keine Antwort ist auch eine Antwort“, steht im Protokoll.', 'p5 t-1 z3 e-1'],
+      ['Zweite Präsentation anbieten', 'Mit neuen Folien. Und denselben Fragen.', 'p1 t4 e-4 z2']
+    ]);
+  E('stake_expect', 'stake', 'Die Erwartungen wechseln',
+    'Letzte Woche wollte der Fachbereich „schnell“. Diese Woche „perfekt“. Nächste Woche vermutlich „billig“.', [
+      ['Schnell liefern', 'Schnell geliefert. Die Anwender stellen Fragen. Viele.', 'p6 z4 t2 b-1'],
+      ['Qualität liefern', 'Perfekt ist teuer, aber stabil.', 'p3 z-4 t1 b-4 e-3'],
+      ['Das magische Dreieck erklären', 'Du zeichnest ein Dreieck. Alle nicken. Niemand versteht.', 'p3 t-2 z-1 e1']
+    ]);
+  E('stake_cc', 'stake', 'Die E-Mail mit 47 Personen in Kopie',
+    'Eine harmlose Frage, 47 Personen in CC, 31 „Antwort an alle“.', [
+      ['Alle antworten lassen', 'Das Postfach ist voll. Die Fragen auch.', 't3 e-4 z3'],
+      ['Zum Telefon greifen', 'Zwei Minuten Gespräch ersetzen 31 Mails. Revolutionär.', 't1 p3 e-1 z-2'],
+      ['Verteiler stilllegen', 'Es kehrt Ruhe ein. Und leichter Groll.', 't-5 p2 z-3 e3']
+    ]);
+  E('stake_sponsor', 'stake', 'Der Sponsor wechselt',
+    'Der neue Sponsor kennt das Projekt vom Hörensagen und hat bereits Ideen.', [
+      ['Ausführliches Onboarding', 'Er hört zu. Dann hat er mehr Ideen.', 't5 e-3 p1'],
+      ['Kurzes Briefing', 'Zehn Minuten, drei Folien, ein Kaffee.', 't2 p3 b-1 z1'],
+      ['Ergebnisse sprechen lassen', 'Selbstbewusst. Oder leichtsinnig. Je nach Ergebnis.', 't-5 p5 z2']
+    ]);
+  E('stake_escalation', 'stake', 'Der Anruf von ganz oben',
+    'Die Eskalation hat gewirkt. Jetzt ruft jemand von ganz oben an. Mit Fragen. Mit vielen.', [
+      ['Offen Rede und Antwort stehen', 'Ehrlichkeit wirkt überraschend gut. Die Fragen werden leiser.', 't4 e-4 z-4 p2'],
+      ['Schuld auf den Lieferanten schieben', 'Der Lieferant sieht das anders. Laut.', 't-8 z3 p3'],
+      ['Aktionsplan vorlegen', 'Ein Plan mit Terminen und Verantwortlichen. Selten, wertvoll.', 't3 b-4 p4 z-2 e-3']
+    ], { flag: 'stakeholderEscalated', after: 1 });
+  E('stake_praise', 'stake', 'Ein Lob',
+    'Jemand aus dem Fachbereich hat sich bedankt. Schriftlich. Bitte nicht weitersagen, es könnte sich herumsprechen.', [
+      ['Im Team feiern', 'Es gibt Kuchen. Er verschwindet in acht Minuten.', 'e8 t2 z-3'],
+      ['Lob sichtbar machen', 'Das Lob hängt im Intranet. Der Sponsor liest es zweimal.', 't7 e2 z-1'],
+      ['Gleich nach Budget fragen', 'Ein mutiger Moment. Ein halber Erfolg.', 'b5 t-2 p2']
+    ], { minWeek: 3 });
+
+  /* ---------- Technik & Entwicklung ---------- */
+  E('tech_interface', 'tech', 'Die Schnittstelle aus der Hölle',
+    'Das Nachbarsystem liefert Daten im Format „ungefähr CSV“. Manchmal als Fax.', [
+      ['Adapter bauen', 'Der Adapter funktioniert. Er ist nur sehr persönlich.', 'p5 b-3 e-4'],
+      ['Beim Hersteller anfragen', 'Das Ticket erhält Nummer 4711 und ein Eigenleben.', 'p2 e2 z3 b-2'],
+      ['Manuell abgleichen', 'Drei Praktikanten, ein Tisch, viele Haftnotizen.', 'p4 e-6 z4']
+    ]);
+  E('tech_doc2008', 'tech', 'Die Dokumentation von 2008',
+    'Die einzige Dokumentation stammt von 2008, hat 600 Seiten und beschreibt ein System, das so nie existierte.', [
+      ['Komplett lesen', 'Seite 412 enthält einen Kochtipp. Der Rest ist ähnlich hilfreich.', 'p2 e-5 z-4 b-1'],
+      ['Den dienstältesten Entwickler fragen', 'Er schaut lange in die Ferne und beginnt zu erzählen.', 'p5 e-2 z-1 b-2'],
+      ['Neu dokumentieren', 'Neue Doku, neue Fehler. Aber wenigstens eigene.', 'p4 b-5 z-5 e-4']
+    ]);
+  E('tech_prod', 'tech', 'Das Produktionsproblem',
+    'Die übersprungene technische Prüfung meldet sich zurück. Sie hat Freunde mitgebracht.', [
+      ['Hotfix am offenen Herzen', 'Es wird live gepatcht. Der Puls im Team ist auch live.', 'p2 e-7 z5 t-2'],
+      ['Rollback und sauber nachbessern', 'Ein Schritt zurück, zwei nach vorn. Die Rechnung kommt sofort.', 'p-3 b-6 z-4 e-2'],
+      ['Ehrlich kommunizieren, Task Force bilden', 'Die Task Force trifft sich täglich. Dazu gibt es Kekse.', 't2 b-4 e-4 z-2 p3']
+    ], { flag: 'technicalReviewSkipped', after: 2 });
+  E('tech_review', 'tech', 'Die technische Prüfung',
+    'Der Architekt bietet eine Prüfung an. Sie kostet eine Woche und findet garantiert etwas.', [
+      ['Gründlich prüfen lassen', 'Es werden 31 Probleme gefunden. Gute Nachrichten: Jetzt sind sie bekannt.', 'p1 b-3 e-2 z-6 t1'],
+      ['Kurz-Check', 'Ein Blick drauf, ein Nicken, eine Randnotiz.', 'p3 b-1 z-2'],
+      ['Überspringen', 'Weniger Prüfung, mehr Fortschritt. Das Universum notiert sich das.', 'p7 z2', 'technicalReviewSkipped']
+    ], { minWeek: 2, maxWeek: 14 });
+  E('tech_untouchable', 'tech', 'Der Code, den niemand anfassen will',
+    'Ein Modul trägt den Kommentar: „nicht anfassen, funktioniert nur zufällig“.', [
+      ['Drumherum bauen', 'Der Code bekommt einen Sicherheitsabstand.', 'p5 z3 e-2'],
+      ['Neu schreiben', 'Mutig und teuer. Aber danach versteht man es.', 'p2 b-5 z-4 e-5'],
+      ['Wrapper bauen und hoffen', 'Der Wrapper hält. Wahrscheinlich.', 'p4 b-2 e-1']
+    ]);
+  E('tech_arch', 'tech', 'Der Architektur-Glaubenskrieg',
+    'Zwei Teams streiten, ob Microservices oder Monolith. Bei einer Entscheidung droht Frieden.', [
+      ['Machtwort sprechen', 'Das Machtwort hallt. Zwei Leute schmollen.', 'p6 t-1 e-2 z2'],
+      ['Prototyp-Wettbewerb', 'Zwei Prototypen, ein Gewinner, ein beleidigtes Team.', 'p3 b-4 e-4 z-3'],
+      ['Kompromiss: ein Modul-Monolith', 'Beide Seiten sind nur halb zufrieden. Perfekt.', 'p4 e-1 z-1 t1']
+    ]);
+  E('tech_data', 'tech', 'Die Datenmigration',
+    '12 Millionen Datensätze. 3 Millionen heißen „Test“, 2 Millionen „Test2“. Einer heißt „Mustermann Testperson“.', [
+      ['Vor der Migration bereinigen', 'Bereinigt. Man findet Dinge. Zum Beispiel Wahrheiten.', 'p3 e-4 z-4 b-3'],
+      ['Alles migrieren', 'Alles ist drin. Auch das Ungewollte.', 'p7 z5 e-1'],
+      ['Nur aktive Daten übernehmen', 'Ein Schnitt. Elegant und etwas riskant.', 'p5 z1 b-2 t-2']
+    ]);
+  E('tech_patch', 'tech', 'Der Hersteller-Patch',
+    'Der Hersteller veröffentlicht einen Patch: drei Fehler behoben, vier neue eingeführt. Unter „Verbesserungen“.', [
+      ['Sofort einspielen', 'Eingespielt. Der Bildschirm blinkt jetzt rhythmisch.', 'p4 z4 e-2'],
+      ['Erst in der Testumgebung prüfen', 'Eine Woche Test, zwei Überraschungen.', 'p3 b-2 z-2 e-3'],
+      ['Version einfrieren', 'Stabil, aber alt. Wie ein guter Käse.', 'p2 z1 e2']
+    ]);
+
+  /* ---------- Team & Ressourcen ---------- */
+  E('team_vacation', 'team', 'Der Entwickler im Urlaub',
+    'Die einzige Person, die das Deployment versteht, sitzt am Strand. Handy: aus Prinzip aus.', [
+      ['Anrufen', 'Die Hilfe kommt, begleitet von Meeresrauschen.', 'p5 e-3 z2 t-1'],
+      ['Wissen aus dem Wiki rekonstruieren', 'Das Wiki enthält zwei Seiten und ein Rezept für Spaghetti.', 'p3 e-5 z-2'],
+      ['Auf die Rückkehr warten', 'Die Zeit vergeht. Entspannt, aber ungenutzt.', 'e4 z3']
+    ]);
+  E('team_overload', 'team', 'Die Krankmeldungswelle',
+    'Das Team hat sich über Wochen verausgabt. Nun melden sich die Ersten krank. Der Kaffee ist übrigens auch alle.', [
+      ['Pause erzwingen', 'Eine Woche Ruhe. Das Projekt hält kurz die Luft an.', 'e12 z3 t-2 p0'],
+      ['Aushilfen holen', 'Zwei Aushilfen. Sie finden den Drucker, nicht das Ziel.', 'b-8 e5 p3 z-1'],
+      ['Durchhalteparole', 'Eine Parole, ein Poster, ein müder Applaus.', 'p4 e-8 z7 t-1']
+    ], { flag: 'teamOverloaded', after: 2 });
+  E('team_conflict', 'team', 'Zwei Teams, ein Whiteboard',
+    'Zwei Teams haben dasselbe Whiteboard beschriftet. Beide mit permanentem Marker.', [
+      ['Moderiertes Gespräch', 'Es wird geredet. Es wird gelacht. Es wird fotografiert.', 'p2 e-3 z-4'],
+      ['Verantwortung klar zuteilen', 'Zuständigkeiten sind geklärt. Das Whiteboard bleibt trotzdem schwarz.', 'p4 z-2 e-2 t-1'],
+      ['Aussitzen', 'Der Konflikt zieht sich zurück, nur um stärker zurückzukehren.', 'p2 z4 e2']
+    ]);
+  E('team_newbie', 'team', 'Die neue Kollegin ohne Einarbeitung',
+    'Eine neue Kollegin startet. Laptop: kommt. Zugänge: „in zwei Wochen“. Motivation: sehr hoch.', [
+      ['Patenschaft einrichten', 'Die Patin arbeitet sie ein. Und verliert zwei Stunden Arbeitszeit.', 'p2 e-3 z-2 b-1'],
+      ['Selbst einarbeiten lassen', 'Sie liest sich ein, notiert sich Fragen und entdeckt zwei Fehler.', 'p3 e-1 z2'],
+      ['Sofort in die kritische Aufgabe', 'Sprung ins kalte Wasser. Mit Rettungsring aus Haftnotizen.', 'p6 z4 e-3']
+    ]);
+  E('team_event', 'team', 'Das Teamevent',
+    'Zur Wahl stehen Escape Room und Bowling. Der Escape Room heißt „Zombie-Büro“. Zu realistisch?', [
+      ['Escape Room buchen', 'Das Team schafft den Raum in 41 Minuten. Das Projekt ist schwieriger.', 'e9 b-4 z-3'],
+      ['Pizza im Büro', 'Es gibt Pizza. Die Stimmung steigt. Die Kisten stapeln sich.', 'e5 b-2 z-1'],
+      ['Absagen, Zeit sparen', 'Das Team versteht es. Auf seine Art.', 'p4 e-5 z2']
+    ]);
+  E('team_hero', 'team', 'Der Held, der nachts committet',
+    'Ein Entwickler arbeitet nachts durch und liefert Wunder. Und Commit-Nachrichten wie „asdf“.', [
+      ['Feiern', 'Der Held strahlt. Die Kollegen fragen sich, ob sie auch nachts müssen.', 'p6 e-3 z4 t2'],
+      ['Ruhezeiten durchsetzen', 'Der Held schläft. Das Projekt auch ein bisschen.', 'p2 e5 z-2'],
+      ['Code-Reviews einführen', 'Reviews finden: asdf, asdf2, asdf_final.', 'p4 b-2 e-2 z-3']
+    ]);
+  E('team_quit', 'team', 'Die Kündigung der Schlüsselperson',
+    'Die leitende Entwicklerin kündigt. Ihre Dokumentation ist ein Ordner namens „Neu (7)“.', [
+      ['Gegenangebot machen', 'Sie bleibt. Mit einem breiten Lächeln und einer Gehaltsliste.', 'b-7 e2 p2 z-1'],
+      ['Wissenstransfer organisieren', 'Zwei Wochen Übergabe. Und viel Kaffee.', 'p2 e-4 z-3 b-2'],
+      ['Ersatz suchen', 'Die Stellenausschreibung verlangt 12 Jahre Erfahrung in 5 Jahre alter Technik.', 'p-2 b-3 z3 e-3 t-1']
+    ], { minWeek: 5 });
+
+  /* ---------- Security & Qualität ---------- */
+  E('sec_pentest', 'sec', 'Der Pentest-Bericht',
+    '87 Seiten. Die Zusammenfassung auf Seite 1: „Interessant.“', [
+      ['Alle kritischen Befunde beheben', 'Das Team flickt. Es wird sicherer, aber auch etwas müder.', 'p1 b-5 e-4 z-6'],
+      ['Nur das Dringendste beheben', 'Die dringenden Lücken sind zu. Die anderen sind in „Phase 2“.', 'p4 b-2 z-2'],
+      ['Risiko akzeptieren', 'Das Risiko wird unterschrieben. Mit sehr kleiner Schrift.', 'p6 z2 t1', 'securityRiskAccepted']
+    ]);
+  E('sec_vuln', 'sec', 'Die Sicherheitslücke',
+    'Die akzeptierte Sicherheitslücke wurde entdeckt. Von jemandem, der nicht zum Projekt gehört. Er hat Fragen.', [
+      ['Sofort patchen', 'Ein Notfall-Patch am Abend. Mit Pizza.', 'p-2 b-5 e-5 z-3'],
+      ['Still und leise beheben', 'Es hat niemand gemerkt. Es wussten nur alle.', 'p1 t-5 z2 e-3'],
+      ['Offen kommunizieren', 'Transparenz ist unangenehm, aber wirkungsvoll.', 't-6 z-5 p2 b-3']
+    ], { flag: 'securityRiskAccepted', after: 2 });
+  E('sec_testplan', 'sec', 'Das vergessene Testkonzept',
+    'Beim Aufräumen taucht ein Testkonzept auf. Laut Plan hätte es vor acht Wochen fertig sein sollen.', [
+      ['Jetzt gründlich testen', 'Es werden 140 Fehler gefunden. Der Optimismus sinkt, die Qualität steigt.', 'p2 b-4 e-4 z-5'],
+      ['Stichproben ziehen', 'Fünf Stichproben, ein Fund, ein Seufzer.', 'p4 z-1 e-1 b-1'],
+      ['Im Livebetrieb testen', 'Die Anwender sind das neue Testteam. Sie wurden nicht gefragt.', 'p7 z5 t-2', 'testsSkipped']
+    ]);
+  E('sec_bug', 'sec', 'Der Fehler, der nur freitags auftritt',
+    'Ein Fehler zeigt sich ausschließlich freitags nach 16 Uhr. Er hat offenbar Feierabend-Pläne.', [
+      ['Bis Freitag beobachten', 'Freitag, 16:01 Uhr: Er ist da. Das Team auch.', 'p1 e-2 z-2'],
+      ['Notlösung einbauen', 'Der Workaround hat einen Workaround.', 'p3 z3'],
+      ['Task Force einsetzen', 'Die Task Force löst es. Und feiert. Und schreibt ein Protokoll.', 'p2 b-5 e-4 z-4']
+    ], { flag: 'testsSkipped', after: 2 });
+  E('sec_privacy', 'sec', 'Die Datenschutzfrage',
+    'Wer darf welche Daten sehen? Laut Konzept: „alle, aber nur theoretisch“.', [
+      ['Rollenkonzept einführen', 'Rollen sind definiert. Plötzlich gibt es nur noch Administratoren.', 'p2 b-3 e-3 z-4'],
+      ['Minimalrechte pragmatisch setzen', 'Pragmatisch und gut genug.', 'p4 z-1 e-1'],
+      ['Später klären', '„Später“ ist ein Ort, an dem viele Dinge landen.', 'p6 z4 t1', 'securityRiskAccepted']
+    ]);
+  E('sec_password', 'sec', 'Das Passwort im Wiki',
+    'Im Wiki steht der Admin-Zugang: „Passwort123!“. Daneben ein Kommentar von 2016: „Bitte ändern.“', [
+      ['Rotieren und Tresor einführen', 'Das Passwort ist jetzt sicher. Und wird sofort auf einen Zettel geschrieben.', 'p1 b-2 e-2 z-4'],
+      ['Nur das Passwort ändern', 'Neues Passwort: „Passwort124!“. Fortschritt.', 'p3 z-1'],
+      ['Wiki-Seite löschen', 'Die Seite ist weg. Die Gewohnheit bleibt.', 'p3 z1 e-1']
+    ]);
+  E('sec_audit', 'sec', 'Die Revision kündigt sich an',
+    'Die Revision schickt einen Fragebogen mit 214 Fragen. Frage 1: „Gibt es eine Dokumentation?“', [
+      ['Alles sauber nacharbeiten', 'Es dauert, aber danach steht das Projekt erstaunlich gut da.', 'e-6 z-5 t4 b-3'],
+      ['Einen schönen Bericht schreiben', 'Es ist ein sehr schöner Bericht. Er beschreibt ein anderes Projekt.', 'p3 z3 t2 e-3'],
+      ['Auf nächstes Quartal vertagen', 'Das nächste Quartal beginnt mit einem Seufzer.', 'p5 t-5 z2']
+    ], { minWeek: 5 });
+
+  /* ---------- Go-live & Betrieb ---------- */
+  E('live_friday', 'live', 'Der Go-live am Freitag',
+    'Der Go-live ist für Freitag, 17:30 Uhr, angesetzt. Was könnte schon schiefgehen? (Alles, ab 17:31 Uhr.)', [
+      ['Vorziehen!', 'Auf Donnerstag vorgezogen. Das Team ist mutig. Oder müde.', 'p9 z6 e-5 t3', 'goLiveAccelerated'],
+      ['Auf Dienstag verschieben', 'Vernunft hat einen Termin im Kalender. Zum Glück.', 'p3 t-3 z-3 e2'],
+      ['Freitag mit Bereitschaftsplan', 'Der Plan enthält Namen, Handynummern und Pizza-Gutscheine.', 'p6 b-4 e-4']
+    ], { minWeek: 6 });
+  E('live_hyper', 'live', 'Die Hypercare-Hölle',
+    'Der beschleunigte Start sorgt für Anwenderanfragen im Minutentakt. Eine lautet: „Wo ist der Button?“ Es gibt keinen Button.', [
+      ['Rund um die Uhr Support', 'Das Team hilft, teils schlafend. Die Anwender sind dankbar. Fast.', 'e-8 z-3 t3 b-3 p3'],
+      ['Bekannte Fehler veröffentlichen', 'Die Liste ist lang. Wenigstens ist sie ehrlich.', 't-3 z-2 p3 e-2'],
+      ['Support auf Werktage begrenzen', 'Am Wochenende arbeitet nur der Anrufbeantworter.', 'e2 z5 t-5 p2']
+    ], { flag: 'goLiveAccelerated', after: 1 });
+  E('live_training', 'live', 'Die Schulung, die keiner bucht',
+    'Die Schulung ist freiwillig und beginnt um 7:30 Uhr. Anmeldungen: zwei. Eine davon bist du.', [
+      ['Verpflichtend machen', 'Die Teilnahme ist hoch. Die Begeisterung eher mäßig.', 't-3 p5 z-3 e-2'],
+      ['Kurze Lernvideos erstellen', 'Fünf Videos à drei Minuten. Sie werden sogar angesehen.', 'p3 b-3 z-2'],
+      ['Lernen im Echtbetrieb', 'Learning by Doing. Und Weinen by Support.', 'p6 z4 t-1']
+    ], { minWeek: 8 });
+  E('live_rollback', 'live', 'Der Rollback-Plan',
+    'Im Betriebskonzept steht: „Rollback: siehe Rollback-Plan“. Der Rollback-Plan: leer.', [
+      ['Plan erstellen und testen', 'Der Plan funktioniert. Nur vergisst ihn niemand mehr.', 'p1 e-4 z-5 b-2'],
+      ['Nur das Backup prüfen', 'Das Backup ist vorhanden. Eine Wohltat.', 'p3 z-2 b-1'],
+      ['Auf Zuversicht setzen', 'Zuversicht ist kein Plan, aber sie kostet nichts.', 'p6 z4 t2']
+    ], { minWeek: 8 });
+  E('live_hotline', 'live', 'Die Support-Hotline ohne Hotline',
+    'Anwender sollen bei Problemen die Hotline anrufen. Sie wurde nie eingerichtet. Die Nummer klingelt im Lager.', [
+      ['Hotline aufbauen', 'Es gibt jetzt eine Hotline. Mit Warteschleifenmusik.', 'b-6 p2 z-3 e-2 t3'],
+      ['Ticket-Formular einführen', 'Ein Formular. Zwei Pflichtfelder. 14 Dropdowns.', 'b-1 p3 e-1'],
+      ['Die eigene Handynummer geben', 'Das Handy klingelt. Immer. Auch nachts.', 't5 e-8 z2 p3']
+    ], { minWeek: 8 });
+  E('live_cutover', 'live', 'Das Cutover-Wochenende',
+    'Samstag, 2 Uhr nachts: 40 Personen in einem Call. „Hört mich jemand?“ „Du bist stumm.“', [
+      ['Alles in einem Rutsch', 'Es klappt. Nach 19 Stunden, drei Notfällen und einer Pizza.', 'p9 e-9 z5 b-2'],
+      ['Phasenweise umstellen', 'Schritt für Schritt. Nicht aufregend, aber gesund.', 'p5 b-4 e-3 z-2'],
+      ['Probelauf einschieben', 'Der Probelauf zeigt Fehler. Genau dafür ist er da.', 'p2 b-3 e-2 z-6 t2']
+    ], { minWeek: 10 });
+  E('live_users', 'live', 'Die Anwender mögen es nicht',
+    'Feedback: „Das alte System war besser.“ Das alte System wird gerade abgeschaltet.', [
+      ['Feedback aufnehmen, nachbessern', 'Zuhören hilft. Die Anwender sind überrascht.', 'p3 b-3 e-3 z-2 t3'],
+      ['Change-Kampagne starten', 'Poster, Tassen, Aufkleber. Die Tassen sind der Hit.', 't4 b-4 p2 z-3'],
+      ['Auf Gewöhnung hoffen', 'Gewöhnung dauert. Hoffnung ist günstiger.', 'p5 t-4 z3']
+    ], { minWeek: 9 });
+  E('live_handbook', 'live', 'Das Betriebshandbuch',
+    'Der Betrieb fordert ein Handbuch. Aktueller Stand: „TODO“.', [
+      ['Handbuch schreiben', 'Es wird geschrieben und sogar gelesen. Selten, aber schön.', 'p2 e-4 z-4'],
+      ['Handbuch als Video aufnehmen', 'Ein Video, 40 Minuten, ein Husten bei Minute 12.', 'p3 b-2 z-2'],
+      ['Wiki-Seite mit Fragezeichen', '„Wie funktioniert das System? ??“ steht dort. Kurz und ehrlich.', 'p5 z3 t-1']
+    ], { minWeek: 8 });
+
+  /* ---------- Szenario-Ereignisse ---------- */
+  E('erp_custom', 'scope', 'Das Customizing-Monster',
+    'Das Standard-ERP kann „fast“ alles. Die Fachabteilung braucht exakt die Prozesse, bei denen es „fast“ ist.', [
+      ['Individuell anpassen', 'Alles wird angepasst. Updates werden ab jetzt Abenteuer.', 'p6 b-6 z4'],
+      ['Prozess an den Standard anpassen', 'Der Prozess ändert sich. Die Menschen weniger.', 'p4 t-5 z-3 e-1'],
+      ['Kompromiss aushandeln', 'Zwei Anpassungen, drei Zugeständnisse, vier Kekse.', 'p5 b-3 t-1 e-3']
+    ], { scen: ['erp'] });
+  E('erp_process', 'stake', 'Der Prozess, den es nie gab',
+    'Die Dokumentation beschreibt Prozesse. Die Fachabteilung lebt völlig andere. Beide behaupten, im Recht zu sein.', [
+      ['Ist-Analyse vor Ort', 'Du siehst zwei Zettelkästen, einen Fax-Eingang und ein Wunder.', 'p3 e-3 z-4 b-2'],
+      ['Soll-Prozess verordnen', 'Der Prozess ist verordnet. Die Realität ist noch nicht informiert.', 'p6 t-5 z3'],
+      ['Pilotbereich starten', 'Ein kleiner Bereich beginnt. Er hat sofort Verbesserungsvorschläge.', 'p4 b-3 z-1 t2']
+    ], { scen: ['erp'] });
+  E('leg_cobol', 'tech', 'Der letzte, der den Code versteht',
+    'Der einzige Mitarbeiter, der das Altsystem versteht, geht in sechs Wochen in den Ruhestand. Er hat bereits einen Countdown.', [
+      ['Wissen jetzt sichern', 'Er erzählt. Du schreibst mit. Es wird ein Epos.', 'p2 e-4 z-5 b-2'],
+      ['Verlängerung anbieten', 'Er sagt: „Nur wenn ich Freitag frei habe.“', 'b-6 p4 z-2 e2'],
+      ['Reverse Engineering', 'Das Team liest Code wie Hieroglyphen. Und wird fündig.', 'p5 e-7 z4']
+    ], { scen: ['legacy'] });
+  E('leg_batch', 'tech', 'Der Nachtlauf, der nie endet',
+    'Ein Batch-Job läuft seit 1997. Niemand weiß, was er tut. Wenn man ihn stoppt, bricht etwas. Niemand weiß, was.', [
+      ['Beobachten und dokumentieren', 'Er schreibt jede Nacht eine Datei namens „ok.txt“. Mehr nicht.', 'p2 z-3 e-2'],
+      ['Abschalten und schauen', 'Am Morgen: Rote Lichter. Und eine Mail aus der Buchhaltung.', 'p6 z5 t-3'],
+      ['Kopieren statt anfassen', 'Der Job läuft jetzt doppelt. Doppelt hält besser, oder?', 'p4 b-3 e-2']
+    ], { scen: ['legacy'] });
+  E('digi_paper', 'team', 'Der Aktenordner will nicht sterben',
+    'Die Digitalisierung ist beschlossen. Der Aktenordner „Original“ steht unbeeindruckt im Schrank.', [
+      ['Scan-Offensive starten', 'Drei Wochen scannen. Der Ordner lächelt.', 'p4 b-4 e-3 z-2'],
+      ['Papier parallel dulden', 'Zwei Welten, doppelter Aufwand, glückliche Menschen.', 'p3 t3 z3'],
+      ['Papier verbieten', 'Der Ordner wird in die Ecke gestellt. Er wirkt beleidigt.', 'p6 t-6 z1 e-1']
+    ], { scen: ['digital'] });
+  E('digi_scan', 'tech', 'Der Scanner-Stau',
+    'Der einzige Scanner der Abteilung ist 12 Jahre alt, hat einen Namen und weigert sich bei Querformat.', [
+      ['Neuen Scanner kaufen', 'Der neue Scanner ist schnell. Der alte schaut aus der Ecke zu.', 'b-5 p4 e2 z-2'],
+      ['Dienstleister beauftragen', 'Der Dienstleister scannt alles. Schnell, gründlich, teuer.', 'b-8 p6 e3 z-1'],
+      ['Mit Handyfotos arbeiten', 'Die Qualität ist … künstlerisch.', 'p5 z4 t-2 e-2']
+    ], { scen: ['digital'] });
+  E('ai_halluc', 'tech', 'Die KI erfindet Meetings',
+    'Die Assistenz-KI hat ein Meeting mit dem Sponsor zusammengefasst. Es hat nie stattgefunden. Das Protokoll ist überzeugend.', [
+      ['Ergebnisse manuell prüfen', 'Jedes Ergebnis wird geprüft. Es hat Folgen für den Zeitplan.', 'p2 e-5 z-4'],
+      ['Leitplanken einbauen', 'Die KI hält sich ab sofort an Regeln. Meistens.', 'p4 b-4 z-3 e-2'],
+      ['Als Feature verkaufen', 'Das Marketing nennt es „kreative Protokollierung“.', 'p6 z6 t2']
+    ], { scen: ['ai'] });
+  E('ai_data', 'sec', 'Trainingsdaten aus dubiosen Quellen',
+    'Die Trainingsdaten liegen in einem Ordner namens „Misc_final_FINAL_neu“. Niemand weiß, wer ihn angelegt hat.', [
+      ['Daten bereinigen und prüfen', 'Jede Datei wird geprüft. Man findet Dinge. Ein Rezept. Ein Gedicht.', 'p2 b-4 e-4 z-5'],
+      ['Stichproben prüfen', 'Es wird stichprobenartig geprüft. Das Ergebnis sieht stichprobenartig gut aus.', 'p4 z-1 e-2'],
+      ['Trotzdem trainieren', 'Die KI lernt. Hoffentlich das Richtige.', 'p7 z6 t-2', 'securityRiskAccepted']
+    ], { scen: ['ai'] });
+  E('imp_date', 'time', 'Das Datum steht schon in der Pressemitteilung',
+    'Die Pressemitteilung ist raus. Das Datum: nächste Woche. Das Produkt: noch nicht existent.', [
+      ['Notfallplan: Minimalversion', 'Eine abgespeckte Version. Sie hat einen Startbutton. Immerhin.', 'p7 e-6 z3 t2', 'goLiveAccelerated'],
+      ['Datum verschieben, Gesicht verlieren', 'Das Gesicht ist weg. Die Vernunft ist da.', 't-8 z-3 e2 p2'],
+      ['Feature-Freeze und Fokus', 'Alle Nebenwünsche werden eingefroren. Es wird kalt, aber klar.', 'p5 e-4 b-2']
+    ], { scen: ['golive'] });
+  E('imp_skip', 'sec', 'Testphase? Welche Testphase?',
+    'Der Plan sah vier Wochen Test vor. Sie wurden „zur Optimierung“ in „Test (parallel)“ umbenannt.', [
+      ['Test durchsetzen', 'Die Testphase ist wieder da. Sie wirkt erstaunt.', 'p2 t-4 z-4 e-2'],
+      ['Risikobasierter Mini-Test', 'Die kritischen Pfade werden getestet. Der Rest betet.', 'p4 z-1 e-2 b-1'],
+      ['Ungetestet live gehen', 'Es geht live. Es läuft. Irgendwie. Zumindest eine Weile.', 'p8 z6 t1', ['technicalReviewSkipped', 'testsSkipped']]
+    ], { scen: ['golive'] });
+
+  /* ---------- Zombie-Ereignisse (hängen vom Chaos-Grad ab) ---------- */
+  E('zom_elevator', 'team', 'Ein Zombie im Aufzug',
+    'Im Aufzug steht ein Kollege, der seit Tagen „nur kurz“ im Büro ist. Er stöhnt: „Stat-us-be-richt …“', [
+      ['Mit Kaffee besänftigen', 'Er trinkt den Kaffee und murmelt „Danke“. Ein menschlicher Moment.', 'b-1 e3 z-4'],
+      ['Ignorieren', 'Der Aufzug öffnet sich. Er geht. Der Statusbericht bleibt.', 'p3 z3 e-2'],
+      ['Zum Statusmeeting einladen', 'Er kommt. Er bleibt. Er hat Hunger.', 'p2 z5 t-2']
+    ], { minZ: 40 });
+  E('zom_papers', 'time', 'Die Aktenstapel-Lawine',
+    'Ein Aktenstapel ist umgefallen. Er hat dabei einen zweiten mitgenommen. Aus dem Haufen ragt eine Hand. Mit Kaffeetasse.', [
+      ['Aufräumaktion starten', 'Zwei Stunden aufräumen. Man findet das verloren geglaubte Testkonzept.', 'e-4 z-6 b-1'],
+      ['Neue Regale bestellen', 'Die Regale kommen in sechs Wochen. Die Hoffnung früher.', 'b-4 z-3 p1'],
+      ['Stapel als Raumteiler nutzen', 'Kreativität! Der Raum wirkt plötzlich strukturiert. Vom Chaos.', 'p3 z3 e2']
+    ], { minZ: 50 });
+  E('zom_crisis', 'stake', 'Das Krisenteam im Keller',
+    'Es wird ein Krisenteam gefordert. Es tagt im Keller. Neben dem Server und dem letzten Rest Kaffee.', [
+      ['Krisenteam gründen', 'Fünf Menschen, ein Plan und eine Thermoskanne. Das hilft.', 'b-5 z-9 e-4 p1'],
+      ['Aussitzen', 'Das Chaos wartet nicht, aber es hat Geduld.', 'p3 z4 e1'],
+      ['Externe Unterstützung holen', 'Die Unterstützung ist teuer und effizient. Vorerst.', 'b-8 z-6 e3 p2']
+    ], { minZ: 60 });
+
+  /* ---------- Humorvolle Meldungen ---------- */
+  var M = {
+    calm: ['Das Büro riecht nach frischem Kaffee und unrealistischen Zeitplänen.', 'Alles im grünen Bereich. Das ist verdächtig.', 'Das Team lächelt. Noch.', 'Die Statusampel ist grün. Niemand traut ihr.'],
+    warn: ['Im Flur steht ein Aktenstapel, der gestern noch nicht da war.', 'Jemand hat „nur kurz“ ein Meeting angesetzt. Es läuft noch.', 'Die ersten Kollegen starren aufmerksam auf leere Bildschirme.', 'Die Kaffeemaschine meldet einen Fehler. Sie ist nicht allein.'],
+    crisis: ['Das Whiteboard sagt nur noch „HILFE“. Jemand hat es in „Hilfestellung“ umgedeutet.', 'Das Projekt hat jetzt einen Notfallkontakt. Er ist im Urlaub.', 'Im Flur liegt ein Zombie-Handbuch. Es wurde von der Revision freigegeben.', 'Drei Statusberichte, vier Wahrheiten. Das ist ein neuer Rekord.'],
+    zombie: ['Das Projekt lebt noch. Technisch gesehen.', 'Die Kollegen bewegen sich langsam und sprechen in Stichpunkten. Das ist normal. Vermutlich.', 'Die Teeküche ist jetzt ein Sperrgebiet. Es riecht nach Gehirnschmalz.', 'Im Meeting nickt jeder. Selbst der Zombie in der letzten Reihe.'],
+    apoc: ['Die Notausgänge sind mit Aktenstapeln versperrt. Die Zombies erledigen derzeit Statusberichte.', 'Der Projektplan brennt. Zum Glück ist er nur ein PDF.', 'Aus dem Serverraum kommt Gestöhn. Entweder die Server oder die Admins.', 'Überall Alarmlicht. Das Team nennt es „Projektstimmung“.'],
+    lowEnergy: ['Dein Team kommuniziert inzwischen ausschließlich über automatische Abwesenheitsnotizen.', 'Das Team schläft im Stehen. Es sieht beinahe produktiv aus.', 'Der Kaffeeautomat bittet um eine Pause. Er wurde abgelehnt.'],
+    lowBudget: ['Das Budget ist so knapp, dass selbst der Kaffeeautomat nach Rabatt fragt.', 'Die Kostenstelle schickt dir Genesungswünsche.', 'Büroklammern werden ab sofort einzeln freigegeben.'],
+    lowTrust: ['Der Sponsor antwortet nur noch mit „Danke für die Info.“ Das ist kein gutes Zeichen.', 'Dein Vertrauensvorsprung ist aufgebraucht. Sogar der Kredit.', 'In Meetings wird dein Name nur noch geflüstert.'],
+    almostDone: ['Das Ziel ist in Sicht. Ein Wunder? Eher ein Projektplan, der ausnahmsweise stimmt.', 'Noch ein paar Prozent. Das Team riecht den Feierabend.'],
+    win: ['Unglaublich! Ein IT-Projekt wurde tatsächlich abgeschlossen. Die Wissenschaft steht vor einem Rätsel.', 'Go-live gelungen. Der Rollback-Plan ist enttäuscht.', 'Das Projekt ist fertig. Die Zombies bekommen Urlaub.'],
+    lose_zombie: ['Das Projekt ist nun offiziell ein Zombie. Es nimmt weiter an Meetings teil.', 'Die Apokalypse ist da. Der Lenkungskreis tagt trotzdem pünktlich.'],
+    lose_energy: ['Das Team ist erschöpft. Die automatischen Abwesenheitsnotizen sind das Einzige, was noch läuft.'],
+    lose_budget: ['Das Budget ist verbraucht. Der Leistungsumfang bleibt natürlich unverändert.'],
+    lose_trust: ['Der Sponsor hat das Vertrauen verloren. Und die Telefonnummer.'],
+    lose_time: ['Die Zeit ist um. Der Plan wird in „Phase 2“ umbenannt. Es ist keine Phase 2 geplant.']
+  };
+  var last = '';
+  P.Msg = {
+    pools: M,
+    pickFrom: function (key) {
+      var a = M[key] || M.calm, r = a[Math.floor(Math.random() * a.length)], n = 0;
+      while (r === last && a.length > 1 && n++ < 6) { r = a[Math.floor(Math.random() * a.length)]; }
+      last = r;
+      return r;
+    },
+    /* Passt die Meldung zum Spielzustand */
+    forState: function (g) {
+      var s = g.stats, lv = P.zombieLevel(s.zombie).idx, roll = Math.random();
+      if (s.energy < 25 && roll < 0.6) { return this.pickFrom('lowEnergy'); }
+      if (s.budget < 20 && roll < 0.6) { return this.pickFrom('lowBudget'); }
+      if (s.trust < 25 && roll < 0.6) { return this.pickFrom('lowTrust'); }
+      if (s.progress >= 80 && roll < 0.6) { return this.pickFrom('almostDone'); }
+      return this.pickFrom(['calm', 'warn', 'crisis', 'zombie', 'apoc', 'apoc'][lv]);
+    }
+  };
+})(PZA);
+
+</script>
+<script>
+/* Project Zombie Apocalypse - Spiellogik (ohne Oberfläche) */
+var PZA = PZA || {};
+(function (P) {
+  'use strict';
+  var C = P.CONFIG;
+  var EV = Object.create(null), SC = Object.create(null);
+  P.EVENTS.forEach(function (e) { EV[e.id] = e; });
+  P.SCENARIOS.forEach(function (s) { SC[s.id] = s; });
+  P.EVENT_BY_ID = EV;
+  P.SCENARIO_BY_ID = SC;
+
+  var REASONS = ['progress', 'zombie', 'energy', 'budget', 'trust', 'time'];
+  var REASON_TEXT = {
+    progress: 'Projektziel erreicht',
+    zombie: 'Das Zombie-Level hat 100 erreicht',
+    energy: 'Die Teamenergie ist aufgebraucht',
+    budget: 'Das Budget ist erschöpft',
+    trust: 'Das Stakeholder-Vertrauen ist weg',
+    time: 'Die Projektzeit ist abgelaufen'
+  };
+
+  function startStats(sc) {
+    var s = {};
+    P.STATS.forEach(function (k) {
+      s[k] = P.clamp((sc.start && sc.start[k] !== undefined) ? sc.start[k] : C.start[k], 0, 100);
+    });
+    return s;
+  }
+
+  function eligible(ev, g) {
+    var c = ev.cond, s = g.stats;
+    if (c.scen && c.scen.indexOf(g.scenario) < 0) { return false; }
+    if (c.minWeek && g.week < c.minWeek) { return false; }
+    if (c.maxWeek && g.week > c.maxWeek) { return false; }
+    if (c.minZ !== undefined && s.zombie < c.minZ) { return false; }
+    if (c.maxZ !== undefined && s.zombie > c.maxZ) { return false; }
+    if (c.maxB !== undefined && s.budget > c.maxB) { return false; }
+    if (c.maxE !== undefined && s.energy > c.maxE) { return false; }
+    if (c.maxT !== undefined && s.trust > c.maxT) { return false; }
+    if (c.flag) {
+      var w = g.flags[c.flag];
+      if (w === undefined) { return false; }
+      if (c.after && g.week - w < c.after) { return false; }
+    }
+    if (c.noFlag && g.flags[c.noFlag] !== undefined) { return false; }
+    return true;
+  }
+
+  function drawEvent(g, retry) {
+    var sc = SC[g.scenario];
+    var lastEv = g.history.length ? EV[g.history[g.history.length - 1].e] : null;
+    var used = {};
+    g.used.forEach(function (id) { used[id] = 1; });
+    var cands = [], total = 0;
+    P.EVENTS.forEach(function (ev) {
+      if (!eligible(ev, g)) { return; }
+      var follow = !!ev.cond.flag, w = 1;
+      if (used[ev.id] && !follow) { return; }
+      if (follow) { w = 20 + 30 * Math.max(0, g.week - g.flags[ev.cond.flag] - (ev.cond.after || 0)); }
+      else {
+        w *= (sc.bias[ev.cat] || 1);
+        if (ev.cond.scen) { w *= 2.5; }
+        if (ev.cond.minZ !== undefined) { w *= 1.5; }
+        if (lastEv && lastEv.cat === ev.cat) { w *= 0.35; }
+      }
+      cands.push({ ev: ev, w: w });
+      total += w;
+    });
+    if (!cands.length) {
+      if (retry) { g.eventId = 'scope_small'; return; }
+      g.used = [];
+      return drawEvent(g, true);
+    }
+    var r = P.rand(g) * total, pick = cands[cands.length - 1].ev;
+    for (var i = 0; i < cands.length; i++) {
+      r -= cands[i].w;
+      if (r <= 0) { pick = cands[i].ev; break; }
+    }
+    g.eventId = pick.id;
+    g.used.push(pick.id);
+  }
+
+  function gainMult(g, sc) {
+    var m = sc.gain || 1, s = g.stats, G = C.gain;
+    if (G.zombieApoc && s.zombie >= G.zombieApoc.from) { m *= G.zombieApoc.mult; }
+    else if (s.zombie >= G.zombieHigh.from) { m *= G.zombieHigh.mult; }
+    else if (s.zombie >= G.zombieCrisis.from) { m *= G.zombieCrisis.mult; }
+    if (s.energy < G.energyLow.below) { m *= G.energyLow.mult; }
+    if (s.trust < G.trustLow.below) { m *= G.trustLow.mult; }
+    return m;
+  }
+
+  function weeklyDrift(g, sc, mult) {
+    var d = {};
+    P.STATS.forEach(function (k) { d[k] = (C.weekly[k] || 0) + ((sc.weekly && sc.weekly[k]) || 0); });
+    var fd = sc.flagDrift || {};
+    Object.keys(fd).forEach(function (f) {
+      if (g.flags[f] !== undefined) { P.STATS.forEach(function (k) { d[k] += fd[f][k] || 0; }); }
+    });
+    /* Zombie-Aura: bei hohem Chaos leidet das ganze Projekt zusätzlich */
+    (C.aura || []).forEach(function (a) {
+      if (g.stats.zombie >= a.from) { P.STATS.forEach(function (k) { d[k] += a[k] || 0; }); }
+    });
+    if (d.progress > 0) { d.progress = Math.max(1, Math.round(d.progress * mult)); }
+    return d;
+  }
+
+  function evaluate(g) {
+    var s = g.stats;
+    if (s.progress >= 100) { return { status: 'won', reason: 'progress' }; }
+    if (s.zombie >= 100) { return { status: 'lost', reason: 'zombie' }; }
+    if (s.energy <= 0) { return { status: 'lost', reason: 'energy' }; }
+    if (s.budget <= 0) { return { status: 'lost', reason: 'budget' }; }
+    if (s.trust <= 0) { return { status: 'lost', reason: 'trust' }; }
+    if (g.week >= g.weeksTotal) { return { status: 'lost', reason: 'time' }; }
+    return null;
+  }
+
+  function computeScore(g) {
+    var S = C.score, s = g.stats, win = g.status === 'won', sc = SC[g.scenario];
+    var parts = [
+      { label: 'Fortschritt', v: s.progress * S.progress },
+      { label: 'Projekterfolg', v: win ? S.win : 0 },
+      { label: 'Restbudget', v: s.budget * S.budget },
+      { label: 'Teamenergie', v: s.energy * S.energy },
+      { label: 'Vertrauen', v: s.trust * S.trust },
+      { label: 'Ruhe (100 minus Zombie-Level)', v: (100 - s.zombie) * S.calm },
+      { label: 'Eingesparte Wochen', v: win ? (g.weeksTotal - g.week) * S.weekLeft : 0 }
+    ];
+    var sum = 0;
+    parts.forEach(function (p) { p.v = Math.round(p.v); sum += p.v; });
+    var mult = 1 + S.diffBonus * (sc.diff - 1);
+    return { parts: parts, mult: Math.round(mult * 100) / 100, total: Math.max(0, Math.round(sum * mult)) };
+  }
+
+  /* Erfolge: check(g, profile) wird nach Spielende geprüft */
+  P.ACHIEVEMENTS = [
+    { id: 'first_win', icon: '🏆', name: 'Wunder der Wissenschaft', desc: 'Ein Projekt erfolgreich abgeschlossen.', check: function (g) { return g.status === 'won'; } },
+    { id: 'cool_head', icon: '🧊', name: 'Kühler Kopf', desc: 'Sieg mit Zombie-Level 30 oder weniger.', check: function (g) { return g.status === 'won' && g.stats.zombie <= 30; } },
+    { id: 'near_dead', icon: '🧟', name: 'Fast untot', desc: 'Sieg, obwohl das Zombie-Level einmal 80 erreichte.', check: function (g) { return g.status === 'won' && g.peakZombie >= 80; } },
+    { id: 'happy_team', icon: '😊', name: 'Teamliebling', desc: 'Sieg mit mindestens 60 Teamenergie.', check: function (g) { return g.status === 'won' && g.stats.energy >= 60; } },
+    { id: 'penny', icon: '💶', name: 'Sparfuchs', desc: 'Sieg mit mindestens 40 Restbudget.', check: function (g) { return g.status === 'won' && g.stats.budget >= 40; } },
+    { id: 'beloved', icon: '🤝', name: 'Sponsor-Liebling', desc: 'Sieg mit mindestens 85 Vertrauen.', check: function (g) { return g.status === 'won' && g.stats.trust >= 85; } },
+    { id: 'speed', icon: '⚡', name: 'Schneller als der Plan', desc: 'Sieg mindestens 3 Wochen vor Projektende.', check: function (g) { return g.status === 'won' && g.week <= g.weeksTotal - 3; } },
+    { id: 'clean', icon: '🧼', name: 'Sauber gearbeitet', desc: 'Sieg ohne offene Langzeit-Risiken.', check: function (g) { return g.status === 'won' && Object.keys(g.flags).length === 0; } },
+    { id: 'veteran', icon: '🎖️', name: 'Alle Szenarien bezwungen', desc: 'Jedes der fünf Projekte gewonnen.', check: function (g, p) { return Object.keys(p.stats.scenarioWins).length >= P.SCENARIOS.length; } },
+    { id: 'first_loss', icon: '💀', name: 'Zombiefutter', desc: 'Das erste Projekt verloren. Das passiert den Besten.', check: function (g) { return g.status === 'lost'; } },
+    { id: 'ten_games', icon: '📊', name: 'Berufserfahrung', desc: 'Zehn Projekte gespielt.', check: function (g, p) { return p.stats.games >= 10; } }
+  ];
+
+  P.Game = {
+    reasonText: function (r) { return REASON_TEXT[r] || ''; },
+    event: function (g) { return EV[g.eventId]; },
+    scenario: function (id) { return SC[id]; },
+    score: computeScore,
+
+    newGame: function (scenarioId) {
+      var sc = SC[scenarioId];
+      var g = {
+        v: 1, runId: P.Sec.uid('r'), scenario: scenarioId, week: 1, weeksTotal: sc.weeks || C.weeks,
+        stats: startStats(sc), flags: {}, used: [], history: [], eventId: null,
+        rng: (Math.random() * 4294967296) >>> 0, status: 'playing', reason: null,
+        decisions: 0, peakZombie: 0, created: Date.now(), updated: Date.now(), result: null
+      };
+      g.peakZombie = g.stats.zombie;
+      drawEvent(g);
+      return g;
+    },
+
+    /* Setzt eine Entscheidung um. Liefert Detailinformationen für die Anzeige. */
+    decide: function (g, idx) {
+      if (g.status !== 'playing') { return null; }
+      var ev = EV[g.eventId], opt = ev && ev.opts[idx], sc = SC[g.scenario];
+      if (!opt) { return null; }
+      var before = {}, k;
+      P.STATS.forEach(function (s) { before[s] = g.stats[s]; });
+      var r1 = P.rand(g), r2 = P.rand(g);
+      var mult = gainMult(g, sc), amp = sc.variance || 1;
+      var d = {};
+      P.STATS.forEach(function (s) { d[s] = opt.fx[s] || 0; });
+      if (d.progress !== 0) { d.progress += Math.round((r1 - 0.5) * 2 * amp * 0.9); }
+      if (d.zombie !== 0) { d.zombie += Math.round((r2 - 0.5) * 2 * amp * 0.9); }
+      if (d.zombie > 0) { d.zombie = Math.round(d.zombie * (C.zombieScale || 1)); }
+      if (d.progress > 0) { d.progress = Math.max(1, Math.round(d.progress * mult * (C.progressScale || 1))); }
+      var drift = weeklyDrift(g, sc, mult);
+      P.STATS.forEach(function (s) {
+        var v = before[s] + d[s] + drift[s];
+        if (s === 'zombie') {
+          if (v >= 100 && before[s] <= C.guard.zombieCeil) { v = 99; }
+        } else if (s === 'budget' || s === 'energy' || s === 'trust') {
+          if (v <= 0 && before[s] > C.guard.floor) { v = 1; }
+        }
+        g.stats[s] = Math.round(P.clamp(v, 0, 100));
+      });
+      /* Langfristige Merkmale */
+      if (ev.cond.flag) { delete g.flags[ev.cond.flag]; }
+      var newFlags = [];
+      opt.flags.forEach(function (f) {
+        if (f.charAt(0) === '-') { delete g.flags[f.slice(1)]; }
+        else { g.flags[f] = g.week; newFlags.push(f); }
+      });
+      g.history.push({ w: g.week, e: ev.id, o: idx, d: d });
+      if (g.history.length > C.limits.history) { g.history.shift(); }
+      g.decisions++;
+      if (g.stats.zombie > g.peakZombie) { g.peakZombie = g.stats.zombie; }
+      var end = evaluate(g);
+      if (end) {
+        g.status = end.status; g.reason = end.reason; g.eventId = ev.id;
+        g.result = computeScore(g);
+      } else {
+        g.week++;
+        drawEvent(g);
+      }
+      g.updated = Date.now();
+      return { event: ev, option: opt, index: idx, delta: d, drift: drift, newFlags: newFlags, ended: !!end, before: before };
+    },
+
+    /* Erwartete Wirkung einer Option (ohne Zufallsstreuung, ohne Wochenroutine) für die Vorschau */
+    preview: function (g, opt) {
+      var sc = SC[g.scenario], mult = gainMult(g, sc), d = {};
+      P.STATS.forEach(function (s) { d[s] = opt.fx[s] || 0; });
+      if (d.zombie > 0) { d.zombie = Math.round(d.zombie * (C.zombieScale || 1)); }
+      if (d.progress > 0) { d.progress = Math.max(1, Math.round(d.progress * mult * (C.progressScale || 1))); }
+      return d;
+    },
+
+    /* Erfolge nach Spielende; ändert profile.achievements nicht, sondern liefert neue IDs */
+    newAchievements: function (g, profile) {
+      var out = [];
+      P.ACHIEVEMENTS.forEach(function (a) {
+        if (!profile.achievements[a.id] && a.check(g, profile)) { out.push(a.id); }
+      });
+      return out;
+    }
+  };
+  P.REASONS = REASONS;
+})(PZA);
+
+</script>
+<script>
+/* Project Zombie Apocalypse - Speicherung (localStorage), Validierung, Export/Import */
+var PZA = PZA || {};
+(function (P) {
+  'use strict';
+  var S = P.Storage = {};
+  var ls = null;
+  S.available = false;
+  S.lastError = '';
+  S.notice = '';
+  S.db = null;
+  S.onSaveResult = null;
+
+  function emptyDb() {
+    return {
+      format: 'pza-db', formatVersion: P.FORMAT_VERSION, activeProfile: null,
+      settings: { preview: 'trend', motion: 'auto' }, profiles: [], highscores: []
+    };
+  }
+
+  function probe() {
+    try {
+      ls = window.localStorage;
+      var k = P.KEY_PREFIX + 'probe_v1';
+      ls.setItem(k, '1');
+      var ok = ls.getItem(k) === '1';
+      ls.removeItem(k);
+      return ok;
+    } catch (e) { return false; }
+  }
+
+  /* ---------- Validierung (Whitelist-Kopie, keine fremden Eigenschaften) ---------- */
+  function bad(msg) { return { ok: false, error: msg }; }
+  var STAT_NAMES = P.STATS;
+
+  S.validateGame = function (g) {
+    if (!P.isObj(g)) { return bad('Spielstand ist kein Objekt.'); }
+    if (typeof g.v === 'number' && g.v > 1) { return bad('Der Spielstand stammt aus einer neueren Version des Spiels.'); }
+    if (g.v !== 1) { return bad('Unbekannte Spielstandversion.'); }
+    var sc = P.SCENARIO_BY_ID[g.scenario];
+    if (!sc) { return bad('Unbekanntes Projekt.'); }
+    if (!P.Sec.isId(g.runId)) { return bad('Ungültige Spiel-ID.'); }
+    if (!P.isInt(g.weeksTotal, 5, 40)) { return bad('Ungültige Projektdauer.'); }
+    if (!P.isInt(g.week, 1, g.weeksTotal)) { return bad('Ungültige Projektwoche.'); }
+    if (!P.isObj(g.stats)) { return bad('Kennzahlen fehlen.'); }
+    var out = { v: 1, runId: g.runId, scenario: g.scenario, week: g.week, weeksTotal: g.weeksTotal, stats: {}, flags: {}, used: [], history: [] };
+    for (var i = 0; i < STAT_NAMES.length; i++) {
+      var k = STAT_NAMES[i];
+      if (!P.isNum(g.stats[k], 0, 100)) { return bad('Kennzahl ungültig: ' + k); }
+      out.stats[k] = Math.round(g.stats[k]);
+    }
+    if (!P.isObj(g.flags)) { return bad('Langzeitfolgen ungültig.'); }
+    var fk = Object.keys(g.flags);
+    if (fk.length > 30) { return bad('Zu viele Langzeitfolgen.'); }
+    for (i = 0; i < fk.length; i++) {
+      if (!P.Sec.isKey(fk[i]) || !Object.prototype.hasOwnProperty.call(P.FLAGS, fk[i]) || !P.isInt(g.flags[fk[i]], 0, 99)) { return bad('Langzeitfolge ungültig.'); }
+      out.flags[fk[i]] = g.flags[fk[i]];
+    }
+    if (!Array.isArray(g.used) || g.used.length > 400) { return bad('Ereignisliste ungültig.'); }
+    for (i = 0; i < g.used.length; i++) {
+      if (!P.EVENT_BY_ID[g.used[i]]) { return bad('Unbekanntes Ereignis im Spielstand.'); }
+      out.used.push(g.used[i]);
+    }
+    if (!Array.isArray(g.history) || g.history.length > 100) { return bad('Verlauf ungültig.'); }
+    for (i = 0; i < g.history.length; i++) {
+      var h = g.history[i];
+      if (!P.isObj(h) || !P.isInt(h.w, 1, 40) || !P.EVENT_BY_ID[h.e] || !P.isInt(h.o, 0, 2) || !P.isObj(h.d)) { return bad('Verlaufseintrag ungültig.'); }
+      var d = {};
+      for (var j = 0; j < STAT_NAMES.length; j++) {
+        var sv = h.d[STAT_NAMES[j]];
+        if (!P.isNum(sv, -100, 100)) { return bad('Verlaufswert ungültig.'); }
+        d[STAT_NAMES[j]] = Math.round(sv);
+      }
+      out.history.push({ w: h.w, e: h.e, o: h.o, d: d });
+    }
+    if (g.status !== 'playing' && g.status !== 'won' && g.status !== 'lost') { return bad('Spielstatus ungültig.'); }
+    out.status = g.status;
+    if (g.reason !== null && P.REASONS.indexOf(g.reason) < 0) { return bad('Endgrund ungültig.'); }
+    out.reason = g.reason;
+    if (g.status === 'playing' && !P.EVENT_BY_ID[g.eventId]) { return bad('Aktuelles Ereignis unbekannt.'); }
+    out.eventId = P.EVENT_BY_ID[g.eventId] ? g.eventId : null;
+    if (!P.isInt(g.rng, 0, 4294967295)) { return bad('Zufallszustand ungültig.'); }
+    out.rng = g.rng;
+    if (!P.isInt(g.decisions, 0, 1000)) { return bad('Entscheidungszahl ungültig.'); }
+    out.decisions = g.decisions;
+    if (!P.isNum(g.peakZombie, 0, 100)) { return bad('Zombie-Spitzenwert ungültig.'); }
+    out.peakZombie = Math.round(g.peakZombie);
+    if (!P.isNum(g.created, 0, 4102444800000) || !P.isNum(g.updated, 0, 4102444800000)) { return bad('Zeitangabe ungültig.'); }
+    out.created = g.created; out.updated = g.updated;
+    out.result = null;
+    if (g.result !== null && g.result !== undefined) {
+      var r = g.result;
+      if (!P.isObj(r) || !P.isInt(r.total, 0, 100000) || !Array.isArray(r.parts) || r.parts.length > 12 || !P.isNum(r.mult, 0, 10)) { return bad('Ergebnis ungültig.'); }
+      var parts = [];
+      for (i = 0; i < r.parts.length; i++) {
+        if (!P.isObj(r.parts[i]) || typeof r.parts[i].label !== 'string' || !P.isNum(r.parts[i].v, -100000, 100000)) { return bad('Ergebnisteil ungültig.'); }
+        parts.push({ label: P.Sec.cleanText(r.parts[i].label, 60), v: Math.round(r.parts[i].v) });
+      }
+      out.result = { total: r.total, mult: r.mult, parts: parts };
+    }
+    if (g.status !== 'playing' && !out.result) { out.result = P.Game.score(out); }
+    return { ok: true, game: out };
+  };
+
+  function validStats(st) {
+    var o = { games: 0, wins: 0, losses: 0, bestScore: 0, decisions: 0, scenarioWins: {} };
+    if (!P.isObj(st)) { return o; }
+    ['games', 'wins', 'losses', 'bestScore', 'decisions'].forEach(function (k) {
+      if (P.isInt(st[k], 0, 10000000)) { o[k] = st[k]; }
+    });
+    if (P.isObj(st.scenarioWins)) {
+      Object.keys(st.scenarioWins).forEach(function (k) {
+        if (P.SCENARIO_BY_ID[k] && P.isInt(st.scenarioWins[k], 0, 100000)) { o.scenarioWins[k] = st.scenarioWins[k]; }
+      });
+    }
+    return o;
+  }
+
+  S.validateProfile = function (p) {
+    if (!P.isObj(p)) { return bad('Profil ist kein Objekt.'); }
+    if (!P.Sec.isId(p.id)) { return bad('Ungültige Profil-ID.'); }
+    var nm = P.Sec.cleanName(p.name);
+    if (!nm.ok) { return bad('Profilname ungültig.'); }
+    if (!P.isNum(p.created, 0, 4102444800000)) { return bad('Zeitangabe ungültig.'); }
+    var out = { id: p.id, name: nm.value, created: p.created, updated: P.isNum(p.updated, 0, 4102444800000) ? p.updated : p.created, stats: validStats(p.stats), achievements: {}, saves: [] };
+    var ids = {};
+    if (P.isObj(p.achievements)) {
+      P.ACHIEVEMENTS.forEach(function (a) {
+        if (P.isNum(p.achievements[a.id], 0, 4102444800000)) { out.achievements[a.id] = p.achievements[a.id]; }
+      });
+    }
+    if (!Array.isArray(p.saves) || p.saves.length > P.CONFIG.limits.manualSaves + 1) { return bad('Zu viele Spielstände im Profil.'); }
+    for (var i = 0; i < p.saves.length; i++) {
+      var s = p.saves[i];
+      if (!P.isObj(s) || !P.Sec.isId(s.id) || (s.kind !== 'auto' && s.kind !== 'manual') || !P.isNum(s.savedAt, 0, 4102444800000)) { return bad('Spielstand-Eintrag ungültig.'); }
+      if (ids[s.id]) { return bad('Doppelte Spielstand-ID.'); }
+      ids[s.id] = 1;
+      var vg = S.validateGame(s.game);
+      if (!vg.ok) { return bad('Spielstand ungültig: ' + vg.error); }
+      out.saves.push({ id: s.id, kind: s.kind, savedAt: s.savedAt, game: vg.game });
+    }
+    return { ok: true, profile: out };
+  };
+
+  function validScores(list, onlyPid) {
+    var out = [];
+    if (!Array.isArray(list) || list.length > P.CONFIG.limits.highscores + 50) { return null; }
+    for (var i = 0; i < list.length; i++) {
+      var h = list[i];
+      if (!P.isObj(h) || !P.Sec.isId(h.id) || !P.Sec.isId(h.pid) || !P.SCENARIO_BY_ID[h.scen] || !P.isInt(h.score, 0, 100000) || typeof h.win !== 'boolean' ||
+          !P.isInt(h.week, 1, 40) || !P.isInt(h.prog, 0, 100) || !P.isNum(h.date, 0, 4102444800000)) { return null; }
+      if (onlyPid && h.pid !== onlyPid) { return null; }
+      var nm = P.Sec.cleanName(h.name);
+      if (!nm.ok) { return null; }
+      out.push({ id: h.id, pid: h.pid, name: nm.value, scen: h.scen, score: h.score, win: h.win, week: h.week, prog: h.prog, date: h.date });
+    }
+    return out;
+  }
+
+  S.validateDb = function (d) {
+    if (!P.isObj(d) || d.format !== 'pza-db') { return bad('Kein gültiger Datenbestand.'); }
+    if (typeof d.formatVersion === 'number' && d.formatVersion > P.FORMAT_VERSION) { return bad('Daten stammen aus einer neueren Version.'); }
+    if (d.formatVersion !== 1) { return bad('Unbekannte Formatversion.'); }
+    var db = emptyDb();
+    if (!Array.isArray(d.profiles) || d.profiles.length > P.CONFIG.limits.profiles) { return bad('Profilliste ungültig.'); }
+    var seen = {};
+    for (var i = 0; i < d.profiles.length; i++) {
+      var v = S.validateProfile(d.profiles[i]);
+      if (!v.ok) { return v; }
+      if (seen[v.profile.id]) { return bad('Doppelte Profil-ID.'); }
+      seen[v.profile.id] = 1;
+      db.profiles.push(v.profile);
+    }
+    var hs = validScores(d.highscores, null);
+    if (!hs) { return bad('Bestenliste ungültig.'); }
+    db.highscores = hs.filter(function (h) { return seen[h.pid]; });
+    db.activeProfile = (typeof d.activeProfile === 'string' && seen[d.activeProfile]) ? d.activeProfile : null;
+    if (P.isObj(d.settings)) {
+      if (['trend', 'numbers', 'none'].indexOf(d.settings.preview) >= 0) { db.settings.preview = d.settings.preview; }
+      if (['auto', 'on', 'off'].indexOf(d.settings.motion) >= 0) { db.settings.motion = d.settings.motion; }
+    }
+    return { ok: true, db: db };
+  };
+
+  S.validateBundle = function (b) {
+    if (!P.isObj(b) || b.format !== 'PZA-EXPORT') { return bad('Das ist keine Spielstand-Datei von Project Zombie Apocalypse.'); }
+    if (typeof b.formatVersion === 'number' && b.formatVersion > P.FORMAT_VERSION) { return bad('Die Datei stammt aus einer neueren Version des Spiels. Bitte das Spiel aktualisieren.'); }
+    if (b.formatVersion !== 1) { return bad('Unbekannte Formatversion.'); }
+    var vp = S.validateProfile(b.profile);
+    if (!vp.ok) { return vp; }
+    var hs = validScores(b.highscores === undefined ? [] : b.highscores, vp.profile.id);
+    if (!hs) { return bad('Bestenlisten-Einträge ungültig.'); }
+    return { ok: true, profile: vp.profile, highscores: hs };
+  };
+
+  /* ---------- Laden / Speichern ---------- */
+  S.init = function () {
+    S.available = probe();
+    S.db = emptyDb();
+    S.notice = '';
+    if (!S.available) {
+      S.lastError = 'Der Browser-Speicher ist gesperrt. Das Spiel läuft, speichert aber nur bis zum Schließen der Seite. Bitte regelmäßig exportieren.';
+      return;
+    }
+    var raw = null;
+    try { raw = ls.getItem(P.DB_KEY); } catch (e) { raw = null; }
+    if (raw) {
+      try {
+        var v = S.validateDb(JSON.parse(raw));
+        if (!v.ok) { throw new Error(v.error); }
+        S.db = v.db;
+      } catch (e2) {
+        S.notice = 'Die gespeicherten Daten waren beschädigt und wurden nicht geladen. Eine Kopie bleibt im Browser erhalten.';
+        try { ls.setItem(P.KEY_PREFIX + 'broken_backup_v1', raw); } catch (e3) { /* ignorieren */ }
+      }
+    }
+  };
+
+  S.save = function () {
+    var ok = false, json;
+    try {
+      json = JSON.stringify(S.db);
+      if (!S.available) { throw new Error('na'); }
+      ls.setItem(P.DB_KEY, json);
+      ok = ls.getItem(P.DB_KEY) === json;
+      if (!ok) { throw new Error('verify'); }
+      S.lastError = '';
+    } catch (e) {
+      ok = false;
+      if (S.available) { S.lastError = 'Speichern nicht möglich (Speicher voll oder gesperrt). Bitte jetzt den Spielstand exportieren.'; }
+    }
+    if (S.onSaveResult) { S.onSaveResult(ok); }
+    return ok;
+  };
+
+  /* Löscht ausschließlich eigene Schlüssel (Präfix pza_) */
+  S.wipeAll = function () {
+    var keys = [];
+    try {
+      for (var i = 0; i < ls.length; i++) {
+        var k = ls.key(i);
+        if (k && k.indexOf(P.KEY_PREFIX) === 0) { keys.push(k); }
+      }
+      keys.forEach(function (k) { ls.removeItem(k); });
+    } catch (e) { /* ignorieren */ }
+    S.db = emptyDb();
+  };
+
+  /* ---------- Export / Import ---------- */
+  S.makeBundle = function (profileId, saveId) {
+    var p = null;
+    S.db.profiles.forEach(function (x) { if (x.id === profileId) { p = x; } });
+    if (!p) { return null; }
+    var copy = JSON.parse(JSON.stringify(p));
+    if (saveId) { copy.saves = copy.saves.filter(function (s) { return s.id === saveId; }); }
+    return {
+      format: 'PZA-EXPORT', formatVersion: P.FORMAT_VERSION, appVersion: P.VERSION, exportedAt: new Date().toISOString(),
+      profile: copy,
+      highscores: S.db.highscores.filter(function (h) { return h.pid === profileId; })
+    };
+  };
+
+  S.findConflict = function (profile) {
+    var r = { sameId: null, sameName: null };
+    S.db.profiles.forEach(function (p) {
+      if (p.id === profile.id) { r.sameId = p; }
+      else if (p.name.toLowerCase() === profile.name.toLowerCase()) { r.sameName = p; }
+    });
+    return r;
+  };
+
+  /* mode: 'merge' (gleiche ID zusammenführen) | 'copy' (als neues Profil) */
+  S.importValidated = function (v, mode) {
+    var prof = v.profile, hs = v.highscores, added = 0, updated = 0;
+    var existing = S.findConflict(prof).sameId;
+    var snapshot = JSON.stringify(S.db);
+    try {
+      if (existing && mode === 'merge') {
+        prof.saves.forEach(function (s) {
+          var cur = null;
+          existing.saves.forEach(function (x) { if (x.id === s.id) { cur = x; } });
+          if (cur) {
+            if (s.savedAt > cur.savedAt) { cur.game = s.game; cur.savedAt = s.savedAt; updated++; }
+          } else if (s.kind === 'auto' && existing.saves.some(function (x) { return x.kind === 'auto'; })) {
+            var ca = existing.saves.filter(function (x) { return x.kind === 'auto'; })[0];
+            if (s.savedAt > ca.savedAt) { ca.game = s.game; ca.savedAt = s.savedAt; updated++; }
+          } else if (existing.saves.length < P.CONFIG.limits.manualSaves + 1) {
+            existing.saves.push(s); added++;
+          }
+        });
+        /* Statistik: größere Werte übernehmen */
+        ['games', 'wins', 'losses', 'bestScore', 'decisions'].forEach(function (k) { existing.stats[k] = Math.max(existing.stats[k], prof.stats[k]); });
+        Object.keys(prof.stats.scenarioWins).forEach(function (k) { existing.stats.scenarioWins[k] = Math.max(existing.stats.scenarioWins[k] || 0, prof.stats.scenarioWins[k]); });
+        Object.keys(prof.achievements).forEach(function (k) { if (!existing.achievements[k]) { existing.achievements[k] = prof.achievements[k]; } });
+        var have = {};
+        S.db.highscores.forEach(function (h) { have[h.id] = 1; });
+        hs.forEach(function (h) { if (!have[h.id]) { S.db.highscores.push(h); } });
+        existing.updated = Date.now();
+        S.db.activeProfile = existing.id;
+      } else {
+        if (S.db.profiles.length >= P.CONFIG.limits.profiles) { throw new Error('Maximale Profilanzahl erreicht.'); }
+        if (existing) {
+          prof.id = P.Sec.uid('p');
+          hs = hs.map(function (h) { h.pid = prof.id; h.id = P.Sec.uid('h'); return h; });
+        }
+        S.db.profiles.push(prof);
+        hs.forEach(function (h) { S.db.highscores.push(h); });
+        added = prof.saves.length;
+        S.db.activeProfile = prof.id;
+      }
+      trimScores();
+    } catch (e) {
+      S.db = JSON.parse(snapshot);
+      return { ok: false, error: e.message || 'Import fehlgeschlagen.' };
+    }
+    var saved = S.save();
+    return { ok: true, saved: saved, added: added, updated: updated };
+  };
+
+  function trimScores() {
+    S.db.highscores.sort(function (a, b) { return b.score - a.score || a.date - b.date; });
+    if (S.db.highscores.length > P.CONFIG.limits.highscores) { S.db.highscores.length = P.CONFIG.limits.highscores; }
+  }
+  S.trimScores = trimScores;
+
+  /* Liest den Text einer Importdatei, prüft Größe und Struktur. Führt nichts aus. */
+  S.parseImport = function (text, size) {
+    if (size > P.CONFIG.limits.importBytes) { return bad('Die Datei ist zu groß (maximal 1 MB).'); }
+    if (typeof text !== 'string' || text.length > P.CONFIG.limits.importBytes) { return bad('Die Datei ist zu groß (maximal 1 MB).'); }
+    var parsed;
+    try { parsed = JSON.parse(text); } catch (e) { return bad('Die Datei enthält kein gültiges JSON.'); }
+    return S.validateBundle(parsed);
+  };
+})(PZA);
+
+</script>
+<script>
+/* Project Zombie Apocalypse - Spielerprofile, Spielstände, Bestenliste */
+var PZA = PZA || {};
+(function (P) {
+  'use strict';
+  var S = P.Storage, L = P.CONFIG.limits;
+
+  function db() { return S.db; }
+
+  P.Profiles = {
+    list: function () { return db().profiles; },
+    get: function (id) {
+      var r = null;
+      db().profiles.forEach(function (p) { if (p.id === id) { r = p; } });
+      return r;
+    },
+    active: function () { return this.get(db().activeProfile); },
+
+    select: function (id) {
+      if (!this.get(id)) { return false; }
+      db().activeProfile = id;
+      S.save();
+      return true;
+    },
+
+    create: function (rawName) {
+      var nm = P.Sec.cleanName(rawName);
+      if (!nm.ok) { return nm; }
+      if (db().profiles.length >= L.profiles) { return { ok: false, error: 'Es sind höchstens ' + L.profiles + ' Profile möglich. Bitte ein Profil löschen.' }; }
+      var now = Date.now();
+      var p = {
+        id: P.Sec.uid('p'), name: nm.value, created: now, updated: now,
+        stats: { games: 0, wins: 0, losses: 0, bestScore: 0, decisions: 0, scenarioWins: {} },
+        achievements: {}, saves: []
+      };
+      db().profiles.push(p);
+      db().activeProfile = p.id;
+      S.save();
+      return { ok: true, profile: p };
+    },
+
+    rename: function (id, rawName) {
+      var p = this.get(id), nm = P.Sec.cleanName(rawName);
+      if (!p) { return { ok: false, error: 'Profil nicht gefunden.' }; }
+      if (!nm.ok) { return nm; }
+      p.name = nm.value;
+      p.updated = Date.now();
+      db().highscores.forEach(function (h) { if (h.pid === id) { h.name = nm.value; } });
+      S.save();
+      return { ok: true, profile: p };
+    },
+
+    /* Löscht Profil samt Spielständen, Statistik und Bestenlisten-Einträgen */
+    remove: function (id) {
+      var d = db(), n = d.profiles.length;
+      d.profiles = d.profiles.filter(function (p) { return p.id !== id; });
+      d.highscores = d.highscores.filter(function (h) { return h.pid !== id; });
+      if (d.activeProfile === id) { d.activeProfile = d.profiles.length ? d.profiles[0].id : null; }
+      S.save();
+      return d.profiles.length < n;
+    },
+
+    autoSave: function (p) {
+      var r = null;
+      p.saves.forEach(function (s) { if (s.kind === 'auto') { r = s; } });
+      return r;
+    },
+    manualSaves: function (p) { return p.saves.filter(function (s) { return s.kind === 'manual'; }); },
+
+    /* Autospeicherung des laufenden Spiels (ein Platz je Profil) */
+    upsertAuto: function (p, g) {
+      var a = this.autoSave(p), snap = JSON.parse(JSON.stringify(g));
+      if (a) { a.game = snap; a.savedAt = Date.now(); }
+      else { p.saves.push({ id: P.Sec.uid('s'), kind: 'auto', savedAt: Date.now(), game: snap }); }
+      p.updated = Date.now();
+      return S.save();
+    },
+
+    /* Manueller Spielstand: je Spiellauf ein Platz, damit wiederholtes Speichern nichts zumüllt */
+    saveManual: function (p, g) {
+      var mine = null, snap = JSON.parse(JSON.stringify(g));
+      this.manualSaves(p).forEach(function (s) { if (s.game.runId === g.runId) { mine = s; } });
+      if (mine) { mine.game = snap; mine.savedAt = Date.now(); }
+      else {
+        if (this.manualSaves(p).length >= L.manualSaves) {
+          return { ok: false, error: 'Es sind höchstens ' + L.manualSaves + ' manuelle Spielstände je Profil möglich. Bitte unter „Spiel laden“ einen löschen.' };
+        }
+        p.saves.push({ id: P.Sec.uid('s'), kind: 'manual', savedAt: Date.now(), game: snap });
+      }
+      p.updated = Date.now();
+      return { ok: true, saved: S.save() };
+    },
+
+    removeSave: function (p, saveId) {
+      p.saves = p.saves.filter(function (s) { return s.id !== saveId; });
+      return S.save();
+    },
+
+    /* Alle Spielstände aller Profile, neueste zuerst */
+    allSaves: function () {
+      var out = [];
+      db().profiles.forEach(function (p) {
+        p.saves.forEach(function (s) { out.push({ profile: p, save: s }); });
+      });
+      out.sort(function (a, b) { return b.save.savedAt - a.save.savedAt; });
+      return out;
+    },
+
+    /* Spielende: Statistik, Erfolge, Bestenliste, Autospeicherung. Liefert neue Erfolge. */
+    finishGame: function (p, g) {
+      var st = p.stats;
+      st.games++;
+      st.decisions += g.decisions;
+      if (g.status === 'won') {
+        st.wins++;
+        st.scenarioWins[g.scenario] = (st.scenarioWins[g.scenario] || 0) + 1;
+      } else { st.losses++; }
+      if (g.result.total > st.bestScore) { st.bestScore = g.result.total; }
+      var fresh = P.Game.newAchievements(g, p);
+      fresh.forEach(function (id) { p.achievements[id] = Date.now(); });
+      db().highscores.push({
+        id: P.Sec.uid('h'), pid: p.id, name: p.name, scen: g.scenario, score: g.result.total,
+        win: g.status === 'won', week: g.week, prog: g.stats.progress, date: Date.now()
+      });
+      S.trimScores();
+      this.upsertAuto(p, g);
+      return fresh;
+    },
+
+    /* Bestenliste: Punkte absteigend, dann Fortschritt, dann älterer Eintrag zuerst */
+    scores: function (scen, pid) {
+      var l = db().highscores.filter(function (h) { return (!scen || h.scen === scen) && (!pid || h.pid === pid); });
+      l.sort(function (a, b) { return b.score - a.score || b.prog - a.prog || a.date - b.date; });
+      return l;
+    }
+  };
+})(PZA);
+
+</script>
+<script>
+/* Project Zombie Apocalypse - Rendering (Canvas 2D): das animierte Projektbüro */
+var PZA = PZA || {};
+(function (P) {
+  'use strict';
+  var W = 960, H = 330;
+  var cv, ctx, running = false, reduced = false, last = 0, t = 0, dpr = 1;
+  var st = { zombie: 10, energy: 100, progress: 0, week: 1, weeks: 20, mode: 'play' };
+  var bubble = { text: '', who: 0, until: 0, next: 4 };
+  var confetti = [];
+  var ZSAY = ['Hirrrn …', 'Status-bericht …', 'Agiiile …', 'Meeting?', 'Budget … Budget …', 'Kaffeeee …'];
+  var HSAY = ['Kaffee?', 'Noch ein Meeting?', 'Das war so nicht geplant.', 'Ich bin im Call!', 'Ist das im Scope?', 'Bitte nicht beißen.'];
+
+  function lerp(a, b, k) { return a + (b - a) * k; }
+  function mix(c1, c2, k) { return [lerp(c1[0], c2[0], k), lerp(c1[1], c2[1], k), lerp(c1[2], c2[2], k)]; }
+  function rgb(c, a) { return 'rgba(' + Math.round(c[0]) + ',' + Math.round(c[1]) + ',' + Math.round(c[2]) + ',' + (a === undefined ? 1 : a) + ')'; }
+  function ramp(stops, z) {
+    for (var i = 0; i < stops.length - 1; i++) {
+      if (z <= stops[i + 1][0]) { return mix(stops[i][1], stops[i + 1][1], (z - stops[i][0]) / (stops[i + 1][0] - stops[i][0])); }
+    }
+    return stops[stops.length - 1][1];
+  }
+  function hash(n) { var x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); }
+
+  var WALL = [[0, [150, 205, 190]], [40, [196, 190, 128]], [70, [124, 86, 100]], [100, [66, 24, 40]]];
+  var FLOOR = [[0, [112, 92, 82]], [50, [84, 66, 62]], [100, [40, 28, 34]]];
+  var HAIR = ['#4b2e1f', '#222222', '#b5651d', '#7a3b2e', '#d9b34c', '#3a3a5a'];
+  var SHIRT = ['#4a90d9', '#e07a3f', '#7b5fc7', '#d94a6a', '#3aa88a', '#c9a227'];
+  /* Ab welchem Zombie-Level wird Figur i zum Zombie */
+  var TURN = [82, 66, 52, 38, 28, 18];
+
+  function isZombie(i) { return st.zombie > TURN[i]; }
+
+  function rrect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+  }
+
+  /* Comic-Figur. (x,y) = Fußpunkt der Körpermitte, s = Skalierung */
+  function person(i, x, y, s, zombie, ph, walking) {
+    var bob = reduced ? 0 : Math.sin(t * (zombie ? 2.2 : 3) + ph) * (zombie ? 2.5 : 1.5);
+    var sway = (zombie && !reduced) ? Math.sin(t * 1.6 + ph) * 0.08 : 0;
+    ctx.save();
+    ctx.translate(x, y + bob);
+    ctx.scale(s, s);
+    ctx.rotate(sway);
+    var skin = zombie ? '#8fcf6b' : '#f2c9a0', shirt = zombie ? '#6b7a5e' : SHIRT[i % 6];
+    ctx.lineWidth = 3; ctx.strokeStyle = '#1a1a1a'; ctx.lineJoin = 'round';
+    /* Beine */
+    if (walking) {
+      var sw = reduced ? 0 : Math.sin(t * 5 + ph) * 5;
+      ctx.fillStyle = '#34405a';
+      rrect(-12 + sw, -2, 11, 26, 4); ctx.fill(); ctx.stroke();
+      rrect(2 - sw, -2, 11, 26, 4); ctx.fill(); ctx.stroke();
+    }
+    /* Körper */
+    ctx.fillStyle = shirt;
+    rrect(-17, -48, 34, 50, 9); ctx.fill(); ctx.stroke();
+    if (zombie) { /* Risse im Hemd */
+      ctx.beginPath(); ctx.moveTo(-10, -20); ctx.lineTo(-4, -14); ctx.lineTo(-11, -8); ctx.stroke();
+    } else { ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.moveTo(-5, -48); ctx.lineTo(0, -38); ctx.lineTo(5, -48); ctx.closePath(); ctx.fill(); }
+    /* Arme */
+    ctx.fillStyle = skin;
+    if (zombie) {
+      var aw = reduced ? 0 : Math.sin(t * 2 + ph) * 4;
+      rrect(14, -42 + aw, 26, 9, 4); ctx.fill(); ctx.stroke();
+      rrect(14, -30 - aw, 24, 9, 4); ctx.fill(); ctx.stroke();
+    } else {
+      var ty = reduced ? 0 : Math.sin(t * 9 + ph) * 2;
+      rrect(-22, -40, 9, 26, 4); ctx.fill(); ctx.stroke();
+      rrect(13, -40 + ty, 9, 26, 4); ctx.fill(); ctx.stroke();
+    }
+    /* Kopf */
+    ctx.fillStyle = skin;
+    ctx.beginPath(); ctx.arc(0, -64, 20, 0, 6.2832); ctx.fill(); ctx.stroke();
+    if (zombie) {
+      ctx.fillStyle = '#ffffff';
+      ctx.beginPath(); ctx.arc(-8, -66, 6.5, 0, 6.2832); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(8, -64, 4.8, 0, 6.2832); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#111';
+      ctx.beginPath(); ctx.arc(-6.5, -65, 2.4, 0, 6.2832); ctx.fill();
+      ctx.beginPath(); ctx.arc(7, -63.5, 1.8, 0, 6.2832); ctx.fill();
+      ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.moveTo(-9, -53); ctx.lineTo(-4, -56); ctx.lineTo(0, -52); ctx.lineTo(5, -56); ctx.lineTo(9, -53); ctx.stroke();
+      ctx.strokeStyle = '#3a6a26'; ctx.beginPath(); ctx.moveTo(-2, -83); ctx.lineTo(6, -77); ctx.stroke();
+    } else {
+      ctx.fillStyle = HAIR[i % 6];
+      ctx.beginPath(); ctx.arc(0, -68, 20, Math.PI * 1.05, Math.PI * 1.95); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#111';
+      ctx.beginPath(); ctx.arc(-7, -63, 2.4, 0, 6.2832); ctx.fill();
+      ctx.beginPath(); ctx.arc(7, -63, 2.4, 0, 6.2832); ctx.fill();
+      ctx.lineWidth = 2.5; ctx.beginPath();
+      if (st.energy < 30) { ctx.arc(0, -50, 5, Math.PI * 1.15, Math.PI * 1.85); } else { ctx.arc(0, -55, 6, 0.2, Math.PI - 0.2); }
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function desk(x, y, i, z) {
+    var zom = isZombie(i);
+    /* Stuhl */
+    ctx.fillStyle = '#2f3b4a'; rrect(x - 30, y - 70, 60, 70, 10); ctx.fill();
+    person(i, x, y - 4, 1.05, zom, i * 1.7, false);
+    /* Tisch */
+    ctx.lineWidth = 3; ctx.strokeStyle = '#1a1a1a';
+    ctx.fillStyle = '#a87a4f'; rrect(x - 70, y - 22, 140, 20, 5); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#7f5a38'; ctx.fillRect(x - 64, y - 2, 10, 38); ctx.fillRect(x + 54, y - 2, 10, 38);
+    /* Monitor */
+    var flick = !reduced && z > 30 && hash(Math.floor(t * 8) + i * 7) < (z - 30) / 200;
+    var screenCol = z >= 61 ? (flick ? '#ffffff' : '#ff4d5e') : (flick ? '#222' : (z >= 31 ? '#ffd24a' : '#6fd3ff'));
+    ctx.fillStyle = '#2b2b33'; rrect(x - 26, y - 70, 52, 38, 5); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = screenCol; ctx.fillRect(x - 22, y - 66, 44, 28);
+    ctx.fillStyle = 'rgba(0,0,0,0.35)';
+    if (z >= 61) { ctx.font = 'bold 13px Trebuchet MS, Arial'; ctx.textAlign = 'center'; ctx.fillStyle = '#220'; ctx.fillText('ERROR', x, y - 47); }
+    else { ctx.fillRect(x - 18, y - 60, 20, 3); ctx.fillRect(x - 18, y - 53, 30, 3); ctx.fillRect(x - 18, y - 46, 24, 3); }
+    ctx.fillStyle = '#2b2b33'; ctx.fillRect(x - 5, y - 32, 10, 10);
+    /* Aktenstapel */
+    var n = Math.floor(z / 14);
+    for (var k = 0; k < n && k < 6; k++) {
+      ctx.fillStyle = k % 2 ? '#f4efe0' : '#e9e2c9';
+      ctx.fillRect(x + 36 - (k % 2) * 3, y - 28 - k * 6, 30, 6); ctx.strokeRect(x + 36 - (k % 2) * 3, y - 28 - k * 6, 30, 6);
+    }
+    /* Kaffeetasse */
+    ctx.fillStyle = '#fff'; ctx.fillRect(x - 62, y - 34, 11, 12); ctx.strokeRect(x - 62, y - 34, 11, 12);
+  }
+
+  var token = 0;
+  function loop(my) {
+    return function frame(ts) {
+      if (!running || my !== token) { return; }
+      if (ts - last >= 42) { /* ca. 24 Bilder pro Sekunde */
+        t += Math.min(0.1, (ts - last) / 1000);
+        last = ts;
+        draw();
+      }
+      if (!reduced) { window.requestAnimationFrame(frame); }
+    };
+  }
+
+  function draw() {
+    var z = st.zombie, k = z / 100;
+    ctx.setTransform(dpr * cv.width / (W * dpr), 0, 0, dpr * cv.height / (H * dpr), 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    ctx.lineWidth = 3; ctx.strokeStyle = '#1a1a1a'; ctx.lineJoin = 'round';
+    /* Wand und Boden */
+    ctx.fillStyle = rgb(ramp(WALL, z)); ctx.fillRect(0, 0, W, 225);
+    ctx.fillStyle = rgb(ramp(FLOOR, z)); ctx.fillRect(0, 225, W, H - 225);
+    ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fillRect(0, 222, W, 5);
+    /* Fenster mit Himmel */
+    var sky = ctx.createLinearGradient(0, 30, 0, 130);
+    sky.addColorStop(0, rgb(ramp([[0, [120, 200, 255]], [50, [235, 170, 110]], [100, [120, 20, 40]]], z)));
+    sky.addColorStop(1, rgb(ramp([[0, [210, 240, 255]], [50, [250, 210, 140]], [100, [60, 10, 30]]], z)));
+    ctx.fillStyle = sky; ctx.fillRect(40, 30, 150, 100);
+    ctx.save(); ctx.beginPath(); ctx.rect(40, 30, 150, 100); ctx.clip();
+    if (z > 60) { ctx.beginPath(); ctx.arc(150, 62, 16, 0, 6.2832); ctx.fillStyle = '#f2e6b0'; ctx.fill(); }
+    else {
+      var cx0 = 40 + (reduced ? 40 : (t * 6) % 190);
+      ctx.fillStyle = 'rgba(255,255,255,0.75)';
+      ctx.beginPath(); ctx.arc(cx0, 60, 14, 0, 6.2832); ctx.fill();
+      ctx.beginPath(); ctx.arc(cx0 + 16, 56, 18, 0, 6.2832); ctx.fill();
+    }
+    ctx.restore();
+    ctx.strokeStyle = '#1a1a1a'; ctx.strokeRect(40, 30, 150, 100); ctx.beginPath(); ctx.moveTo(115, 30); ctx.lineTo(115, 130); ctx.moveTo(40, 80); ctx.lineTo(190, 80); ctx.stroke();
+    /* Projektplan-Tafel mit Fortschritt */
+    ctx.fillStyle = '#f5f1e4'; rrect(690, 28, 230, 104, 6); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 12px Trebuchet MS, Arial'; ctx.textAlign = 'left';
+    ctx.fillText('PROJEKTPLAN  Woche ' + st.week + '/' + st.weeks, 700, 46);
+    for (var b = 0; b < 3; b++) {
+      ctx.fillStyle = 'rgba(0,0,0,0.12)'; ctx.fillRect(700, 56 + b * 16, 210, 9);
+      ctx.fillStyle = ['#4aa3df', '#7bc96f', '#e8a23b'][b];
+      ctx.fillRect(700, 56 + b * 16, Math.max(2, 210 * Math.min(100, st.progress) / 100 * (1 - b * 0.12)), 9);
+    }
+    ctx.fillStyle = '#1a1a1a'; ctx.fillText(st.progress + ' % fertig', 700, 120);
+    if (z > 55) { ctx.save(); ctx.translate(868, 100); ctx.rotate(-0.25); ctx.font = 'bold 20px Impact, Arial Black, sans-serif'; ctx.fillStyle = 'rgba(210,40,50,0.85)'; ctx.fillText('?!', 0, 0); ctx.restore(); }
+    /* Uhr */
+    ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(330, 60, 24, 0, 6.2832); ctx.fill(); ctx.stroke();
+    var ang = reduced ? 1 : t * (z > 60 ? 3 : 0.4);
+    ctx.beginPath(); ctx.moveTo(330, 60); ctx.lineTo(330 + Math.sin(ang) * 17, 60 - Math.cos(ang) * 17); ctx.moveTo(330, 60); ctx.lineTo(330 + Math.sin(ang / 12) * 11, 60 - Math.cos(ang / 12) * 11); ctx.stroke();
+    /* Warnschild */
+    if (z > 20) { ctx.fillStyle = '#f5c518'; ctx.beginPath(); ctx.moveTo(500, 40); ctx.lineTo(530, 90); ctx.lineTo(470, 90); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 26px Trebuchet MS, Arial'; ctx.textAlign = 'center'; ctx.fillText('!', 500, 84); }
+    /* Deckenlampen */
+    for (var l = 0; l < 4; l++) {
+      var on = !(z > 35 && !reduced && hash(Math.floor(t * 6) + l * 13) < (z - 35) / 130);
+      ctx.fillStyle = on ? 'rgba(255,248,200,0.95)' : 'rgba(60,60,60,0.9)';
+      ctx.fillRect(110 + l * 230, 0, 80, 9);
+    }
+    /* Arbeitsplätze */
+    ctx.strokeStyle = '#1a1a1a';
+    for (var d = 0; d < 4; d++) { desk(150 + d * 205, 236, d, z); }
+    /* laufende Figuren */
+    for (var wk = 4; wk < 6; wk++) {
+      var zom = isZombie(wk), speed = zom ? 14 : 30, range = 700, off = wk * 130;
+      var pos = reduced ? off + 60 : ((t * speed + off) % (range * 2));
+      var xx = pos < range ? pos : range * 2 - pos;
+      person(wk, 130 + xx, 306, 0.95, zom, wk * 2.1, true);
+    }
+    /* Schleichende Zombies im Vordergrund */
+    var crowd = Math.max(0, Math.min(7, Math.floor((z - 40) / 9)));
+    for (var c = 0; c < crowd; c++) {
+      var cx = 60 + hash(c * 3.3) * 840 + (reduced ? 0 : Math.sin(t * 0.8 + c) * 12);
+      person(c + 1, cx, 345, 1.1 + hash(c) * 0.25, true, c * 1.3, false);
+    }
+    /* Schleim */
+    if (z >= 81) { ctx.fillStyle = 'rgba(110,200,70,0.55)'; for (var m = 0; m < 6; m++) { ctx.beginPath(); ctx.ellipse(60 + hash(m) * 840, 250 + hash(m + 9) * 70, 26 + hash(m + 3) * 20, 7, 0, 0, 6.2832); ctx.fill(); } }
+    /* Sprechblase */
+    if (!reduced && t > bubble.next) {
+      bubble.who = Math.floor(hash(Math.floor(t)) * 4); bubble.until = t + 3.2; bubble.next = t + 6 + hash(Math.floor(t) + 5) * 5;
+      var zz = isZombie(bubble.who); var arr = zz ? ZSAY : HSAY;
+      bubble.text = arr[Math.floor(hash(Math.floor(t) + 2) * arr.length)];
+    }
+    if (bubble.text && t < bubble.until && !reduced) {
+      var bx = 150 + bubble.who * 205, by = 100;
+      ctx.font = 'bold 13px Trebuchet MS, Arial'; ctx.textAlign = 'center';
+      var tw = ctx.measureText(bubble.text).width + 18;
+      ctx.fillStyle = '#fff'; ctx.strokeStyle = '#1a1a1a'; rrect(bx - tw / 2, by - 24, tw, 26, 10); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(bx - 5, by + 1); ctx.lineTo(bx, by + 10); ctx.lineTo(bx + 5, by + 1); ctx.fill();
+      ctx.fillStyle = '#1a1a1a'; ctx.fillText(bubble.text, bx, by - 6);
+    }
+    /* Stimmung: Abdunklung, Alarmlicht, Vignette */
+    ctx.fillStyle = 'rgba(10,0,20,' + (k * 0.38).toFixed(3) + ')'; ctx.fillRect(0, 0, W, H);
+    if (z >= 61) {
+      var pulse = reduced ? 0.12 : 0.1 + 0.1 * Math.sin(t * 4);
+      ctx.fillStyle = 'rgba(255,30,50,' + pulse.toFixed(3) + ')'; ctx.fillRect(0, 0, W, H);
+      var ax = 480 + (reduced ? 0 : Math.sin(t * 3) * 380);
+      ctx.fillStyle = 'rgba(255,60,60,0.9)'; ctx.beginPath(); ctx.arc(ax, 10, 8, 0, 6.2832); ctx.fill();
+    }
+    var vg = ctx.createRadialGradient(W / 2, H / 2, H * 0.4, W / 2, H / 2, W * 0.62);
+    vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,' + (0.15 + k * 0.45).toFixed(3) + ')');
+    ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+    /* Endeffekte */
+    if (st.mode === 'win') { drawConfetti(); }
+    if (st.mode === 'lose') {
+      ctx.fillStyle = 'rgba(120,0,10,0.35)'; ctx.fillRect(0, 0, W, H);
+      ctx.save(); ctx.translate(W / 2, H / 2); ctx.rotate(-0.06);
+      ctx.font = 'bold 64px Impact, Arial Black, sans-serif'; ctx.textAlign = 'center'; ctx.lineWidth = 8; ctx.strokeStyle = '#000';
+      ctx.strokeText('GAME OVER', 0, 20); ctx.fillStyle = '#ff4d5e'; ctx.fillText('GAME OVER', 0, 20); ctx.restore();
+    }
+  }
+
+  function drawConfetti() {
+    if (!confetti.length) {
+      for (var i = 0; i < 90; i++) { confetti.push({ x: Math.random() * W, y: -Math.random() * H, v: 40 + Math.random() * 90, c: ['#ffd24a', '#7fe34a', '#4aa3df', '#ff5d8f', '#fff'][i % 5], r: Math.random() * 6 }); }
+    }
+    confetti.forEach(function (p) {
+      if (!reduced) { p.y += p.v * 0.045; p.x += Math.sin(p.y / 20 + p.r) * 0.8; if (p.y > H) { p.y = -10; } }
+      else { p.y = (p.r * 50) % H; }
+      ctx.fillStyle = p.c; ctx.fillRect(p.x, p.y, 7, 4);
+    });
+    ctx.save(); ctx.translate(W / 2, 70); ctx.font = 'bold 54px Impact, Arial Black, sans-serif'; ctx.textAlign = 'center'; ctx.lineWidth = 8; ctx.strokeStyle = '#1a1a1a';
+    ctx.strokeText('PROJEKT GERETTET!', 0, 0); ctx.fillStyle = '#7fe34a'; ctx.fillText('PROJEKT GERETTET!', 0, 0); ctx.restore();
+  }
+
+  function resize() {
+    if (!cv) { return; }
+    var rect = cv.getBoundingClientRect(), w = Math.max(240, rect.width || 480);
+    dpr = Math.min(2, window.devicePixelRatio || 1);
+    var pw = Math.round(w * dpr), ph = Math.round(w * dpr * H / W);
+    if (cv.width !== pw || cv.height !== ph) { cv.width = pw; cv.height = ph; }
+    if (running && reduced) { draw(); }
+  }
+
+  P.Scene = {
+    init: function (canvas) {
+      cv = canvas; ctx = cv.getContext('2d');
+      resize();
+      window.addEventListener('resize', resize);
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) { running = false; } else if (cv) { P.Scene.start(); }
+      });
+    },
+    set: function (stats, week, weeks, mode) {
+      st.zombie = stats.zombie; st.energy = stats.energy; st.progress = stats.progress;
+      st.week = week; st.weeks = weeks; st.mode = mode || 'play';
+      if (st.mode !== 'win') { confetti = []; }
+      if (reduced && running) { draw(); }
+    },
+    setReduced: function (v) {
+      reduced = !!v;
+      if (running) { this.start(); }
+    },
+    start: function () {
+      if (!cv) { return; }
+      resize();
+      running = true;
+      token++;
+      if (reduced) { draw(); } else { last = 0; window.requestAnimationFrame(loop(token)); }
+    },
+    stop: function () { running = false; },
+    resize: resize
+  };
+})(PZA);
+
+</script>
+<script>
+/* Project Zombie Apocalypse - Offline-Einrichtung (Service Worker) und Statusanzeige */
+var PZA = PZA || {};
+(function (P) {
+  'use strict';
+  var listeners = [];
+  var W = P.PWA = {
+    status: 'none', text: '', detail: '', reg: null,
+    onChange: function (fn) { listeners.push(fn); fn(W); },
+    set: function (status, text, detail) {
+      W.status = status; W.text = text; W.detail = detail || '';
+      listeners.forEach(function (fn) { fn(W); });
+    },
+    init: function () {
+      if (location.protocol === 'file:') {
+        W.set('local', '🟢 Lokale Datei', 'Diese Version läuft direkt aus der Datei und braucht keine Internetverbindung.');
+        return;
+      }
+      if (!('serviceWorker' in navigator) || !window.caches) {
+        W.set('none', '🔴 Offline noch nicht verfügbar', 'Dieser Browser oder diese Verbindung (nur HTTPS) unterstützt keine Offline-Einrichtung.');
+        return;
+      }
+      W.set('setup', '🟡 Offline-Einrichtung läuft', 'Die Spieldateien werden lokal gespeichert.');
+      navigator.serviceWorker.register('sw.js').then(function (reg) {
+        W.reg = reg;
+        reg.addEventListener('updatefound', function () {
+          var nw = reg.installing;
+          if (!nw) { return; }
+          W.set('setup', '🟡 Offline-Einrichtung läuft', 'Eine neue Version wird gespeichert.');
+          nw.addEventListener('statechange', function () { if (nw.state === 'activated') { W.check(); } });
+        });
+        return navigator.serviceWorker.ready;
+      }).then(function () { W.check(); }).catch(function () {
+        W.set('none', '🔴 Offline noch nicht verfügbar', 'Die Offline-Einrichtung konnte nicht gestartet werden (z. B. kein HTTPS).');
+      });
+    },
+    /* Fragt den Service Worker, ob alle Dateien im Cache liegen */
+    check: function () {
+      if (W.status === 'local') { return; }
+      var reg = W.reg;
+      var sw = reg && (reg.active || reg.waiting || reg.installing);
+      if (!sw) { W.set('none', '🔴 Offline noch nicht verfügbar', 'Der Service Worker ist noch nicht aktiv.'); return; }
+      var done = false, ch = new MessageChannel();
+      var timer = setTimeout(function () {
+        if (!done) { done = true; W.set('none', '🔴 Offline noch nicht verfügbar', 'Keine Antwort vom Service Worker.'); }
+      }, 5000);
+      ch.port1.onmessage = function (ev) {
+        if (done) { return; }
+        done = true; clearTimeout(timer);
+        if (ev.data && ev.data.ready) {
+          W.set('ready', '🟢 Offline bereit', 'Alle Spieldateien sind lokal gespeichert (Version ' + ev.data.version + '). Der Browser kann gespeicherte Daten bei Platzmangel trotzdem entfernen.');
+        } else {
+          W.set('none', '🔴 Offline noch nicht verfügbar', 'Die Dateien sind nicht vollständig gespeichert. Bitte die Seite mit Internetverbindung neu laden.');
+        }
+      };
+      try { sw.postMessage({ type: 'STATUS' }, [ch.port2]); } catch (e) { clearTimeout(timer); done = true; W.set('none', '🔴 Offline noch nicht verfügbar', 'Statusabfrage nicht möglich.'); }
+    },
+    /* Nach neuer Version suchen (ausdrücklich vom Nutzer ausgelöst) */
+    update: function () {
+      if (!W.reg) { return false; }
+      W.set('setup', '🟡 Offline-Einrichtung läuft', 'Es wird nach einer neuen Version gesucht.');
+      W.reg.update().then(function () { setTimeout(function () { W.check(); }, 1500); }).catch(function () { W.check(); });
+      return true;
+    }
+  };
+})(PZA);
+
+</script>
+<script>
+/* Project Zombie Apocalypse - Oberfläche */
+var PZA = PZA || {};
+(function (P) {
+  'use strict';
+  var S = P.Storage, PR = P.Profiles, G = P.Game, C = P.CONFIG;
+  var UI = P.UI = {};
+  var st = { game: null, profile: null, pending: null, screen: 'home', hud: null, ev: null, ticker: '', lastAch: [], scoreFilter: '' };
+  var view, stageEl, scoreFilterScen = '';
+
+  function $(id) { return document.getElementById(id); }
+  function clear(el) { while (el.firstChild) { el.removeChild(el.firstChild); } }
+  function h(tag, attrs, kids) {
+    var el = document.createElement(tag), k;
+    if (attrs) {
+      for (k in attrs) {
+        if (!Object.prototype.hasOwnProperty.call(attrs, k)) { continue; }
+        var v = attrs[k];
+        if (v === null || v === undefined || v === false) { continue; }
+        if (k === 'class') { el.className = v; }
+        else if (k === 'text') { el.textContent = v; }
+        else if (k.slice(0, 2) === 'on') { el.addEventListener(k.slice(2), v); }
+        else if (v === true) { el.setAttribute(k, ''); }
+        else { el.setAttribute(k, v); }
+      }
+    }
+    if (kids) {
+      (Array.isArray(kids) ? kids : [kids]).forEach(function (c) {
+        if (c === null || c === undefined || c === false) { return; }
+        el.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+      });
+    }
+    return el;
+  }
+  function btn(label, cls, fn, extra) {
+    var a = { type: 'button', class: 'btn' + (cls ? ' ' + cls : ''), onclick: fn };
+    if (extra) { for (var k in extra) { a[k] = extra[k]; } }
+    return h('button', a, label);
+  }
+  function reduced() { return document.body.classList.contains('reduce'); }
+  function fmtDate(ts) {
+    try { return new Date(ts).toLocaleString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }); }
+    catch (e) { return ''; }
+  }
+  function sgn(v) { return (v > 0 ? '+' : '') + v; }
+
+  /* ---------- Hinweise, Dialoge ---------- */
+  function toast(msg, err) {
+    var t = h('div', { class: 'toast' + (err ? ' err' : ''), role: err ? 'alert' : 'status', text: msg });
+    $('toasts').appendChild(t);
+    setTimeout(function () { if (t.parentNode) { t.parentNode.removeChild(t); } }, err ? 7000 : 3200);
+  }
+  var modalCancel = null;
+  function closeModal() { $('modal').hidden = true; clear($('modalBox')); modalCancel = null; }
+  function modal(title, nodes, buttons, onCancel) {
+    var box = $('modalBox');
+    clear(box);
+    box.appendChild(h('h3', { text: title }));
+    (nodes || []).forEach(function (n) { box.appendChild(typeof n === 'string' ? h('p', { text: n }) : n); });
+    var act = h('div', { class: 'actions' });
+    (buttons || []).forEach(function (b) {
+      act.appendChild(btn(b.label, b.cls, function () { closeModal(); if (b.fn) { b.fn(); } }));
+    });
+    box.appendChild(act);
+    modalCancel = onCancel || null;
+    $('modal').hidden = false;
+    var first = act.querySelector('.primary') || act.querySelector('button');
+    if (first) { first.focus(); }
+  }
+  function confirmBox(title, text, okLabel, onOk, danger) {
+    modal(title, [text], [{ label: 'Abbrechen' }, { label: okLabel, cls: danger ? 'danger' : 'primary', fn: onOk }]);
+  }
+  function infoBox(title, text) { modal(title, [text], [{ label: 'OK', cls: 'primary' }]); }
+  function askName(title, value, okLabel, onOk) {
+    var inp = h('input', { class: 'input', type: 'text', maxlength: String(C.limits.name), value: value || '', autocomplete: 'off', autocapitalize: 'words', spellcheck: 'false', 'aria-label': 'Fantasiename' });
+    var err = h('p', { class: 'muted', text: 'Bitte einen Fantasienamen verwenden, keine echten Namen oder personenbezogenen Angaben.' });
+    var box = $('modalBox');
+    clear(box);
+    box.appendChild(h('h3', { text: title }));
+    box.appendChild(inp);
+    box.appendChild(err);
+    var act = h('div', { class: 'actions' });
+    function go() {
+      var r = onOk(inp.value);
+      if (r && r.error) { err.textContent = r.error; err.style.color = 'var(--bad)'; inp.focus(); return; }
+      closeModal();
+    }
+    act.appendChild(btn('Abbrechen', '', closeModal));
+    act.appendChild(btn(okLabel, 'primary', go));
+    box.appendChild(act);
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+    $('modal').hidden = false;
+    modalCancel = null;
+    inp.focus();
+  }
+  function showBanner(msg) { $('bannerText').textContent = msg; $('banner').hidden = false; }
+  function hideBanner() { $('banner').hidden = true; }
+
+  /* ---------- Export / Import ---------- */
+  function slug(s) { return String(s).replace(/[ÄÖÜäöüß]/g, function (c) { return { 'Ä': 'Ae', 'Ö': 'Oe', 'Ü': 'Ue', 'ä': 'ae', 'ö': 'oe', 'ü': 'ue', 'ß': 'ss' }[c]; }).replace(/[^A-Za-z0-9_-]+/g, '_').slice(0, 24); }
+  function exportJson(pid, saveId) {
+    var b = S.makeBundle(pid, saveId);
+    if (!b) { toast('Es gibt noch nichts zu exportieren.', true); return null; }
+    return { json: JSON.stringify(b, null, 1), name: b.profile.name };
+  }
+  function doExport(pid, saveId) {
+    var ex = exportJson(pid, saveId);
+    if (!ex) { return; }
+    var fname = 'zombie-projekt-' + slug(ex.name) + '-' + new Date().toISOString().slice(0, 10) + '.json';
+    try {
+      var blob = new Blob([ex.json], { type: 'application/json' });
+      var a = h('a', { href: URL.createObjectURL(blob), download: fname });
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); if (a.parentNode) { a.parentNode.removeChild(a); } }, 4000);
+      toast('📤 Export gestartet: ' + fname);
+    } catch (e) { showTextExport(ex.json); }
+  }
+  function showTextExport(json) {
+    var ta = h('textarea', { readonly: true, 'aria-label': 'Spielstand als Text' });
+    ta.value = json;
+    modal('Spielstand als Text', ['Falls der Download blockiert wird: Text kopieren und in einer Datei mit der Endung .json speichern.', ta],
+      [{ label: 'Schließen', cls: 'primary' }]);
+    ta.focus(); ta.select();
+  }
+  function exportActive() {
+    var p = PR.active();
+    if (!p) { toast('Bitte zuerst ein Profil anlegen.', true); return; }
+    doExport(p.id, null);
+  }
+  var fileInput;
+  function pickImport() {
+    if (!fileInput) {
+      fileInput = h('input', { type: 'file', accept: '.json,application/json', hidden: true, 'aria-hidden': 'true' });
+      fileInput.addEventListener('change', function () {
+        var f = fileInput.files && fileInput.files[0];
+        fileInput.value = '';
+        if (!f) { return; }
+        if (f.size > C.limits.importBytes) { infoBox('Import nicht möglich', 'Die Datei ist zu groß (maximal 1 MB).'); return; }
+        var rd = new FileReader();
+        rd.onerror = function () { infoBox('Import nicht möglich', 'Die Datei konnte nicht gelesen werden.'); };
+        rd.onload = function () {
+          var v = S.parseImport(String(rd.result), f.size);
+          if (!v.ok) { infoBox('Import abgelehnt', v.error + ' Deine vorhandenen Daten wurden nicht verändert.'); return; }
+          confirmImport(v);
+        };
+        rd.readAsText(f);
+      });
+      document.body.appendChild(fileInput);
+    }
+    fileInput.click();
+  }
+  function confirmImport(v) {
+    var c = S.findConflict(v.profile), p = v.profile;
+    var lines = [
+      'Profil: ' + p.name,
+      'Spielstände: ' + p.saves.length + ', Bestenlisten-Einträge: ' + v.highscores.length,
+      'Gespielt: ' + p.stats.games + ' Projekte, davon ' + p.stats.wins + ' gewonnen'
+    ];
+    var info = h('ul', null, lines.map(function (l) { return h('li', { text: l }); }));
+    function run(mode) {
+      var r = S.importValidated(v, mode);
+      if (!r.ok) { infoBox('Import fehlgeschlagen', r.error + ' Deine vorhandenen Daten wurden nicht verändert.'); return; }
+      st.game = null; st.pending = null; st.profile = PR.active();
+      if (r.saved) { toast('📥 Import erfolgreich: ' + p.name + ' (' + r.added + ' neu, ' + r.updated + ' aktualisiert).'); }
+      else { toast('Import erledigt, aber nicht dauerhaft gespeichert. Bitte exportieren.', true); }
+      show('home');
+    }
+    if (c.sameId) {
+      modal('Profil existiert bereits', [
+        'Ein Profil mit derselben Kennung ist schon vorhanden („' + c.sameId.name + '“).', info,
+        'Zusammenführen übernimmt nur neuere Stände und ersetzt nichts Neueres. „Als Kopie“ legt ein zusätzliches Profil an.'
+      ], [{ label: 'Abbrechen' }, { label: 'Als Kopie importieren', fn: function () { run('copy'); } }, { label: 'Zusammenführen', cls: 'primary', fn: function () { run('merge'); } }]);
+    } else {
+      modal('Spielstand importieren?', [info, c.sameName ? 'Ein anderes Profil heißt ebenfalls so. Der Import wird als eigenes, getrenntes Profil angelegt.' : 'Es wird ein neues Profil angelegt.'],
+        [{ label: 'Abbrechen' }, { label: 'Importieren', cls: 'primary', fn: function () { run('copy'); } }]);
+    }
+  }
+
+  /* ---------- Navigation ---------- */
+  function applyMotion() {
+    var m = S.db.settings.motion, r;
+    if (m === 'on') { r = true; }
+    else if (m === 'off') { r = false; }
+    else { r = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); }
+    document.body.classList.toggle('reduce', r);
+    P.Scene.setReduced(r);
+  }
+  function setZl(z) { document.body.setAttribute('data-zl', String(P.zombieLevel(z).idx)); }
+
+  function show(screen) {
+    /* laufendes Spiel beim Verlassen sichern */
+    if (st.screen === 'game' && screen !== 'game' && st.game && st.profile && st.game.status === 'playing') { PR.upsertAuto(st.profile, st.game); }
+    if (screen !== st.screen && (screen === 'settings' || screen === 'load')) { st.from = (st.screen === 'game' && st.game && st.game.status === 'playing') ? 'game' : 'home'; }
+    st.screen = screen;
+    st.profile = PR.active();
+    P.Scene.stop();
+    clear(view);
+    var holder = $('stageHolder');
+    holder.appendChild(stageEl);
+    var map = { welcome: renderWelcome, home: renderHome, profiles: renderProfiles, scenarios: renderScenarios, game: renderGame, result: renderResult, load: renderLoad, scores: renderScores, settings: renderSettings, help: renderHelp, achievements: renderAchievements };
+    if (screen !== 'game') { setZl(screen === 'result' && st.game ? st.game.stats.zombie : 10); }
+    (map[screen] || renderHome)(view);
+    window.scrollTo(0, 0);
+    $('btnHome').hidden = (screen === 'home' || screen === 'welcome');
+  }
+  UI.show = show;
+
+  function backBtn(to) { return btn('◀ Zurück', 'small', function () { show(to || 'home'); }); }
+  function head(title, back) {
+    return h('div', { class: 'row', style: 'justify-content:space-between;margin-bottom:8px' }, [h('h2', { text: title, style: 'margin:0' }), backBtn(back)]);
+  }
+
+  /* ---------- Startseite ---------- */
+  function hero() {
+    return h('div', { class: 'hero' }, [
+      h('div', { class: 'logo' }, ['PROJECT ', h('span', { text: 'ZOMBIE' }), ' APOCALYPSE']),
+      h('div', { class: 'sub', text: 'Survive the Project. Defeat the Chaos.' })
+    ]);
+  }
+  function showStage(z, msg) {
+    stageEl.hidden = false;
+    P.Scene.set({ zombie: z, energy: 100, progress: 0 }, 1, C.weeks, 'play');
+    $('ticker').textContent = msg || '';
+    P.Scene.start();
+  }
+
+  function renderWelcome(v) {
+    v.appendChild(hero());
+    v.appendChild(stageEl); showStage(12, 'Willkommen im Büro. Bitte nicht die Kollegen füttern.');
+    var inp = h('input', { class: 'input', type: 'text', maxlength: String(C.limits.name), autocomplete: 'off', autocapitalize: 'words', spellcheck: 'false', placeholder: 'z. B. Captain Chaos', 'aria-label': 'Überlebensname' });
+    var err = h('p', { class: 'muted', text: 'Bitte verwende einen Fantasienamen und keine echten Namen oder personenbezogene Angaben.' });
+    function go() {
+      var r = PR.create(inp.value);
+      if (!r.ok) { err.textContent = r.error; err.style.color = 'var(--bad)'; inp.focus(); return; }
+      show('home');
+    }
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+    v.appendChild(h('div', { class: 'panel' }, [
+      h('h3', { text: 'Wie lautet dein Überlebensname?' }),
+      h('p', { class: 'muted', text: 'Beispiele: Captain Chaos, Zombie Hunter, Lord Deadline, Project Slayer' }),
+      inp, err,
+      h('div', { class: 'row' }, [btn('🧟 Los geht’s', 'primary', go), btn('📥 Spielstand importieren', '', pickImport)])
+    ]));
+    if (S.notice) { v.appendChild(h('div', { class: 'panel', text: S.notice })); }
+  }
+
+  function renderHome(v) {
+    var p = PR.active();
+    if (!p) { return renderWelcome(v); }
+    v.appendChild(hero());
+    v.appendChild(stageEl);
+    showStage(14, P.Msg.pickFrom('calm'));
+    var auto = PR.autoSave(p), canCont = auto && auto.game.status === 'playing';
+    var s = p.stats;
+    v.appendChild(h('div', { class: 'panel' }, [
+      h('h3', { text: 'Willkommen, ' + p.name + '!' }),
+      h('div', { class: 'muted', text: 'Projekte: ' + s.games + '  ·  Gewonnen: ' + s.wins + '  ·  Verloren: ' + s.losses + '  ·  Bestwert: ' + s.bestScore })
+    ]));
+    if (S.notice) { v.appendChild(h('div', { class: 'panel', text: S.notice })); }
+    var items = [];
+    if (canCont) {
+      var g = auto.game;
+      items.push(btn('▶ Spiel fortsetzen (' + P.SCENARIO_BY_ID[g.scenario].title + ', Woche ' + g.week + ')', 'primary', continueGame));
+    }
+    items.push(btn('🆕 Neues Spiel', canCont ? '' : 'primary', function () { show('scenarios'); }));
+    items.push(btn('📂 Spiel laden', '', function () { show('load'); }));
+    items.push(btn('👥 Profile', '', function () { show('profiles'); }));
+    items.push(btn('🏆 Bestenliste', '', function () { show('scores'); }));
+    items.push(btn('🎖️ Erfolge', '', function () { show('achievements'); }));
+    items.push(btn('📤 Spielstand exportieren', '', exportActive));
+    items.push(btn('📥 Spielstand importieren', '', pickImport));
+    items.push(btn('⚙️ Einstellungen', '', function () { show('settings'); }));
+    items.push(btn('❓ Spielanleitung', '', function () { show('help'); }));
+    v.appendChild(h('div', { class: 'menu' }, items));
+  }
+
+  /* ---------- Profile ---------- */
+  function renderProfiles(v) {
+    v.appendChild(head('Profile', 'home'));
+    var list = h('div', { class: 'grid' });
+    var act = PR.active();
+    PR.list().forEach(function (p) {
+      var isAct = act && act.id === p.id;
+      list.appendChild(h('div', { class: 'card' }, [
+        h('h3', { text: (isAct ? '✅ ' : '') + p.name }),
+        h('div', { class: 'muted', text: 'Kennung …' + p.id.slice(-4) + ' · Projekte: ' + p.stats.games + ' · Siege: ' + p.stats.wins + ' · Bestwert: ' + p.stats.bestScore }),
+        h('div', { class: 'row', style: 'margin-top:8px' }, [
+          btn(isAct ? 'Aktiv' : 'Wählen', isAct ? '' : 'primary small', function () { switchProfile(p.id); }, { disabled: isAct }),
+          btn('✏️ Umbenennen', 'small', function () {
+            askName('Profil umbenennen', p.name, 'Speichern', function (val) { var r = PR.rename(p.id, val); if (!r.ok) { return r; } toast('Profil umbenannt.'); show('profiles'); });
+          }),
+          btn('📤', 'small', function () { doExport(p.id, null); }, { 'aria-label': 'Profil exportieren', title: 'Profil exportieren' }),
+          btn('🗑️ Löschen', 'small danger', function () {
+            confirmBox('Profil löschen?', 'Das Profil „' + p.name + '“ wird mit allen Spielständen, Erfolgen und Bestenlisten-Einträgen unwiderruflich gelöscht. Tipp: Vorher exportieren.', 'Endgültig löschen', function () {
+              if (st.game && st.profile && st.profile.id === p.id) { st.game = null; }
+              PR.remove(p.id); toast('Profil gelöscht.'); show(PR.list().length ? 'profiles' : 'welcome');
+            }, true);
+          })
+        ])
+      ]));
+    });
+    v.appendChild(list);
+    v.appendChild(h('div', { class: 'row', style: 'margin-top:14px' }, [
+      btn('➕ Neues Profil', 'primary', function () {
+        askName('Neues Profil', '', 'Anlegen', function (val) {
+          if (st.game && st.profile && st.game.status === 'playing') { PR.upsertAuto(st.profile, st.game); }
+          var r = PR.create(val); if (!r.ok) { return r; }
+          st.game = null; st.pending = null; toast('Profil „' + r.profile.name + '“ angelegt.'); show('home');
+        });
+      }),
+      btn('📥 Importieren', '', pickImport)
+    ]));
+  }
+  function switchProfile(id) {
+    if (st.game && st.profile && st.game.status === 'playing') { PR.upsertAuto(st.profile, st.game); }
+    st.game = null; st.pending = null;
+    PR.select(id);
+    toast('Profil gewechselt.');
+    show('home');
+  }
+
+  /* ---------- Projektauswahl ---------- */
+  function stars(n) { return '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n); }
+  function renderScenarios(v) {
+    v.appendChild(head('Projekt wählen', 'home'));
+    var grid = h('div', { class: 'grid' });
+    P.SCENARIOS.forEach(function (sc) {
+      var s = {};
+      P.STATS.forEach(function (k) { s[k] = sc.start && sc.start[k] !== undefined ? sc.start[k] : C.start[k]; });
+      grid.appendChild(h('div', { class: 'card' }, [
+        h('h3', { text: sc.icon + ' ' + sc.title }),
+        h('div', { class: 'stars', text: stars(sc.diff) + ' ' + sc.diffName }),
+        h('p', { text: sc.desc }),
+        h('p', { class: 'muted', text: '⚠ ' + sc.challenge }),
+        h('div', { class: 'muted', text: 'Start: 💰 ' + s.budget + '  ⚡ ' + s.energy + '  🤝 ' + s.trust + '  🧟 ' + s.zombie + '  📈 ' + s.progress + ' %  ·  ' + (sc.weeks || C.weeks) + ' Wochen' }),
+        h('div', { style: 'margin-top:10px' }, [btn('▶ Projekt starten', 'primary', function () { startGame(sc.id); })])
+      ]));
+    });
+    v.appendChild(grid);
+  }
+
+  function startGame(id) {
+    var p = PR.active();
+    if (!p) { show('welcome'); return; }
+    var auto = PR.autoSave(p);
+    function go() {
+      st.game = G.newGame(id); st.pending = null; st.profile = p;
+      st.ticker = P.Msg.forState(st.game);
+      PR.upsertAuto(p, st.game);
+      show('game');
+    }
+    if (auto && auto.game.status === 'playing') {
+      confirmBox('Neues Projekt starten?', 'Dein laufendes Projekt (automatischer Spielstand) wird ersetzt. Manuell gespeicherte Spielstände bleiben erhalten.', 'Neu starten', go);
+    } else { go(); }
+  }
+  function continueGame() {
+    var p = PR.active(), auto = p && PR.autoSave(p);
+    if (!auto || auto.game.status !== 'playing') { toast('Es gibt kein laufendes Spiel.', true); return; }
+    loadGame(p, auto);
+  }
+  function loadGame(p, save) {
+    if (st.game && st.profile && st.game.status === 'playing' && st.profile.id !== p.id) { PR.upsertAuto(st.profile, st.game); }
+    if (PR.active() && PR.active().id !== p.id) { PR.select(p.id); }
+    st.game = JSON.parse(JSON.stringify(save.game));
+    st.pending = null; st.profile = p; st.lastAch = [];
+    st.ticker = st.game.status === 'playing' ? P.Msg.forState(st.game) : P.Msg.pickFrom(st.game.status === 'won' ? 'win' : 'lose_' + st.game.reason);
+    if (st.game.status === 'playing') { show('game'); } else { show('result'); }
+  }
+
+  /* ---------- Spielbildschirm ---------- */
+  var ORDER = ['budget', 'energy', 'trust', 'zombie', 'progress'];
+  function buildHud() {
+    var wrap = h('div', { id: 'hud' });
+    st.hud = {};
+    var wk = h('div', { class: 'stat' }, [h('div', { class: 'lab', text: '📅 Projektwoche' }), h('div', { class: 'val', id: 'hudWeek' }), h('div', { class: 'lvl', id: 'hudScen' })]);
+    wrap.appendChild(wk);
+    ORDER.forEach(function (k) {
+      var info = P.STAT_INFO[k];
+      var val = h('div', { class: 'val', text: '0' }), fill = h('div', { class: 'fill' }), lvl = k === 'zombie' ? h('div', { class: 'lvl' }) : null;
+      var tile = h('div', { class: 'stat ' + k, title: info.label }, [h('div', { class: 'lab', text: info.icon + ' ' + info.label }), val, h('div', { class: 'bar' }, fill), lvl]);
+      st.hud[k] = { tile: tile, val: val, fill: fill, lvl: lvl, cur: null };
+      wrap.appendChild(tile);
+    });
+    return wrap;
+  }
+  function setStat(k, to, instant) {
+    var ref = st.hud[k], from = ref.cur === null ? to : ref.cur;
+    ref.cur = to;
+    ref.fill.style.width = to + '%';
+    var crit = (k === 'zombie') ? to >= 61 : (k === 'progress' ? false : to < 20);
+    ref.tile.classList.toggle('crit', crit);
+    if (ref.lvl) { ref.lvl.textContent = P.zombieLevel(to).name; }
+    if (instant || reduced() || from === to) { ref.val.textContent = String(to); return; }
+    var t0 = null;
+    function step(now) {
+      if (t0 === null) { t0 = now; }
+      var f = Math.min(1, (now - t0) / 600);
+      ref.val.textContent = String(Math.round(from + (to - from) * f));
+      if (f < 1) { window.requestAnimationFrame(step); }
+    }
+    window.requestAnimationFrame(step);
+  }
+  function pop(k, d) {
+    if (!d) { return; }
+    var good = k === 'zombie' ? d < 0 : d > 0;
+    var s = h('span', { class: 'pop ' + (good ? 'good' : 'bad'), text: sgn(d) });
+    st.hud[k].tile.appendChild(s);
+    setTimeout(function () { if (s.parentNode) { s.parentNode.removeChild(s); } }, 1800);
+  }
+  function updateHud(instant, delta) {
+    var g = st.game;
+    ORDER.forEach(function (k) { setStat(k, g.stats[k], instant); });
+    if (delta) { ORDER.forEach(function (k) { pop(k, g.stats[k] - delta[k]); }); }
+    $('hudWeek').textContent = g.week + ' / ' + g.weeksTotal;
+    $('hudScen').textContent = P.SCENARIO_BY_ID[g.scenario].title;
+    setZl(g.stats.zombie);
+    P.Scene.set(g.stats, g.week, g.weeksTotal, g.status === 'won' ? 'win' : (g.status === 'lost' ? 'lose' : 'play'));
+  }
+
+  function chipClass(k, d) { return d === 0 ? 'neutral' : ((k === 'zombie' ? d < 0 : d > 0) ? 'good' : 'bad'); }
+  function previewChips(opt) {
+    var mode = S.db.settings.preview;
+    if (mode === 'none') { return null; }
+    var d = G.preview(st.game, opt), box = h('div', { class: 'chips' });
+    ['progress', 'budget', 'energy', 'trust', 'zombie'].forEach(function (k) {
+      var v = d[k];
+      if (!v) { return; }
+      var txt;
+      if (mode === 'numbers') { txt = P.STAT_INFO[k].icon + ' ' + sgn(v); }
+      else {
+        var a = Math.abs(v) >= 8 ? 2 : (Math.abs(v) >= 3 ? 1 : 0);
+        if (!a) { return; }
+        txt = P.STAT_INFO[k].icon + ' ' + (v > 0 ? '▲' : '▼').repeat(a);
+      }
+      box.appendChild(h('span', { class: 'chip ' + chipClass(k, v), text: txt, title: P.STAT_INFO[k].label }));
+    });
+    return box.childNodes.length ? box : null;
+  }
+  function deltaChips(d) {
+    var box = h('div', { class: 'chips' });
+    ['progress', 'budget', 'energy', 'trust', 'zombie'].forEach(function (k) {
+      if (d[k]) { box.appendChild(h('span', { class: 'chip ' + chipClass(k, d[k]), text: P.STAT_INFO[k].icon + ' ' + P.STAT_INFO[k].label + ' ' + sgn(d[k]) })); }
+    });
+    if (!box.childNodes.length) { box.appendChild(h('span', { class: 'chip neutral', text: 'Keine Veränderung' })); }
+    return box;
+  }
+
+  function renderEventArea() {
+    var box = st.ev, g = st.game;
+    clear(box);
+    if (st.pending) {
+      var r = st.pending;
+      var card = h('div', { class: 'eventcard result' }, [
+        h('span', { class: 'cat', text: 'Deine Entscheidung' }),
+        h('h3', { text: r.event.title }),
+        h('div', { class: 'res-title', text: '➜ ' + r.option.label }),
+        h('div', { class: 'quote', text: '„' + r.option.res + '“' }),
+        h('div', { class: 'sect', text: 'Auswirkungen der Entscheidung' }), deltaChips(r.delta)
+      ]);
+      var dr = r.drift, any = ORDER.some(function (k) { return dr[k]; });
+      if (any) { card.appendChild(h('div', { class: 'sect', text: 'Wochenroutine (Betrieb, Müdigkeit, wachsendes Chaos)' })); card.appendChild(deltaChips(dr)); }
+      if (r.newFlags.length) { card.appendChild(h('div', { class: 'sect', text: '⏳ Das wird dich später einholen … (siehe „Offene Risiken“).' })); }
+      var last = g.status !== 'playing';
+      card.appendChild(h('div', { style: 'margin-top:12px' }, [btn(last ? '🏁 Ergebnis ansehen ▶' : 'Weiter zur nächsten Woche ▶', 'primary', function () { nextStep(); }, { id: 'btnNext' })]));
+      box.appendChild(card);
+      var nb = card.querySelector('#btnNext'); if (nb) { setTimeout(function () { nb.focus(); }, 0); }
+      return;
+    }
+    var ev = G.event(g), cat = P.CATEGORIES[ev.cat];
+    var opts = h('div', { class: 'opts' });
+    ev.opts.forEach(function (o, i) {
+      var b = h('button', { type: 'button', class: 'opt', onclick: function () { choose(i); } }, [
+        h('span', { class: 'k', text: 'ABC'.charAt(i) }), h('span', { class: 'lbl', text: o.label }), previewChips(o)
+      ]);
+      opts.appendChild(b);
+    });
+    box.appendChild(h('div', { class: 'eventcard' }, [
+      h('span', { class: 'cat', text: cat.icon + ' ' + cat.name + ' · Woche ' + g.week }),
+      h('h3', { text: ev.title }), h('div', { class: 'txt', text: ev.text }), opts
+    ]));
+    renderRisks(box);
+  }
+  function renderRisks(box) {
+    var keys = Object.keys(st.game.flags);
+    if (!keys.length) { return; }
+    var wrap = h('div', { class: 'risks' }, [h('span', { class: 'muted', text: '⏳ Offene Risiken:' })]);
+    keys.forEach(function (k) { wrap.appendChild(h('span', { class: 'risk', text: Object.prototype.hasOwnProperty.call(P.FLAGS, k) ? P.FLAGS[k] : k })); });
+    box.appendChild(wrap);
+  }
+
+  function renderHistory() {
+    var ul = $('history'), g = st.game;
+    if (!ul) { return; }
+    clear(ul);
+    if (!g.history.length) { ul.appendChild(h('li', { class: 'muted', text: 'Noch keine Entscheidungen. Der Spaß beginnt gleich.' })); return; }
+    g.history.slice().reverse().forEach(function (e) {
+      var ev = P.EVENT_BY_ID[e.e];
+      if (!ev) { return; }
+      var bits = ORDER.filter(function (k) { return e.d[k]; }).map(function (k) { return P.STAT_INFO[k].icon + sgn(e.d[k]); }).join(' ');
+      ul.appendChild(h('li', { text: 'Woche ' + e.w + ': ' + ev.title + ' ➜ ' + ev.opts[e.o].label + '  (' + bits + ')' }));
+    });
+  }
+
+  function renderGame(v) {
+    var g = st.game;
+    if (!g) { show('home'); return; }
+    v.appendChild(buildHud());
+    var layout = h('div', { id: 'gameLayout' });
+    var stageBox = h('div', { class: 'g-stage' }, stageEl);
+    st.ev = h('div', { class: 'g-event' });
+    var hist = h('details', { class: 'panel g-hist', open: true }, [h('summary', { text: '📜 Ereignisverlauf' }), h('ol', { id: 'history' })]);
+    var bar = h('div', { class: 'g-bar' }, h('div', { id: 'bottombar' }, [
+      btn('💾 Spiel speichern', '', manualSave), btn('📂 Spiel laden', '', function () { show('load'); }),
+      btn('📤 Exportieren', '', exportActive), btn('🏠 Hauptmenü', '', function () { show('home'); }),
+      btn('⚙️ Einstellungen', '', function () { show('settings'); }),
+      UI.hasLibrary ? h('a', { class: 'btn', href: '../../', text: '📚 Bibliothek', onclick: function () { if (st.game && st.profile && st.game.status === 'playing') { PR.upsertAuto(st.profile, st.game); } } }) : null
+    ]));
+    layout.appendChild(stageBox); layout.appendChild(st.ev); layout.appendChild(hist); layout.appendChild(bar);
+    v.appendChild(layout);
+    stageEl.hidden = false;
+    $('ticker').textContent = st.ticker || P.Msg.forState(g);
+    updateHud(true);
+    renderEventArea();
+    renderHistory();
+    P.Scene.start();
+  }
+
+  function choose(i) {
+    var g = st.game, p = st.profile;
+    if (!g || st.pending || g.status !== 'playing') { return; }
+    var before = {};
+    P.STATS.forEach(function (k) { before[k] = g.stats[k]; });
+    var r = G.decide(g, i);
+    if (!r) { return; }
+    st.pending = r;
+    st.lastAch = [];
+    if (g.status === 'playing') { PR.upsertAuto(p, g); }
+    else { st.lastAch = PR.finishGame(p, g); }
+    var newWeekMsg = P.Msg.forState(g);
+    st.ticker = g.status === 'playing' ? newWeekMsg : P.Msg.pickFrom(g.status === 'won' ? 'win' : 'lose_' + g.reason);
+    $('ticker').textContent = st.ticker;
+    updateHud(false, before);
+    renderEventArea();
+    renderHistory();
+    if (!S.available || S.lastError) { /* Warnhinweis erscheint über onSaveResult */ }
+  }
+  function nextStep() {
+    st.pending = null;
+    if (st.game.status !== 'playing') { show('result'); return; }
+    renderEventArea();
+    window.scrollTo(0, 0);
+  }
+
+  function manualSave() {
+    var p = st.profile, g = st.game;
+    if (!p || !g) { return; }
+    var r = PR.saveManual(p, g);
+    if (!r.ok) { toast(r.error, true); return; }
+    if (r.saved) { toast('💾 Spielstand gespeichert (Woche ' + g.week + ').'); }
+    else { offerExport('Der Spielstand konnte nicht im Browser gespeichert werden.'); }
+  }
+  function offerExport(reason) {
+    modal('Speichern nicht möglich', [reason + ' Du kannst deinen Fortschritt jetzt als JSON-Datei sichern.'],
+      [{ label: 'Später' }, { label: '📤 Jetzt exportieren', cls: 'primary', fn: exportActive }]);
+  }
+
+  /* ---------- Ergebnis ---------- */
+  function renderResult(v) {
+    var g = st.game, p = st.profile;
+    if (!g || g.status === 'playing') { show('home'); return; }
+    var win = g.status === 'won', sc = P.SCENARIO_BY_ID[g.scenario];
+    v.appendChild(h('div', { class: 'panel result-head' }, [
+      h('div', { class: 'big ' + (win ? 'win' : 'lose'), text: win ? '🏆 Projekt gerettet!' : '💀 Projekt gescheitert' }),
+      h('div', { text: G.reasonText(g.reason) }),
+      h('p', { class: 'quote', text: '„' + (st.ticker && st.ticker.length ? st.ticker : P.Msg.pickFrom(win ? 'win' : 'lose_' + g.reason)) + '“' })
+    ]));
+    v.appendChild(stageEl); stageEl.hidden = false;
+    P.Scene.set(g.stats, g.week, g.weeksTotal, win ? 'win' : 'lose'); P.Scene.start();
+    var rows = [
+      ['Spieler', p ? p.name : ''], ['Projekt', sc.title], ['Ergebnis', win ? 'Erfolg' : 'Misserfolg'],
+      ['Projektfortschritt', g.stats.progress + ' %'], ['Verbleibendes Budget', g.stats.budget], ['Teamenergie', g.stats.energy],
+      ['Stakeholder-Vertrauen', g.stats.trust], ['Zombie-Level', g.stats.zombie + ' (' + P.zombieLevel(g.stats.zombie).name + ')'],
+      ['Entscheidungen', g.decisions], ['Projektwoche', g.week + ' von ' + g.weeksTotal]
+    ];
+    var t1 = h('table', null, rows.map(function (r) { return h('tr', null, [h('th', { text: r[0] }), h('td', { text: String(r[1]) })]); }));
+    var res = g.result || G.score(g);
+    var t2 = h('table', null, res.parts.map(function (r) { return h('tr', null, [h('th', { text: r.label }), h('td', { text: sgn(r.v) })]); }));
+    t2.appendChild(h('tr', null, [h('th', { text: 'Schwierigkeitsfaktor' }), h('td', { text: '× ' + res.mult })]));
+    v.appendChild(h('div', { class: 'grid', style: 'margin-top:14px' }, [
+      h('div', { class: 'panel' }, [h('h3', { text: 'Ergebnis' }), t1]),
+      h('div', { class: 'panel' }, [h('h3', { text: 'Gesamtscore' }), h('div', { class: 'score', text: String(res.total) }), t2])
+    ]));
+    if (st.lastAch.length) {
+      var ach = h('div', { class: 'panel' }, [h('h3', { text: '🎖️ Neue Erfolge' })]);
+      st.lastAch.forEach(function (id) {
+        P.ACHIEVEMENTS.forEach(function (a) { if (a.id === id) { ach.appendChild(h('div', { class: 'ach' }, [h('span', { class: 'ic', text: a.icon }), h('div', null, [h('b', { text: a.name }), h('div', { class: 'muted', text: a.desc })])])); } });
+      });
+      v.appendChild(ach);
+    }
+    v.appendChild(h('div', { class: 'row' }, [
+      btn('🔁 Nochmal: ' + sc.title, 'primary', function () { startGame(g.scenario); }),
+      btn('🆕 Anderes Projekt', '', function () { show('scenarios'); }),
+      btn('🏆 Bestenliste', '', function () { scoreFilterScen = g.scenario; show('scores'); }),
+      btn('📤 Exportieren', '', exportActive),
+      btn('🏠 Hauptmenü', '', function () { show('home'); })
+    ]));
+  }
+
+  /* ---------- Spiel laden ---------- */
+  function statusTag(g) {
+    return h('span', { class: 'tag ' + (g.status === 'won' ? 'win' : (g.status === 'lost' ? 'lose' : 'play')), text: g.status === 'won' ? 'Gewonnen' : (g.status === 'lost' ? 'Verloren' : 'Läuft') });
+  }
+  function renderLoad(v) {
+    v.appendChild(head('📂 Spiel laden', st.from || 'home'));
+    var all = PR.allSaves();
+    if (!all.length) { v.appendChild(h('div', { class: 'panel', text: 'Noch keine Spielstände vorhanden. Starte ein neues Spiel oder importiere eine Datei.' })); v.appendChild(btn('📥 Spielstand importieren', '', pickImport)); return; }
+    var list = h('div', { class: 'savelist' });
+    all.forEach(function (x) {
+      var g = x.save.game, sc = P.SCENARIO_BY_ID[g.scenario];
+      list.appendChild(h('div', { class: 'card save' }, [
+        h('div', { class: 'info' }, [
+          h('div', null, [statusTag(g), h('span', { class: 'tag', text: x.save.kind === 'auto' ? 'Automatisch' : 'Manuell' }), h('b', { text: x.profile.name })]),
+          h('div', { text: sc.title + ' · Woche ' + g.week + '/' + g.weeksTotal + ' · Fortschritt ' + g.stats.progress + ' %' }),
+          h('div', { class: 'muted', text: 'Gespeichert: ' + fmtDate(x.save.savedAt) })
+        ]),
+        h('div', { class: 'row' }, [
+          btn(g.status === 'playing' ? '▶ Laden' : '👁 Ansehen', 'primary small', function () { loadGame(x.profile, x.save); }),
+          btn('📤', 'small', function () { doExport(x.profile.id, x.save.id); }, { 'aria-label': 'Exportieren', title: 'Diesen Spielstand exportieren' }),
+          btn('🗑️', 'small danger', function () {
+            confirmBox('Spielstand löschen?', 'Dieser Spielstand wird unwiderruflich gelöscht.', 'Löschen', function () { PR.removeSave(x.profile, x.save.id); show('load'); }, true);
+          }, { 'aria-label': 'Löschen', title: 'Löschen' })
+        ])
+      ]));
+    });
+    v.appendChild(list);
+    v.appendChild(h('div', { class: 'row', style: 'margin-top:12px' }, [btn('📥 Spielstand importieren', '', pickImport)]));
+  }
+
+  /* ---------- Bestenliste ---------- */
+  function renderScores(v) {
+    v.appendChild(head('🏆 Bestenliste', 'home'));
+    var sel = h('select', { class: 'input', 'aria-label': 'Projekt filtern', style: 'max-width:340px' }, [h('option', { value: '', text: 'Alle Projekte' })]);
+    P.SCENARIOS.forEach(function (sc) { sel.appendChild(h('option', { value: sc.id, text: sc.title })); });
+    sel.value = scoreFilterScen;
+    sel.addEventListener('change', function () { scoreFilterScen = sel.value; show('scores'); });
+    v.appendChild(h('div', { class: 'panel' }, [h('div', { class: 'row' }, [h('label', { text: 'Projekt: ' }), sel]),
+      h('div', { class: 'muted', text: 'Sortierung: Punkte absteigend, bei Gleichstand höherer Fortschritt, dann der ältere Eintrag. Nur lokale Daten dieses Browsers.' })]));
+    var list = PR.scores(scoreFilterScen, null).slice(0, 25);
+    if (!list.length) { v.appendChild(h('div', { class: 'panel', text: 'Noch keine Einträge. Schließe ein Projekt ab, um die Liste zu füllen.' })); return; }
+    var act = PR.active();
+    var tb = h('table', null, [h('tr', null, ['#', 'Spieler', 'Projekt', 'Punkte', 'Ergebnis', 'Woche', 'Datum'].map(function (t) { return h('th', { text: t }); }))]);
+    list.forEach(function (e, i) {
+      tb.appendChild(h('tr', { class: act && act.id === e.pid ? 'me' : '' }, [
+        h('td', { text: String(i + 1) }), h('td', { text: e.name }), h('td', { text: P.SCENARIO_BY_ID[e.scen].title }), h('td', { text: String(e.score) }),
+        h('td', { text: e.win ? '🏆 Erfolg' : '💀 ' + e.prog + ' %' }), h('td', { text: String(e.week) }), h('td', { text: fmtDate(e.date) })
+      ]));
+    });
+    v.appendChild(h('div', { class: 'panel tablewrap' }, tb));
+  }
+
+  function renderAchievements(v) {
+    v.appendChild(head('🎖️ Erfolge', 'home'));
+    var p = PR.active();
+    var box = h('div', { class: 'panel' });
+    P.ACHIEVEMENTS.forEach(function (a) {
+      var got = p && p.achievements[a.id];
+      box.appendChild(h('div', { class: 'ach' + (got ? '' : ' off') }, [h('span', { class: 'ic', text: got ? a.icon : '🔒' }), h('div', null, [h('b', { text: a.name }), h('div', { class: 'muted', text: a.desc + (got ? ' · erreicht am ' + fmtDate(got) : '') })])]));
+    });
+    v.appendChild(box);
+  }
+
+  /* ---------- Einstellungen ---------- */
+  function select(label, key, options) {
+    var sel = h('select', { class: 'input', 'aria-label': label }, options.map(function (o) { return h('option', { value: o[0], text: o[1] }); }));
+    sel.value = S.db.settings[key];
+    sel.addEventListener('change', function () { S.db.settings[key] = sel.value; S.save(); applyMotion(); toast('Einstellung gespeichert.'); });
+    return h('label', { class: 'field' }, [label, sel]);
+  }
+  function renderSettings(v) {
+    v.appendChild(head('⚙️ Einstellungen', st.from || 'home'));
+    var off = h('div', { class: 'panel' }, [h('h3', { text: 'Offline-Status' }), h('div', { class: 'badge', id: 'offBadge2', text: P.PWA.text }), h('p', { class: 'muted', id: 'offDetail', text: P.PWA.detail })]);
+    var offBtns = h('div', { class: 'row' });
+    if (location.protocol !== 'file:') {
+      offBtns.appendChild(btn('🔄 Status prüfen', 'small', function () { P.PWA.check(); }));
+      offBtns.appendChild(btn('⬇️ Nach Update suchen', 'small', function () { if (!P.PWA.update()) { toast('Update-Suche nicht möglich.', true); } }));
+    }
+    off.appendChild(offBtns);
+    var store = h('div', { class: 'panel' }, [h('h3', { text: 'Speicher' }),
+      h('p', { text: S.available ? '✅ Browser-Speicher verfügbar. Spielstände liegen nur in diesem Browser auf diesem Gerät.' : '⚠️ Browser-Speicher gesperrt. Das Spiel läuft, speichert aber nicht dauerhaft. Bitte regelmäßig exportieren.' }),
+      h('p', { class: 'muted', id: 'estimate', text: '' })]);
+    if (navigator.storage && navigator.storage.persist) {
+      store.appendChild(btn('🔒 Dauerhaften Speicher anfragen', 'small', function () {
+        navigator.storage.persist().then(function (ok) { toast(ok ? 'Der Browser schützt die Daten jetzt vor automatischem Löschen.' : 'Der Browser hat die Anfrage nicht bewilligt.', !ok); });
+      }));
+    }
+    if (navigator.storage && navigator.storage.estimate) {
+      navigator.storage.estimate().then(function (e) { var el = $('estimate'); if (el && e && e.usage !== undefined) { el.textContent = 'Belegt: ca. ' + Math.round(e.usage / 1024) + ' KB.'; } });
+    }
+    var data = h('div', { class: 'panel' }, [h('h3', { text: 'Daten' }), h('div', { class: 'row' }, [
+      btn('📤 Aktives Profil exportieren', '', exportActive), btn('📥 Importieren', '', pickImport),
+      btn('📝 Export als Text', 'small', function () { var p = PR.active(); if (!p) { return; } var ex = exportJson(p.id, null); if (ex) { showTextExport(ex.json); } }),
+      btn('🗑️ Alle Spieldaten löschen', 'danger', function () {
+        confirmBox('Alle Daten löschen?', 'Alle Profile, Spielstände, Erfolge und Bestenlisten dieses Spiels werden aus diesem Browser gelöscht. Andere Anwendungen sind nicht betroffen. Tipp: Vorher exportieren.', 'Alles löschen', function () {
+          S.wipeAll(); st.game = null; st.profile = null; st.pending = null; toast('Alle Spieldaten wurden gelöscht.'); show('welcome');
+        }, true);
+      })
+    ])]);
+    v.appendChild(h('div', { class: 'grid' }, [
+      h('div', { class: 'panel' }, [h('h3', { text: 'Anzeige' }),
+        select('Vorschau der Auswirkungen', 'preview', [['trend', 'Tendenz (▲ ▼)'], ['numbers', 'Genaue Zahlen (einfacher)'], ['none', 'Keine Vorschau (schwerer)']]),
+        select('Animationen', 'motion', [['auto', 'Automatisch (Systemeinstellung)'], ['on', 'Reduziert'], ['off', 'Volle Animation']])]),
+      off, store
+    ]));
+    v.appendChild(data);
+    v.appendChild(h('div', { class: 'panel muted', text: P.NAME + ' · Version ' + P.VERSION + ' · Spielstandformat ' + P.FORMAT_VERSION + ' · Alle Daten bleiben lokal. Es werden keine Daten übertragen.' }));
+  }
+
+  function renderHelp(v) {
+    v.appendChild(head('❓ Spielanleitung', 'home'));
+    var lines = [
+      ['Ziel', 'Bringe dein IT-Projekt auf 100 % Fortschritt, bevor die Wochen ablaufen und bevor es zum Zombie-Projekt wird.'],
+      ['Ablauf', 'Jede Runde ist eine Projektwoche. Du bekommst ein Ereignis mit drei Optionen. Jede Entscheidung verändert mehrere Kennzahlen. Danach läuft die Wochenroutine: Budget und Energie sinken, das Chaos wächst.'],
+      ['Kennzahlen', '💰 Budget, ⚡ Teamenergie, 🤝 Vertrauen und 🧟 Zombie-Level liegen zwischen 0 und 100. 📈 Fortschritt muss 100 erreichen.'],
+      ['Zombie-Level', 'Je höher das Chaos, desto langsamer der Fortschritt. Ab 61 leidet zusätzlich die Teamenergie, ab 81 auch Vertrauen und Budget. Bei 100 ist das Spiel verloren.'],
+      ['Niederlage', 'Zombie-Level 100, Teamenergie 0, Budget 0, Vertrauen 0 oder Zeit abgelaufen. Ein einzelnes Ereignis wirft dich nie sofort aus dem Spiel: Du bekommst vorher eine Warnung.'],
+      ['Sieg', 'Wird der Fortschritt 100 erreicht, zählt das immer zuerst als Erfolg, auch wenn in derselben Woche andere Werte kritisch sind.'],
+      ['Langzeitfolgen', 'Manche Entscheidungen (z. B. Prüfung überspringen) hinterlassen ein offenes Risiko. Es wird unter dem Ereignis angezeigt und kann später zurückkommen.'],
+      ['Strategie', 'Schnell ist selten billig. Wer nur auf Fortschritt drückt, landet im Chaos. Wer nur vorsichtig ist, verpasst den Termin.'],
+      ['Bedienung', 'Maus, Touch oder Tastatur (Tasten 1, 2, 3 wählen die Optionen A, B, C; Enter geht weiter).'],
+      ['Speichern', 'Nach jeder Entscheidung wird automatisch gespeichert. Zusätzlich gibt es manuelle Spielstände, Export und Import als JSON-Datei.']
+    ];
+    v.appendChild(h('div', { class: 'panel' }, lines.map(function (l) { return h('p', null, [h('b', { text: l[0] + ': ' }), l[1]]); })));
+  }
+
+  /* ---------- Start ---------- */
+  function onKey(e) {
+    if (e.key === 'Escape' && !$('modal').hidden) { var c = modalCancel; closeModal(); if (c) { c(); } return; }
+    if (!$('modal').hidden || st.screen !== 'game' || st.pending || !st.game) { return; }
+    if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT')) { return; }
+    var n = { '1': 0, '2': 1, '3': 2, a: 0, b: 1, c: 2 }[e.key.toLowerCase()];
+    if (n !== undefined) { choose(n); }
+  }
+
+  /* Bibliothek nur anbieten, wenn das Spiel in ihrer Ordnerstruktur liegt (…/games/<spiel>/) */
+  function inLibrary() {
+    var parts = decodeURIComponent(location.pathname).split('/');
+    if (/\.html?$/i.test(parts[parts.length - 1]) || parts[parts.length - 1] === '') { parts.pop(); }
+    return parts.length >= 2 && parts[parts.length - 2].toLowerCase() === 'games';
+  }
+  UI.hasLibrary = inLibrary();
+
+  UI.init = function () {
+    view = $('view'); stageEl = $('stage');
+    if (!UI.hasLibrary) { $('libLink').hidden = true; }
+    S.init();
+    S.onSaveResult = function (ok) {
+      if (!ok) { showBanner(S.lastError || 'Speichern nicht möglich.'); } else { hideBanner(); }
+    };
+    P.Scene.init($('scene'));
+    applyMotion();
+    if (window.matchMedia) {
+      var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+      if (mq.addEventListener) { mq.addEventListener('change', applyMotion); }
+    }
+    $('btnHome').addEventListener('click', function () { show('home'); });
+    $('bannerExport').addEventListener('click', exportActive);
+    $('modal').addEventListener('click', function (e) { if (e.target === $('modal')) { var c = modalCancel; closeModal(); if (c) { c(); } } });
+    document.addEventListener('keydown', onKey);
+    P.PWA.onChange(function (w) {
+      $('offBadge').textContent = w.text || '';
+      $('offBadge').title = w.detail || '';
+      var b2 = $('offBadge2'), d2 = $('offDetail');
+      if (b2) { b2.textContent = w.text; }
+      if (d2) { d2.textContent = w.detail; }
+    });
+    P.PWA.init();
+    if (!S.available) { showBanner(S.lastError); }
+    window.addEventListener('beforeunload', function () { if (st.game && st.profile && st.game.status === 'playing' && !st.pending) { PR.upsertAuto(st.profile, st.game); } });
+    st.profile = PR.active();
+    show(st.profile ? 'home' : 'welcome');
+  };
+
+  UI.init();
+})(PZA);
+
+</script>
+</body>
+</html>
