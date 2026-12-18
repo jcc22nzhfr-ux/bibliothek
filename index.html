@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#16181d">
+  <meta name="referrer" content="no-referrer">
+  <title>Bibliothek</title>
+  <meta name="description" content="Deine Spiele. Deine Abenteuer.">
+  <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#spiele">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <img class="brand-icon" src="./assets/icons/favicon.svg" alt="" width="44" height="44">
+        <div>
+          <h1 class="brand-title">Bibliothek</h1>
+          <p class="brand-sub">Deine Spiele. Deine Abenteuer.</p>
+        </div>
+      </div>
+      <div class="header-tools">
+        <label class="search" for="search">
+          <span class="visually-hidden">Spiele suchen</span>
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input id="search" type="search" placeholder="Titel, Beschreibung, Kategorie …" autocomplete="off" autocapitalize="off" spellcheck="false">
+        </label>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Darstellung wechseln">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <div id="notices" aria-live="polite"></div>
+
+    <nav class="toolbar" aria-label="Filter">
+      <div id="category-bar" class="chips" role="group" aria-label="Kategorien"></div>
+      <div class="selects">
+        <label class="field">
+          <span>Status</span>
+          <select id="status-filter">
+            <option value="all">Alle</option>
+            <option value="available">Verfügbar</option>
+            <option value="development">In Entwicklung</option>
+            <option value="coming-soon">In Planung</option>
+            <option value="maintenance">Wartung</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Sortierung</span>
+          <select id="sort">
+            <option value="alpha">Alphabetisch</option>
+            <option value="category">Kategorie</option>
+            <option value="newest">Zuletzt hinzugefügt</option>
+          </select>
+        </label>
+        <button id="fav-filter" class="chip" type="button" aria-pressed="false">♥ Favoriten</button>
+      </div>
+    </nav>
+
+    <section id="recent-section" class="recent" aria-labelledby="recent-title" hidden>
+      <h2 id="recent-title" class="section-title">Zuletzt gespielt</h2>
+      <ul id="recent-list" class="recent-list"></ul>
+    </section>
+
+    <section id="spiele" aria-labelledby="games-title" tabindex="-1">
+      <div class="section-head">
+        <h2 id="games-title" class="section-title">Spiele</h2>
+        <p id="result-count" class="muted" aria-live="polite"></p>
+      </div>
+      <div id="game-grid" class="grid"></div>
+      <div id="empty-state" class="empty" hidden></div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Favoriten und Einstellungen bleiben ausschließlich in diesem Browser gespeichert.</p>
+  </footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <button class="icon-btn modal-close" type="button" data-close="1" aria-label="Schließen">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="./js/games.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

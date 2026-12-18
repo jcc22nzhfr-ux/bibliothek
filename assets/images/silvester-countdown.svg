@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Silvester Countdown">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101530"/>
+      <stop offset="1" stop-color="#2b1646"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g stroke-width="3" stroke-linecap="round" fill="none">
+    <g stroke="#facc15" opacity=".9"><path d="M120 110v-28M120 110l20-20M120 110l-20-20M120 110h28M120 110h-28M120 110l20 20M120 110l-20 20"/></g>
+    <g stroke="#22d3ee" opacity=".9"><path d="M520 90v-24M520 90l17-17M520 90l-17-17M520 90h24M520 90h-24M520 90l17 17M520 90l-17 17"/></g>
+    <g stroke="#f472b6" opacity=".8"><path d="M560 250v-20M560 250l14-14M560 250l-14-14M560 250h20M560 250h-20"/></g>
+  </g>
+  <circle cx="320" cy="180" r="92" fill="none" stroke="#8b5cf6" stroke-width="6"/>
+  <circle cx="320" cy="180" r="76" fill="#161a36"/>
+  <path d="M320 180V124M320 180l36 22" stroke="#22d3ee" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="320" cy="180" r="8" fill="#facc15"/>
+  <g fill="#facc15" opacity=".9">
+    <circle cx="320" cy="116" r="4"/><circle cx="384" cy="180" r="4"/><circle cx="320" cy="244" r="4"/><circle cx="256" cy="180" r="4"/>
+  </g>
+</svg>

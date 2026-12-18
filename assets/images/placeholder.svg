@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Platzhalter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#262a35"/>
+      <stop offset="1" stop-color="#1b1e27"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="320" cy="180" r="70" fill="none" stroke="#8b5cf6" stroke-width="3" opacity=".6"/>
+  <path d="M296 160h48v40h-48z" fill="none" stroke="#22d3ee" stroke-width="3" opacity=".8"/>
+  <path d="M306 180h28M320 166v28" stroke="#22d3ee" stroke-width="3" opacity=".8"/>
+</svg>
