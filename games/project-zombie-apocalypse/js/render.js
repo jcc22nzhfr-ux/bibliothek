@@ -631,6 +631,23 @@ var PZA = PZA || {};
       running = false;
       if (interactive) { dropAll(); this.setInteractive(false); } /* beendet alle Haltezustände und Sprechblasen */
     },
-    resize: resize
+    resize: resize,
+    /* Zeichnet das Büro einmal auf eine fremde Zeichenfläche (Spielanleitung), ohne den Zustand der Hauptszene zu verändern.
+       time fehlt: ruhiges Standbild. time (Sekunden) gesetzt: bewegtes Bild zu diesem Zeitpunkt. */
+    snapshot: function (canvas, stats, week, weeks, mode, time) {
+      var sv = { cv: cv, ctx: ctx, dpr: dpr, st: st, reduced: reduced, interactive: interactive, t: t, bubble: bubble, confetti: confetti };
+      try {
+        cv = canvas; ctx = canvas.getContext('2d'); dpr = 1;
+        st = { zombie: stats.zombie, energy: stats.energy === undefined ? 100 : stats.energy, progress: stats.progress, week: week, weeks: weeks, mode: mode || 'play' };
+        reduced = time === undefined; interactive = false; t = time || 0;
+        bubble = { text: '', who: 0, until: 0, next: 1e9 };
+        confetti = snapConfetti;
+        draw();
+        snapConfetti = confetti;
+      } finally {
+        cv = sv.cv; ctx = sv.ctx; dpr = sv.dpr; st = sv.st; reduced = sv.reduced; interactive = sv.interactive; t = sv.t; bubble = sv.bubble; confetti = sv.confetti;
+      }
+    }
   };
+  var snapConfetti = [];
 })(PZA);

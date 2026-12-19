@@ -795,7 +795,8 @@ var PZA = PZA || {};
       ['Ton', 'Musik und Geräusche passen sich dem Zombie-Level an. 🔊 oben schaltet den Ton an oder aus, die Lautstärken stellst du unter „Einstellungen“ ein. Auf dem iPad den Stummschalter beachten.'],
       ['Speichern', 'Nach jeder Entscheidung wird automatisch gespeichert. Zusätzlich gibt es manuelle Spielstände, Export und Import als JSON-Datei.']
     ];
-    v.appendChild(h('div', { class: 'panel' }, lines.map(function (l) { return h('p', null, [h('b', { text: l[0] + ': ' }), l[1]]); })));
+    if (P.Help) { P.Help.render(v, h, reduced()); }
+    v.appendChild(h('details', { class: 'panel hlp-rules', open: true }, [h('summary', { text: '📖 Alle Regeln im Überblick' })].concat(lines.map(function (l) { return h('p', null, [h('b', { text: l[0] + ': ' }), l[1]]); }))));
   }
 
   /* ---------- Start ---------- */

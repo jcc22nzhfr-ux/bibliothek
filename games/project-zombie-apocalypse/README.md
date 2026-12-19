@@ -5,7 +5,7 @@
 | Angabe | Wert |
 |---|---|
 | Spielname | Project Zombie Apocalypse |
-| Version | 1.1.1 (Spielstandformat 1) |
+| Version | 1.3.0 (Spielstandformat 1), Änderungen siehe `CHANGELOG.md` |
 | Ton | Musik und Geräusche, live erzeugt mit Web Audio (`js/audio.js`), keine Audiodateien. 🔊/🔇 in der Kopfleiste, Lautstärken unter „Einstellungen“. |
 | Schlüsselpräfix localStorage | `pza_` (Spielstände unter `pza_save_v1`) |
 | Einstieg | `index.html` |
@@ -155,6 +155,7 @@ index.html                               Einstieg (PWA)
 manifest.webmanifest                     Web-App-Manifest
 sw.js                                    Service Worker (Offline-Cache, versioniert)
 project-zombie-apocalypse-offline.html   Eigenständige Datei
+CHANGELOG.md                             Änderungsprotokoll
 css/style.css                            Gestaltung, Responsive Layout
 js/                                      Spielcode (Regeln, Ereignisse, Speicherung, Oberfläche)
 icons/                                   App-Icons
