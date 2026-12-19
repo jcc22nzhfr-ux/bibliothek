@@ -27,14 +27,14 @@ var BIBLIOTHEK_GAMES = [
   {
     id: "project-zombie",
     title: "Project Zombie Apocalypse",
-    description: "Überlebe den ganz normalen IT-Projektwahnsinn. Rette dein Projekt vor Budgetkürzungen, Scope Creep und dem Lenkungskreis des Grauens.",
+    description: "Humorvolles, rundenbasiertes IT-Projektmanagement-Survival-Spiel. Du führst ein fiktives Projekt in 16 bis 20 Wochen auf 100 % Fortschritt, bevor Budget, Energie oder Vertrauen leer sind oder das Projekt zum Zombie wird.",
     categories: ["Strategie", "Simulation", "Fun & Chaos"],
     path: "./games/project-zombie-apocalypse/",
     image: "./assets/images/project-zombie.svg",
     status: "available",
     added: "2026-12-18",
-    version: "1.0.0",
-    instructions: "Du leitest ein fiktives IT-Projekt und musst es in 16 bis 20 Spielwochen auf 100 % Fortschritt bringen.\nJede Runde ist eine Woche: Wähle bei der Ereigniskarte eine von drei Entscheidungen.\nBehalte Budget, Teamenergie, Vertrauen und Zombie-Level im Blick. Fällt ein Wert auf 0 oder steigt das Zombie-Level auf 100, ist das Spiel verloren."
+    version: "1.2.0",
+    instructions: "Ziel ist, das Projekt auf 100 % Fortschritt zu bringen.\nDu gibst einen Fantasienamen ein, wählst eines von fünf Projekten und entscheidest jede Woche bei einer Ereigniskarte zwischen drei Optionen (A, B, C), die Budget, Teamenergie, Vertrauen, Zombie-Level und Fortschritt verändern.\nGesteuert wird per Maus, Touch oder Tastatur (1/2/3 oder A/B/C, Enter, Esc).\nSieg: Fortschritt 100 %. Niederlage: Zombie-Level 100, Teamenergie 0, Budget 0, Vertrauen 0 oder Zeit abgelaufen."
   },
   {
     id: "it-landscape",
