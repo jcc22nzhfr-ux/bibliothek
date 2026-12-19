@@ -226,6 +226,7 @@ var PZA = PZA || {};
     stageEl.hidden = false;
     P.Scene.set({ zombie: z, energy: 100, progress: 0 }, 1, C.weeks, 'play');
     $('ticker').textContent = msg || '';
+    P.Scene.setInteractive(true); /* nur im Hauptmenü: Figuren anfassen und anklicken */
     P.Scene.start();
   }
 

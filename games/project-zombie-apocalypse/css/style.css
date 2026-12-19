@@ -49,6 +49,8 @@ h3 { font-size: 1.3rem; }
 /* Bühne (Canvas) */
 #stage { border: 3px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 5px 0 var(--line); background: #000; margin-bottom: 14px; }
 #scene { display: block; width: 100%; height: auto; aspect-ratio: 960 / 330; }
+/* Hauptmenü: Figuren sind anfassbar. Kein Scrollen, Zoomen oder Textmarkieren beim Ziehen auf der Szene. */
+#scene.pz-int { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
 #ticker { padding: 8px 12px; background: rgba(0, 0, 0, 0.55); font-style: italic; color: #e8f3dd; min-height: 2.6em; }
 
 /* Startseite */

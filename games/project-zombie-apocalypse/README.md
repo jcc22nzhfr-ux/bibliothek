@@ -5,7 +5,8 @@
 | Angabe | Wert |
 |---|---|
 | Spielname | Project Zombie Apocalypse |
-| Version | 1.0.0 (Spielstandformat 1) |
+| Version | 1.1.1 (Spielstandformat 1) |
+| Ton | Musik und Geräusche, live erzeugt mit Web Audio (`js/audio.js`), keine Audiodateien. 🔊/🔇 in der Kopfleiste, Lautstärken unter „Einstellungen“. |
 | Schlüsselpräfix localStorage | `pza_` (Spielstände unter `pza_save_v1`) |
 | Einstieg | `index.html` |
 | Eigenständige Datei | `project-zombie-apocalypse-offline.html` |
