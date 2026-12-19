@@ -1,6 +1,6 @@
 /* Project Zombie Apocalypse - Service Worker (nur für den eigenen Spielordner) */
 'use strict';
-var VERSION = '1.1.0';
+var VERSION = '1.1.1';
 var CACHE_PREFIX = 'pza-cache-';
 var CACHE = CACHE_PREFIX + 'v' + VERSION;
 var ASSETS = [

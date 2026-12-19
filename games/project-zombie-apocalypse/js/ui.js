@@ -707,10 +707,12 @@ var PZA = PZA || {};
     var b = $('btnSound'), on = P.Audio && P.Audio.isOn();
     if (!b) { return; }
     if (!P.Audio || !P.Audio.supported) { b.hidden = true; return; }
-    b.textContent = on ? '🔊' : '🔇';
+    var wait = P.Audio.waiting();
+    b.textContent = wait ? '🔊 Klick für Ton' : (on ? '🔊' : '🔇');
+    b.classList.toggle('hint', wait);
     b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    b.setAttribute('aria-label', on ? 'Ton ausschalten' : 'Ton einschalten');
-    b.title = on ? 'Ton ausschalten' : 'Ton einschalten';
+    b.setAttribute('aria-label', wait ? 'Ton starten' : (on ? 'Ton ausschalten' : 'Ton einschalten'));
+    b.title = wait ? 'Der Browser startet Ton erst nach einem Klick' : (on ? 'Ton ausschalten' : 'Ton einschalten');
     var cb = $('sndOn'); if (cb) { cb.checked = !!on; }
   }
   function soundPanel() {
@@ -826,7 +828,13 @@ var PZA = PZA || {};
       if (mq.addEventListener) { mq.addEventListener('change', applyMotion); }
     }
     $('btnHome').addEventListener('click', function () { show('home'); });
-    $('btnSound').addEventListener('click', function () { if (P.Audio) { P.Audio.toggle(); updateSoundBtn(); snd('click'); } });
+    $('btnSound').addEventListener('click', function () {
+      if (!P.Audio) { return; }
+      /* Hat genau dieser Klick den Ton erst freigeschaltet, nicht gleich wieder ausschalten */
+      if (Date.now() - P.Audio.unlockedAt() < 800) { updateSoundBtn(); return; }
+      P.Audio.toggle(); updateSoundBtn(); snd('click');
+    });
+    if (P.Audio && P.Audio.onChange) { P.Audio.onChange(updateSoundBtn); }
     updateSoundBtn();
     /* Klick-Geräusch für normale Schaltflächen (Entscheidungen haben eigene Klänge) */
     document.addEventListener('click', function (e) {

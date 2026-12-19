@@ -4,7 +4,7 @@ var PZA = PZA || {};
   'use strict';
 
   P.NAME = 'Project Zombie Apocalypse';
-  P.VERSION = '1.1.0';
+  P.VERSION = '1.1.1';
   P.FORMAT_VERSION = 1;
   P.KEY_PREFIX = 'pza_';
   P.DB_KEY = 'pza_save_v1';

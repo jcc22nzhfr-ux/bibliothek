@@ -668,12 +668,15 @@ var PZA = PZA || {};
     E.setVol('master', cfg.on ? cfg.master : 0);
     E.setVol('music', cfg.music); E.setVol('sfx', cfg.sfx); E.setVol('amb', cfg.amb);
   }
+  function create() {
+    if (E || !AC || failed) { return E; }
+    try { E = Engine(new AC(), false); } catch (e) { failed = true; return null; }
+    applyVol();
+    return E;
+  }
   function ensure() {
     if (!AC || failed || !unlocked) { return null; }
-    if (!E) {
-      try { E = Engine(new AC(), false); } catch (e) { failed = true; return null; }
-      applyVol();
-    }
+    if (!create()) { return null; }
     if (E.ctx.state === 'suspended' && !document.hidden) { try { E.ctx.resume(); } catch (e3) { /* ignorieren */ } }
     return E;
   }
@@ -718,14 +721,31 @@ var PZA = PZA || {};
   /* nach „Alle Spieldaten löschen“: Standardwerte */
   Au.reset = function () { loadCfg(); applyVol(); if (cfg.on) { applyScreen(); } };
 
-  /* Browser erlauben Ton erst nach einer Nutzereingabe */
+  /* Browser erlauben Ton meist erst nach einer Nutzereingabe */
+  var unlockedAt = 0, listeners = [];
+  function notify() { listeners.forEach(function (fn) { try { fn(); } catch (e) { /* ignorieren */ } }); }
   function unlock() {
     if (unlocked) { return; }
-    unlocked = true;
+    unlocked = true; unlockedAt = Date.now();
     document.removeEventListener('pointerdown', unlock, true);
     document.removeEventListener('keydown', unlock, true);
     document.removeEventListener('touchend', unlock, true);
     if (cfg.on) { applyScreen(); }
+    notify();
+  }
+  /* true, solange der Ton an ist, aber noch auf den ersten Klick wartet */
+  Au.waiting = function () { return !!AC && !failed && cfg.on && !unlocked; };
+  Au.unlockedAt = function () { return unlockedAt; };
+  Au.onChange = function (fn) { listeners.push(fn); };
+  /* Beim Laden sofort versuchen: Erlaubt der Browser die Wiedergabe schon (Autoplay-Einstellung), startet die Musik ohne Klick */
+  function tryAutostart() {
+    if (!cfg.on || !create()) { return; }
+    var ctx = E.ctx;
+    function check() { if (!unlocked && ctx.state === 'running') { unlock(); } }
+    check();
+    if (!unlocked) {
+      try { var p = ctx.resume(); if (p && p.then) { p.then(check, function () { /* bleibt gesperrt bis zum ersten Klick */ }); } } catch (e) { /* ignorieren */ }
+    }
   }
   document.addEventListener('pointerdown', unlock, true);
   document.addEventListener('keydown', unlock, true);
@@ -737,4 +757,5 @@ var PZA = PZA || {};
   });
 
   loadCfg();
+  tryAutostart();
 })(PZA);
