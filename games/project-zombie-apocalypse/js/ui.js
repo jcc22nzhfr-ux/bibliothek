@@ -42,9 +42,12 @@ var PZA = PZA || {};
     catch (e) { return ''; }
   }
   function sgn(v) { return (v > 0 ? '+' : '') + v; }
+  /* Ton: fehlt das Modul, läuft das Spiel stumm weiter */
+  function snd(name, delay) { if (P.Audio) { P.Audio.sfx(name, delay); } }
 
   /* ---------- Hinweise, Dialoge ---------- */
   function toast(msg, err) {
+    if (err) { snd('error'); }
     var t = h('div', { class: 'toast' + (err ? ' err' : ''), role: err ? 'alert' : 'status', text: msg });
     $('toasts').appendChild(t);
     setTimeout(function () { if (t.parentNode) { t.parentNode.removeChild(t); } }, err ? 7000 : 3200);
@@ -63,6 +66,7 @@ var PZA = PZA || {};
     box.appendChild(act);
     modalCancel = onCancel || null;
     $('modal').hidden = false;
+    snd('wipe');
     var first = act.querySelector('.primary') || act.querySelector('button');
     if (first) { first.focus(); }
   }
@@ -92,7 +96,7 @@ var PZA = PZA || {};
     modalCancel = null;
     inp.focus();
   }
-  function showBanner(msg) { $('bannerText').textContent = msg; $('banner').hidden = false; }
+  function showBanner(msg) { if ($('banner').hidden) { snd('error'); } $('bannerText').textContent = msg; $('banner').hidden = false; }
   function hideBanner() { $('banner').hidden = true; }
 
   /* ---------- Export / Import ---------- */
@@ -200,6 +204,7 @@ var PZA = PZA || {};
     var map = { welcome: renderWelcome, home: renderHome, profiles: renderProfiles, scenarios: renderScenarios, game: renderGame, result: renderResult, load: renderLoad, scores: renderScores, settings: renderSettings, help: renderHelp, achievements: renderAchievements };
     if (screen !== 'game') { setZl(screen === 'result' && st.game ? st.game.stats.zombie : 10); }
     (map[screen] || renderHome)(view);
+    if (P.Audio) { P.Audio.setScreen(st.screen === 'game' && !st.game ? 'home' : st.screen); }
     window.scrollTo(0, 0);
     $('btnHome').hidden = (screen === 'home' || screen === 'welcome');
   }
@@ -414,6 +419,7 @@ var PZA = PZA || {};
     $('hudWeek').textContent = g.week + ' / ' + g.weeksTotal;
     $('hudScen').textContent = P.SCENARIO_BY_ID[g.scenario].title;
     setZl(g.stats.zombie);
+    if (P.Audio) { P.Audio.setLevel(g.stats.zombie, !!instant || g.status !== 'playing'); }
     P.Scene.set(g.stats, g.week, g.weeksTotal, g.status === 'won' ? 'win' : (g.status === 'lost' ? 'lose' : 'play'));
   }
 
@@ -467,6 +473,7 @@ var PZA = PZA || {};
       return;
     }
     var ev = G.event(g), cat = P.CATEGORIES[ev.cat];
+    snd(ev.cond && ev.cond.flag ? 'rumble' : 'card');
     var opts = h('div', { class: 'opts' });
     ev.opts.forEach(function (o, i) {
       var b = h('button', { type: 'button', class: 'opt', onclick: function () { choose(i); } }, [
@@ -536,6 +543,7 @@ var PZA = PZA || {};
     st.lastAch = [];
     if (g.status === 'playing') { PR.upsertAuto(p, g); }
     else { st.lastAch = PR.finishGame(p, g); }
+    playDecision(i, before, g.stats, r.newFlags.length > 0);
     var newWeekMsg = P.Msg.forState(g);
     st.ticker = g.status === 'playing' ? newWeekMsg : P.Msg.pickFrom(g.status === 'won' ? 'win' : 'lose_' + g.reason);
     $('ticker').textContent = st.ticker;
@@ -544,9 +552,27 @@ var PZA = PZA || {};
     renderHistory();
     if (!S.available || S.lastError) { /* Warnhinweis erscheint über onSaveResult */ }
   }
+  /* Klangfolge nach einer Entscheidung: Bestätigung, Tendenz, ggf. neues Risiko oder Warnung */
+  function isCrit(k, v) { return k === 'zombie' ? v >= 61 : (k === 'progress' ? false : v < 20); }
+  function playDecision(i, before, after, newRisk) {
+    snd(['decA', 'decB', 'decC'][i] || 'decA');
+    var good = 0, bad = 0, crit = false;
+    ORDER.forEach(function (k) {
+      var d = after[k] - before[k];
+      if (d) { if (k === 'zombie' ? d < 0 : d > 0) { good++; } else { bad++; } }
+      if (isCrit(k, after[k]) && !isCrit(k, before[k])) { crit = true; }
+    });
+    if (good || bad) { snd(good >= bad ? 'up' : 'down', 0.3); }
+    if (newRisk) { snd('stamp', 0.75); }
+    if (crit && st.game.status === 'playing') { snd('alarm', 1.1); }
+  }
   function nextStep() {
     st.pending = null;
-    if (st.game.status !== 'playing') { show('result'); return; }
+    if (st.game.status !== 'playing') {
+      snd(st.game.status === 'won' ? 'win' : 'lose');
+      if (st.lastAch.length) { snd('ach', st.game.status === 'won' ? 3.6 : 4.2); }
+      show('result'); return;
+    }
     renderEventArea();
     window.scrollTo(0, 0);
   }
@@ -556,7 +582,7 @@ var PZA = PZA || {};
     if (!p || !g) { return; }
     var r = PR.saveManual(p, g);
     if (!r.ok) { toast(r.error, true); return; }
-    if (r.saved) { toast('💾 Spielstand gespeichert (Woche ' + g.week + ').'); }
+    if (r.saved) { snd('save'); toast('💾 Spielstand gespeichert (Woche ' + g.week + ').'); }
     else { offerExport('Der Spielstand konnte nicht im Browser gespeichert werden.'); }
   }
   function offerExport(reason) {
@@ -676,6 +702,39 @@ var PZA = PZA || {};
     sel.addEventListener('change', function () { S.db.settings[key] = sel.value; S.save(); applyMotion(); toast('Einstellung gespeichert.'); });
     return h('label', { class: 'field' }, [label, sel]);
   }
+  /* ---------- Ton ---------- */
+  function updateSoundBtn() {
+    var b = $('btnSound'), on = P.Audio && P.Audio.isOn();
+    if (!b) { return; }
+    if (!P.Audio || !P.Audio.supported) { b.hidden = true; return; }
+    b.textContent = on ? '🔊' : '🔇';
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.setAttribute('aria-label', on ? 'Ton ausschalten' : 'Ton einschalten');
+    b.title = on ? 'Ton ausschalten' : 'Ton einschalten';
+    var cb = $('sndOn'); if (cb) { cb.checked = !!on; }
+  }
+  function soundPanel() {
+    var A = P.Audio;
+    if (!A || !A.supported) { return h('div', { class: 'panel' }, [h('h3', { text: '🔊 Ton' }), h('p', { class: 'muted', text: 'Dieser Browser unterstützt keine Tonausgabe. Das Spiel läuft ohne Ton.' })]); }
+    var c = A.cfg();
+    var cb = h('input', { type: 'checkbox', id: 'sndOn' }); cb.checked = c.on;
+    cb.addEventListener('change', function () { A.setEnabled(cb.checked); updateSoundBtn(); if (cb.checked) { snd('click'); } });
+    function slider(label, key) {
+      var r = h('input', { type: 'range', min: '0', max: '100', step: '5', value: String(Math.round(c[key] * 100)), 'aria-label': label });
+      var out = h('span', { class: 'muted', text: r.value + ' %' });
+      r.addEventListener('input', function () { out.textContent = r.value + ' %'; A.setVolume(key, +r.value / 100); });
+      if (key === 'sfx') { r.addEventListener('change', function () { snd('decB'); }); }
+      return h('label', { class: 'field' }, [h('span', null, [label + ' ', out]), r]);
+    }
+    return h('div', { class: 'panel' }, [
+      h('h3', { text: '🔊 Ton' }),
+      h('label', { class: 'row', style: 'gap:8px' }, [cb, 'Musik und Geräusche an']),
+      h('div', { class: 'grid' }, [slider('Gesamt', 'master'), slider('Musik', 'music'), slider('Effekte', 'sfx'), slider('Büro-Geräusche', 'amb')]),
+      h('div', { class: 'row', style: 'margin-top:8px' }, [btn('🧟 Testton', 'small', function () { snd('brains'); })]),
+      h('p', { class: 'muted', text: 'Alle Klänge entstehen live im Browser, es werden keine Dateien geladen. Der Ton startet nach dem ersten Klick oder Tastendruck. Auf dem iPad kann der Stummschalter oder der Lautlos-Modus den Ton unterdrücken. Wichtige Ereignisse sind immer auch sichtbar, das Spiel funktioniert auch ohne Ton.' })
+    ]);
+  }
+
   function renderSettings(v) {
     v.appendChild(head('⚙️ Einstellungen', st.from || 'home'));
     var off = h('div', { class: 'panel' }, [h('h3', { text: 'Offline-Status' }), h('div', { class: 'badge', id: 'offBadge2', text: P.PWA.text }), h('p', { class: 'muted', id: 'offDetail', text: P.PWA.detail })]);
@@ -701,7 +760,9 @@ var PZA = PZA || {};
       btn('📝 Export als Text', 'small', function () { var p = PR.active(); if (!p) { return; } var ex = exportJson(p.id, null); if (ex) { showTextExport(ex.json); } }),
       btn('🗑️ Alle Spieldaten löschen', 'danger', function () {
         confirmBox('Alle Daten löschen?', 'Alle Profile, Spielstände, Erfolge und Bestenlisten dieses Spiels werden aus diesem Browser gelöscht. Andere Anwendungen sind nicht betroffen. Tipp: Vorher exportieren.', 'Alles löschen', function () {
-          S.wipeAll(); st.game = null; st.profile = null; st.pending = null; toast('Alle Spieldaten wurden gelöscht.'); show('welcome');
+          S.wipeAll(); st.game = null; st.profile = null; st.pending = null;
+          if (P.Audio) { P.Audio.reset(); updateSoundBtn(); }
+          toast('Alle Spieldaten wurden gelöscht.'); show('welcome');
         }, true);
       })
     ])]);
@@ -711,6 +772,7 @@ var PZA = PZA || {};
         select('Animationen', 'motion', [['auto', 'Automatisch (Systemeinstellung)'], ['on', 'Reduziert'], ['off', 'Volle Animation']])]),
       off, store
     ]));
+    v.appendChild(soundPanel());
     v.appendChild(data);
     v.appendChild(h('div', { class: 'panel muted', text: P.NAME + ' · Version ' + P.VERSION + ' · Spielstandformat ' + P.FORMAT_VERSION + ' · Alle Daten bleiben lokal. Es werden keine Daten übertragen.' }));
   }
@@ -727,6 +789,7 @@ var PZA = PZA || {};
       ['Langzeitfolgen', 'Manche Entscheidungen (z. B. Prüfung überspringen) hinterlassen ein offenes Risiko. Es wird unter dem Ereignis angezeigt und kann später zurückkommen.'],
       ['Strategie', 'Schnell ist selten billig. Wer nur auf Fortschritt drückt, landet im Chaos. Wer nur vorsichtig ist, verpasst den Termin.'],
       ['Bedienung', 'Maus, Touch oder Tastatur (Tasten 1, 2, 3 wählen die Optionen A, B, C; Enter geht weiter).'],
+      ['Ton', 'Musik und Geräusche passen sich dem Zombie-Level an. 🔊 oben schaltet den Ton an oder aus, die Lautstärken stellst du unter „Einstellungen“ ein. Auf dem iPad den Stummschalter beachten.'],
       ['Speichern', 'Nach jeder Entscheidung wird automatisch gespeichert. Zusätzlich gibt es manuelle Spielstände, Export und Import als JSON-Datei.']
     ];
     v.appendChild(h('div', { class: 'panel' }, lines.map(function (l) { return h('p', null, [h('b', { text: l[0] + ': ' }), l[1]]); })));
@@ -763,6 +826,13 @@ var PZA = PZA || {};
       if (mq.addEventListener) { mq.addEventListener('change', applyMotion); }
     }
     $('btnHome').addEventListener('click', function () { show('home'); });
+    $('btnSound').addEventListener('click', function () { if (P.Audio) { P.Audio.toggle(); updateSoundBtn(); snd('click'); } });
+    updateSoundBtn();
+    /* Klick-Geräusch für normale Schaltflächen (Entscheidungen haben eigene Klänge) */
+    document.addEventListener('click', function (e) {
+      var t = e.target && e.target.closest ? e.target.closest('.btn') : null;
+      if (t && t.id !== 'btnSound' && !t.disabled) { snd('click'); }
+    }, true);
     $('bannerExport').addEventListener('click', exportActive);
     $('modal').addEventListener('click', function (e) { if (e.target === $('modal')) { var c = modalCancel; closeModal(); if (c) { c(); } } });
     document.addEventListener('keydown', onKey);
