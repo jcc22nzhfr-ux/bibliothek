@@ -27,9 +27,17 @@ var PZA = PZA || {};
     return s;
   }
 
+  /* Projektphase nach Anteil der Laufzeit: a = Start (bis 30 %), b = Mitte (bis 70 %), c = Ende.
+     Gilt für 20 und 16 Wochen gleich: 20 Wochen = 1-6 / 7-14 / 15-20, 16 Wochen = 1-5 / 6-11 / 12-16. */
+  P.phaseOf = function (week, total) {
+    var f = total > 1 ? (week - 1) / (total - 1) : 0;
+    return f < 0.3 ? 'a' : (f < 0.7 ? 'b' : 'c');
+  };
+
   function eligible(ev, g) {
     var c = ev.cond, s = g.stats;
     if (c.scen && c.scen.indexOf(g.scenario) < 0) { return false; }
+    if (c.ph && c.ph.indexOf(P.phaseOf(g.week, g.weeksTotal)) < 0) { return false; }
     if (c.minWeek && g.week < c.minWeek) { return false; }
     if (c.maxWeek && g.week > c.maxWeek) { return false; }
     if (c.minZ !== undefined && s.zombie < c.minZ) { return false; }
@@ -59,7 +67,7 @@ var PZA = PZA || {};
       if (follow) { w = 20 + 30 * Math.max(0, g.week - g.flags[ev.cond.flag] - (ev.cond.after || 0)); }
       else {
         w *= (sc.bias[ev.cat] || 1);
-        if (ev.cond.scen) { w *= 2.5; }
+        if (ev.cond.scen) { w *= 4; }
         if (ev.cond.minZ !== undefined) { w *= 1.5; }
         if (lastEv && lastEv.cat === ev.cat) { w *= 0.35; }
       }
