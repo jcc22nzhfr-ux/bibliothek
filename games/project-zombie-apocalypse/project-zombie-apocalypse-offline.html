@@ -907,6 +907,592 @@ var PZA = PZA || {};
       ['Externe Unterstützung holen', 'Die Unterstützung ist teuer und effizient. Vorerst.', 'b-8 z-6 e3 p2']
     ], { minZ: 60 });
 
+  /* ---------- Projektphasen: ph = a (Start), b (Mitte), c (Ende) ----------
+     Die folgenden Ereignisse sind an Projektthema und Phase gebunden. */
+
+  /* ===== The Digital Transformation ===== */
+  E('digi_inventory', 'scope', 'Die Bestandsaufnahme der Ordner',
+    'Der Aktenschrank enthält laut Schätzung 4.200 Ordner. Das Ordnungssystem lautet „nach Gefühl“, und das Gefühl ist 1994 in Rente gegangen.', [
+      ['Vollinventur durchführen', 'Drei Wochen Zählen. Man findet zwei Ordner mit demselben Inhalt und einen mit einem Sandwich.', 'p2 b-3 e-4 z-4 t1'],
+      ['Stichproben ziehen und hochrechnen', 'Die Hochrechnung ergibt „viele“. Immerhin mit zwei Nachkommastellen.', 'p4 z-1 e-1'],
+      ['Mit den Ordnern der Abteilung A anfangen', 'Abteilung A ist begeistert. Abteilung B fragt, warum nicht sie.', 'p5 t-3 z2']
+    ], { scen: ['digital'], ph: 'a' });
+  E('digi_champion', 'stake', 'Wer wird Digital-Beauftragter?',
+    'Gesucht wird eine Person, die den Wandel vorlebt. Es melden sich null Freiwillige. Eine Kollegin hat „zufällig“ im Dezember Urlaub.', [
+      ['Freiwillige mit Anreizen suchen', 'Zwei Leute melden sich für Schokolade. Sie sind motiviert und überraschend gut.', 'b-2 t4 e-1 z-2 p2'],
+      ['Jemanden ernennen', 'Die Ernennung ist offiziell. Die Begeisterung ist es nicht.', 'p4 t-3 z2 e-2'],
+      ['Die Rolle selbst übernehmen', 'Du bist jetzt Projektleitung und Digital-Beauftragter. Das Gehalt bleibt gleich.', 'p5 e-6 z2 t3']
+    ], { scen: ['digital'], ph: 'a' });
+  E('digi_retention', 'sec', 'Die Aufbewahrungsfristen',
+    'Wie lange muss was aufbewahrt werden? Die Rechtsabteilung antwortet nach zwei Wochen mit: „Kommt darauf an.“', [
+      ['Fristenkonzept erarbeiten', 'Das Konzept ist 30 Seiten lang und stellt fest: Es kommt wirklich darauf an.', 'p2 b-3 e-3 z-5'],
+      ['Alles vorsichtshalber aufbewahren', 'Der Speicherplatz wächst. Das Gewissen auch, aber leiser.', 'p4 b-2 z2'],
+      ['Nach Bauchgefühl entscheiden', 'Das Bauchgefühl ist selbstbewusst. Die Revision wird es lesen.', 'p6 z4 t-2', 'securityRiskAccepted']
+    ], { scen: ['digital'], ph: 'a' });
+  E('digi_format', 'tech', 'Das Dateiformat der Zukunft',
+    'Zur Auswahl stehen PDF, PDF/A, TIFF und „Word, aber gescannt“. Letzteres hat bereits eine Fangemeinde.', [
+      ['Standard festlegen: PDF/A', 'Ein Standard. Alle nicken. Zwei Leute speichern trotzdem als Word.', 'p3 b-1 z-3 e-1 t1'],
+      ['Jede Abteilung wählt selbst', 'Fünf Abteilungen, fünf Formate. Die Vielfalt ist beeindruckend.', 'p5 z4 e-1'],
+      ['Pilot mit zwei Formaten testen', 'Nach einer Woche gewinnt das Format, das am wenigsten Ärger macht.', 'p3 b-2 z-1 t2']
+    ], { scen: ['digital'], ph: 'a' });
+  E('digi_fear', 'team', 'Das Gerücht vom Wegrationalisieren',
+    'In der Kaffeeküche geht es um nichts anderes: „Wenn alles digital ist, braucht man uns nicht mehr.“ Quelle: Ein Kollege, der es von jemandem gehört hat.', [
+      ['Offene Infoveranstaltung', 'Du erklärst, planst, beantwortest. Die Fragen sind unbequem. Das ist gut so.', 't5 e-3 z-3 p1'],
+      ['Weiterbildung anbieten', 'Das Schulungsangebot kostet, aber es verändert die Stimmung. Zumindest etwas.', 'b-5 t4 e3 z-2 p1'],
+      ['Gerücht per Rundmail dementieren', 'Die Rundmail ist 11 Zeilen lang. Das Gerücht wird 12.', 't-4 z3 e-2 p2']
+    ], { scen: ['digital'], ph: 'a' });
+
+  E('digi_names', 'tech', 'Scan_neu_final2_ECHT.pdf',
+    'Die ersten 3.000 Scans sind da. Dateinamen wie „Scan_neu_final2_ECHT.pdf“ machen das Wiederfinden zum Abenteuer.', [
+      ['Namenskonvention einführen und nachbenennen', 'Alle Dateien heißen jetzt gleich systematisch. Zwei Praktikanten sind es nicht mehr.', 'p3 b-3 e-4 z-4'],
+      ['Mit Volltextsuche lösen', 'Die Suche findet alles, außer das Gesuchte. Verlässlich.', 'p4 b-2 z1'],
+      ['Weiter scannen und später aufräumen', '„Später“ erhält eine eigene Ablage. Dateiname: später_neu.', 'p6 z5 e-1']
+    ], { scen: ['digital'], ph: 'b' });
+  E('digi_signature', 'sec', 'Die Unterschrift aus Tinte',
+    'Verträge brauchen eine Originalunterschrift. Das war schon immer so, und deshalb wird es so bleiben.', [
+      ['Digitale Signatur einführen', 'Ein Klick statt Tinte. Zwei Personen vermissen das Kratzen des Füllers.', 'p4 b-4 z-2 t2 e-1'],
+      ['Papier und Digital parallel', 'Doppelte Arbeit, doppelte Ablage, doppelte Sicherheit. Fast.', 'p3 z3 t2 e-2'],
+      ['Gescannte Unterschrift mit Stempel „digital“', 'Der Stempel hat keine rechtliche Wirkung, aber eine sehr schöne Farbe.', 'p5 z3 t-1', 'securityRiskAccepted']
+    ], { scen: ['digital'], ph: 'b' });
+  E('digi_stamp', 'team', 'Der Stempel-Beauftragte',
+    'Herr Brandt besitzt 14 Stempel und weiß genau, wann welcher wo hinkommt. Ein digitaler Eingangsstempel wirkt auf ihn wie ein persönlicher Angriff.', [
+      ['Herrn Brandt als Prozess-Experten einbinden', 'Er erklärt 47 Stempelregeln. Du erkennst, dass das der eigentliche Prozess ist.', 'p3 e-2 z-4 t3'],
+      ['Digitalen Stempel einführen', 'Der digitale Stempel ist da. Herr Brandt druckt ihn aus.', 'p5 t-3 z2'],
+      ['Stempel erst mal weiter zulassen', 'Der Stempel bleibt. Er wirkt sehr zufrieden.', 'p1 e2 z3 t1']
+    ], { scen: ['digital'], ph: 'b' });
+  E('digi_search', 'tech', 'Die Suche findet alles außer dem Gesuchten',
+    'Die Fachabteilung testet die neue Ablage: „Suche: Mietvertrag 2019.“ Ergebnis: 12.000 Treffer, darunter ein Kantinenplan.', [
+      ['Metadaten und Schlagworte einführen', 'Jede Akte bekommt Metadaten. Die Akte „Sonstiges“ bekommt Metadaten namens „Sonstiges“.', 'p3 b-3 e-3 z-4'],
+      ['Texterkennung (OCR) nachrüsten', 'Die OCR liest Handschrift wie eine Wahrsagerin. Teilweise treffend.', 'p4 b-4 z-2 e-1'],
+      ['Hinweisschild „Bitte genau suchen“ aufstellen', 'Das Schild hilft nicht. Es sieht aber professionell aus.', 'p2 t-2 z3']
+    ], { scen: ['digital'], ph: 'b' });
+  E('digi_boycott', 'stake', 'Der Boykott per Ausdruck',
+    'Eine Abteilung druckt jede digitale Akte aus, um sie „ordentlich“ abzuheften. Der Drucker meldet Rekordverbrauch.', [
+      ['Druckkontingent einführen', 'Das Kontingent ist erreicht. Nach 3 Tagen, und mit viel Seufzen.', 'p4 t-4 z-1 b1'],
+      ['Gespräch mit der Abteilungsleitung', 'Man einigt sich auf „sanfte Übergangsphase“. Das ist ein Zeitraum ohne Ende.', 'p3 t3 z2 e-1'],
+      ['Duldung bis zum Stichtag', 'Der Druckerstapel wächst. Der Papierhändler wird zum Projektsponsor.', 'p1 b-3 z4 t1']
+    ], { scen: ['digital'], ph: 'b' });
+
+  E('digi_cutoff', 'live', 'Der Stichtag zur Papierlosigkeit',
+    'Ab Montag wird nur noch digital abgelegt. Der Papierkorb wurde bereits liebevoll mit „Letzte Ordner“ beschriftet.', [
+      ['Harter Schnitt zum Stichtag', 'Montag, 8:00 Uhr: Alles digital. Montag, 8:05 Uhr: Wo ist der Button?', 'p8 z5 t-3 e-4'],
+      ['Stufenweise Abteilung für Abteilung', 'Eine Abteilung pro Woche. Die ersten haben Tipps. Die letzten haben Ausreden.', 'p5 b-2 z-2 e-2 t2'],
+      ['Papier-Amnestie für drei Monate', 'Die Amnestie wird gern in Anspruch genommen. Von allen, die es nicht müssten.', 'p3 z3 t3 e1']
+    ], { scen: ['digital'], ph: 'c' });
+  E('digi_shred', 'sec', 'Der Aktenvernichter erwacht',
+    'Die Originale sind gescannt. Jetzt stellt sich die Frage: Dürfen sie weg? Der Aktenvernichter wartet bereits mit dem Elan eines jungen Hundes.', [
+      ['Rechtlich prüfen, dann vernichten', 'Von 4.200 Ordnern dürfen 3.100 weg. Die übrigen 1.100 bleiben. Mit Beschriftung.', 'p3 b-2 e-2 z-5 t2'],
+      ['Alles vernichten', 'Der Vernichter läuft heiß. Die Rechtsabteilung läuft rot an.', 'p7 z6 t-3', 'securityRiskAccepted'],
+      ['Nichts vernichten, nur archivieren', 'Der Keller bleibt voll. Immerhin ist er ordentlich beschriftet.', 'p2 b-1 z2 e2']
+    ], { scen: ['digital'], ph: 'c' });
+  E('digi_archive', 'live', 'Die Archivkeller-Frage',
+    'Im Keller lagern 30 Tonnen Papier. Hausmeister Kowalski sagt, der Keller ist das beste Archiv der Stadt. Er hat auch den einzigen Schlüssel.', [
+      ['Dienstleister für die Auslagerung', 'Der Dienstleister holt alles ab. Die Rechnung kommt in 12 Raten, nur für den Anfang.', 'b-8 p4 e3 z-3'],
+      ['Mit Hausmeister Kowalski organisieren', 'Kowalski organisiert Paletten und Karren. Und er hat ein System. Erstaunlich.', 'p4 b-2 e-2 z-2 t2'],
+      ['Keller als Museum eröffnen', 'Der Keller heißt jetzt „Kulturgut“. Die Besucherzahlen sind überschaubar.', 'p1 z2 e3 t1']
+    ], { scen: ['digital'], ph: 'c' });
+  E('digi_original', 'stake', 'Das Original ist verschwunden',
+    'Der Ordner „Original“, Namensgeber des Projekts, ist nach der Digitalisierung nirgends mehr auffindbar. Das Digitalisat existiert. Die Frage lautet: Welches ist dann das Original?', [
+      ['Suchaktion starten', 'Der Ordner steht im Büro des Abteilungsleiters. Er benutzt ihn als Monitorständer.', 'p2 e-3 z-3 t2'],
+      ['Das Digitalisat zum Original erklären', 'Philosophisch elegant, juristisch gewagt.', 'p6 z3 t-2'],
+      ['Offen an die Revision melden', 'Die Revision findet das Vorgehen vorbildlich. Und den Monitorständer.', 'p3 t4 z-2 e-2']
+    ], { scen: ['digital'], ph: 'c' });
+  E('digi_farewell', 'team', 'Der letzte Ordner',
+    'Der allerletzte Ordner wird digitalisiert. Mehrere Kolleginnen stehen mit feuchten Augen im Flur. Eine hat Blumen mitgebracht.', [
+      ['Feierlich verabschieden', 'Es gibt Kuchen, eine kurze Rede und ein Foto. Der Ordner wirkt gerührt.', 'e8 t3 z-3 b-2'],
+      ['Als Museumsstück in die Vitrine', 'Die Vitrine steht jetzt im Foyer. Besucher fragen, was ein Ordner ist.', 'e4 t3 z-1 b-1'],
+      ['Heimlich entsorgen', 'Der Ordner verschwindet. Stille. Dann ein leiser Vorwurf aus Richtung Teeküche.', 'p4 e-3 t-3 z1']
+    ], { scen: ['digital'], ph: 'c' });
+
+  /* ===== ERP of Doom ===== */
+  E('erp_vendor', 'stake', 'Drei Anbieter, drei Marktführer',
+    'Alle drei Anbieter sind „weltweit führend“, jeder in einer anderen Kategorie, die er sich selbst ausgedacht hat. Die Demos sind alle makellos.', [
+      ['Gewichtete Entscheidungsmatrix', 'Die Matrix hat 40 Kriterien. Das Ergebnis passt zufällig zur Bauchentscheidung.', 'p3 e-3 z-3 b-2 t2'],
+      ['Den mit der schönsten Demo nehmen', 'Die Demo war wirklich schön. Die Software ist ein anderes Kapitel.', 'p5 z4 b-2 t1'],
+      ['Referenzkunden anrufen', 'Der erste Referenzkunde seufzt lange. Der zweite lacht. Der dritte legt auf.', 'p2 z-4 t2 e-1']
+    ], { scen: ['erp'], ph: 'a' });
+  E('erp_modules', 'scope', 'Das Modul-Buffet',
+    'Finanzen, Logistik, Personal, Vertrieb, Produktion und „Kantine“. Die Fachbereiche möchten bitte alles, und zwar gleich.', [
+      ['Alle Module kaufen', 'Das Vertriebsteam des Anbieters tanzt. Die Kostenstelle schaut ins Leere.', 'p4 b-9 z5 t3', 'scopeAccepted'],
+      ['Kernmodule zuerst, Rest später', 'Eine Roadmap mit drei Phasen. Phase 3 ist ein Mythos.', 'p5 z-1 t-2 b-2'],
+      ['Nur das, was heute schon gelebt wird', 'Sehr vernünftig. Sehr unpopulär.', 'p4 t-5 z-3 b-1']
+    ], { scen: ['erp'], ph: 'a' });
+  E('erp_masterdata', 'tech', 'Die Stammdaten-Frage',
+    'Kunde „Müller“ existiert 14-mal, davon dreimal mit Vornamen „Test“. Das ERP nennt das „Datenqualität im Aufbau“.', [
+      ['Stammdaten vorab bereinigen', 'Nach Wochen ist die Liste sauber. Und zum ersten Mal nachvollziehbar.', 'p2 b-3 e-4 z-5'],
+      ['Doppelte Einträge zusammenführen lassen', 'Der Algorithmus verschmilzt zwei Müllers. Es sind jetzt vier Müllers.', 'p4 b-1 z1 e-2'],
+      ['Alles übernehmen, später klären', 'Das System startet mit dem Chaos des Altsystems, aber neuer Farbe.', 'p6 z5 t1']
+    ], { scen: ['erp'], ph: 'a' });
+  E('erp_license', 'budget', 'Das Lizenzmodell mit Mondphasen',
+    'Das Angebot rechnet pro Nutzer, pro Modul, pro Standort und optional pro Mondphase. Der Preis ändert sich je nach Lesart.', [
+      ['Lizenzmodell verhandeln', 'Nach drei Runden wird das Angebot vom Anbieter freundlich als „einmalig“ bezeichnet.', 'b-3 t-2 z-2 p2 e-2'],
+      ['Unterschreiben, bevor sich der Mond ändert', 'Es ist unterschrieben. Die Kostenstelle wird informiert. Schonend.', 'b-9 p4 z2'],
+      ['Alternative Anbieter anfragen', 'Es entsteht Wettbewerb. Der Anbieter wird plötzlich zugänglich.', 'b-1 p2 e-3 z1 t1']
+    ], { scen: ['erp'], ph: 'a' });
+  E('erp_blueprint', 'time', 'Der Blueprint-Workshop',
+    'Drei Wochen Prozess-Workshops. Ergebnis: 240 Seiten „Soll-Prozesse“. Die Fachabteilung sagt, sie hätten den Prozess nur fast so beschrieben.', [
+      ['Blueprint abnehmen lassen', 'Alle unterschreiben. Niemand hat gelesen. Das ist Vertrauen.', 'p5 z3 t2 b-1'],
+      ['Jeden Prozess einzeln bestätigen', 'Die Abnahme dauert, aber danach gibt es weniger Diskussionen. Statistisch.', 'p3 e-4 z-4 b-2'],
+      ['Mit dem Blueprint direkt starten und anpassen', 'Der Blueprint ist die Landkarte. Das Gelände sieht ein wenig anders aus.', 'p6 z4 t-2']
+    ], { scen: ['erp'], ph: 'a' });
+
+  E('erp_excel', 'tech', 'Das Schattensystem aus Excel',
+    'Die Fachabteilung betreibt 312 Excel-Tabellen mit Makros. Die wichtigste heißt „NICHT ÄNDERN_v7“. Das ERP soll sie ersetzen. Die Tabelle weiß es noch nicht.', [
+      ['Excel-Logik analysieren und abbilden', 'Die Makros enthalten Geschäftsregeln, die niemand kannte. Wertvoll und gruselig.', 'p3 e-5 z-4 b-2'],
+      ['Excel parallel weiterlaufen lassen', 'Zwei Systeme, ein Ergebnis. Meistens dasselbe.', 'p4 z4 e-2 t2'],
+      ['Excel verbieten', 'Verbote halten drei Wochen, bis jemand „nur kurz“ exportiert.', 'p5 t-5 z3 e-1']
+    ], { scen: ['erp'], ph: 'b' });
+  E('erp_hours', 'budget', 'Die Beraterstunden-Inflation',
+    'Der Berater hat 400 Stunden abgerechnet. Davon 80 für „Abstimmung zur Abstimmung“. Die Zeiterfassung ist kreativ.', [
+      ['Stundenzettel prüfen', 'Die Prüfung spart Geld und kostet Nerven. Die Folien werden dünner.', 'b3 t-3 e-3 p2 z-1'],
+      ['Festpreis für die nächste Phase aushandeln', 'Der Festpreis ist hoch. Aber er ist wenigstens fest.', 'b-4 p4 z-2 t1'],
+      ['Zahlen und weitermachen', 'Zahlen ist der Weg des geringsten Widerstands und des höchsten Preises.', 'b-9 p5 e2 z1']
+    ], { scen: ['erp'], ph: 'b' });
+  E('erp_release', 'tech', 'Das Update mitten im Customizing',
+    'Der Hersteller liefert ein neues Release. Es verändert genau die Funktionen, die ihr gerade angepasst habt. Alle Anpassungen sind jetzt „historisch“.', [
+      ['Beim alten Release bleiben', 'Das alte Release bleibt ruhig. Der Hersteller vergisst euch nicht, er rechnet.', 'p3 b-2 z2 e1'],
+      ['Anpassungen aufs neue Release portieren', 'Die Portierung dauert, aber danach ist alles aktuell. Und müde.', 'p4 b-4 e-5 z-3'],
+      ['Anpassungen verwerfen und Standard nutzen', 'Der Standard ist neu. Die Fachabteilung ist es auch nicht gewohnt.', 'p5 t-4 z-2 b1']
+    ], { scen: ['erp'], ph: 'b' });
+  E('erp_roles', 'sec', 'Die Berechtigungsmatrix mit 1.400 Rollen',
+    'Das Rollenkonzept sieht 1.400 Rollen vor, eine pro Mensch und Tagesform. Es gibt auch die Rolle „Alles dürfen, aber nur theoretisch“.', [
+      ['Rollenkonzept vereinfachen', 'Aus 1.400 werden 42 Rollen. Alle sind zufrieden, außer einer Person.', 'p3 e-3 z-4 b-2 t1'],
+      ['Alle bekommen vorerst Vollzugriff', 'Alle sehen alles. Die Gehaltsliste löst Gespräche aus.', 'p6 z5 t-3', 'securityRiskAccepted'],
+      ['Rollen nach Abteilung grob vergeben', 'Eine pragmatische Mitte. Es gibt nur drei Ausnahmen. Es werden mehr.', 'p4 z1 e-2']
+    ], { scen: ['erp'], ph: 'b' });
+  E('erp_latewish', 'scope', 'Der Wunsch nach dem Blueprint-Freeze',
+    'Nach dem Freeze meldet sich die Vertriebsleitung: „Wir brauchen noch kurz eine völlig neue Preislogik.“ Kurz heißt: sechs Wochen.', [
+      ['Change Request mit Aufwandsschätzung', 'Das Formular ist lang. Die Schätzung ist länger. Der Wunsch wird kleiner.', 'p3 t-2 b-3 z-2'],
+      ['Wunsch einbauen', 'Die Preislogik ist drin. Der Zeitplan wirkt belegt.', 'p6 b-5 z5 e-4', 'scopeAccepted'],
+      ['Auf Phase 2 schieben', 'Phase 2 bekommt einen eigenen Ordner. Der Sponsor lächelt gequält.', 'p4 t-3 z1 e1']
+    ], { scen: ['erp'], ph: 'b' });
+
+  E('erp_training', 'live', 'Die Key-User-Schulung',
+    'Die Schulung für die Key-User dauert zwei Tage. Das System hat mehr als 2.000 Masken. Einer fragt: „Gibt es das auch als Video?“', [
+      ['Intensive Schulung mit Übungen', 'Die Key-User können jetzt Dinge. Manche sogar die richtigen.', 'p3 b-5 e-3 z-4 t3'],
+      ['Handbuch verteilen', 'Das Handbuch hat 800 Seiten. Es wird als Türstopper verwendet. Erfolgreich.', 'p4 b-1 z3 t-2'],
+      ['Schulung im laufenden Betrieb', 'Es wird gelernt, während gebucht wird. Mit entsprechenden Buchungen.', 'p6 z5 e-2']
+    ], { scen: ['erp'], ph: 'c' });
+  E('erp_inventory', 'tech', 'Die Bestände stimmen nicht',
+    'Zum Datenstichtag zeigt das ERP 4.000 Paletten. Im Lager stehen 3.700 und eine, die niemand kennt.', [
+      ['Inventur vor dem Stichtag', 'Die Inventur kostet ein Wochenende. Danach stimmt es. Und die Palette gehört einem Kunden.', 'p3 e-5 z-5 b-2'],
+      ['Mit Differenzen starten', 'Die Differenzen werden einfach „Korrekturbuchung“ genannt. Das beruhigt.', 'p6 z5 t-2'],
+      ['Stichtag verschieben', 'Der Stichtag wandert um zwei Wochen. Das Team lächelt, der Sponsor weniger.', 'p2 t-4 z-2 e2 b-1']
+    ], { scen: ['erp'], ph: 'c' });
+  E('erp_parallel', 'live', 'Parallelbetrieb: zwei Systeme, ein Team',
+    'Altes System und ERP laufen nebeneinander. Jede Buchung wird zweimal erfasst. Die Ergebnisse unterscheiden sich in der zweiten Nachkommastelle.', [
+      ['Parallelbetrieb auf 4 Wochen begrenzen', 'Vier Wochen Doppelarbeit. Danach Ruhe. Theoretisch.', 'p5 e-5 z-2 b-2'],
+      ['Parallelbetrieb unbefristet', 'Unbefristet klingt friedlich. Die Kosten sind es nicht.', 'p3 b-5 e-4 z3'],
+      ['Altes System sofort abschalten', 'Der Schalter ist umgelegt. Montag früh ist es sehr still.', 'p8 z6 t-3 e-2']
+    ], { scen: ['erp'], ph: 'c' });
+  E('erp_invoice', 'budget', 'Die Schlussrechnung',
+    'Der Anbieter schickt die Schlussrechnung. Sie ist 38 % höher als das Angebot. Begründung: „Projektverlauf“.', [
+      ['Position für Position prüfen', 'Es werden 17 Beanstandungen gefunden. Die Rechnung sinkt, die Stimmung auch.', 'b4 t-3 e-3 z-1 p1'],
+      ['Verhandeln und teilen', 'Man trifft sich in der Mitte. Das ist sehr teuer.', 'b-3 t1 z-1 p2'],
+      ['Bezahlen, Hauptsache fertig', 'Bezahlt. Der Anbieter schickt eine Dankeskarte und sofort ein Angebot für Support.', 'b-9 p4 e2']
+    ], { scen: ['erp'], ph: 'c' });
+  E('erp_phase2', 'scope', 'Phase 2: Die Wunschliste kehrt zurück',
+    'Pünktlich zum Projektende taucht die verschobene Wunschliste auf. Sie hat nun 213 Punkte und eine eigene Mailingliste.', [
+      ['Phase 2 als eigenes Projekt planen', 'Ein sauberer Neustart mit Budget und Namen. Fast zu vernünftig.', 'p3 t3 z-3 e1 b-2'],
+      ['Die wichtigsten fünf noch einbauen', 'Fünf Punkte, die irgendwie alle „wichtig“ sind. Die Nacht wird lang.', 'p6 e-6 z5 b-3', 'scopeAccepted'],
+      ['Alles ablehnen', 'Die Ablehnung ist klar. Die Mailingliste auch.', 'p4 t-6 z-2 e2']
+    ], { scen: ['erp'], ph: 'c' });
+
+  /* ===== Legacy Never Dies ===== */
+  E('leg_archaeology', 'tech', 'Die Software-Archäologie',
+    'Der Quellcode liegt auf einer Diskette, einem Netzlaufwerk namens „X:“ und in den Erinnerungen von Herrn Weber. Alle drei Fassungen unterscheiden sich.', [
+      ['Alle Fassungen vergleichen', 'Der Vergleich dauert Tage. Er zeigt, welche Fassung im Betrieb ist: keine davon.', 'p2 e-4 z-5 b-1'],
+      ['Die laufende Fassung als Wahrheit nehmen', 'Das Produktivsystem ist die einzige Wahrheit. Sie hat 8.000 Zeilen Kommentar mit dem Wort „TODO“.', 'p5 z3 e-2'],
+      ['Herrn Weber nach der richtigen Fassung fragen', 'Herr Weber lächelt und sagt: „Die, die läuft.“ Das ist erstaunlich hilfreich.', 'p4 e-1 z-2 t1']
+    ], { scen: ['legacy'], ph: 'a' });
+  E('leg_nospec', 'scope', 'Das System ist die Anforderung',
+    'Auf die Frage nach den Anforderungen antwortet der Fachbereich: „Es soll das Gleiche tun wie jetzt, nur moderner.“ Was es jetzt tut, weiß niemand.', [
+      ['Verhalten systematisch erfassen', 'Zwei Wochen Beobachtung. Es werden 212 Verhaltensweisen dokumentiert, 40 davon sind Fehler.', 'p3 e-4 z-4 b-2'],
+      ['Nur die bekannten Funktionen übernehmen', 'Die bekannten Funktionen sind schnell erledigt. Die unbekannten schlummern.', 'p6 z4 t1'],
+      ['Alles übernehmen, auch die Fehler', 'Bug-kompatibel. Ein starker Begriff mit schwachen Nerven.', 'p5 z3 b-2 e-2']
+    ], { scen: ['legacy'], ph: 'a' });
+  E('leg_buildenv', 'tech', 'Der Build-Rechner unter dem Schreibtisch',
+    'Gebaut werden kann nur auf einem Rechner mit Windows XP unter dem Schreibtisch von Frau Lorenz. Er heißt „Gerd“ und ist nicht gesichert.', [
+      ['Gerd virtualisieren', 'Gerd wird in eine virtuelle Maschine geklont. Er wirkt zunächst irritiert.', 'p3 b-3 e-3 z-5'],
+      ['Gerd in Ruhe lassen', 'Gerd summt. Alle schauen täglich einmal besorgt unter den Schreibtisch.', 'p4 z4 e1'],
+      ['Eine neue Build-Umgebung aufbauen', 'Die neue Umgebung läuft, aber nur mit Spezialeinstellungen, die Gerd vorher kannte.', 'p3 b-4 e-5 z-3 t1']
+    ], { scen: ['legacy'], ph: 'a' });
+  E('leg_deps', 'sec', 'Die Bibliothek von 2003',
+    'Die Software nutzt 41 Bibliotheken. Die älteste stammt von 2003, wird nicht mehr gepflegt und hat laut Datenbank „bekannte Schwachstellen“. Alle sind bekannt.', [
+      ['Alle Abhängigkeiten inventarisieren', 'Die Liste hat 41 Zeilen. Davon haben 17 den Status „unklar“.', 'p2 b-2 e-3 z-4 t1'],
+      ['Nur die kritischsten austauschen', 'Fünf Bibliotheken ausgetauscht. Zwei Dinge funktionieren plötzlich nicht mehr.', 'p4 b-3 z-1 e-2'],
+      ['Später kümmern', '„Später“ sammelt sich schon am Horizont.', 'p6 z4 t1', 'securityRiskAccepted']
+    ], { scen: ['legacy'], ph: 'a' });
+  E('leg_strategy', 'stake', 'Big Bang oder Schritt für Schritt?',
+    'Die Geschäftsleitung wünscht „einen sauberen Neustart bis Jahresende“. Die Architektin empfiehlt Schritt für Schritt. Der Hausmeister empfiehlt Feuer.', [
+      ['Schrittweise modernisieren', 'Schritt für Schritt. Die Geschäftsleitung zählt die Schritte laut mit.', 'p4 t-3 z-3 e-1 b-1'],
+      ['Big Bang wagen', 'Der Plan ist mutig. Alle sind mutig, bis es Montag wird.', 'p8 z6 t3 e-4 b-3'],
+      ['Beides parallel vorbereiten', 'Zwei Pläne, ein Team. Ein Plan ist immer der falsche. Man weiß nur nicht welcher.', 'p4 b-4 e-4 z-1']
+    ], { scen: ['legacy'], ph: 'a' });
+
+  E('leg_hidden', 'scope', 'Das Feature, das keiner kennt',
+    'Im Code steckt eine Funktion, die jeden Mittwoch Etiketten druckt. Die Logistik behauptet, ohne sie sofort stillzustehen. Sie existiert in keiner Dokumentation.', [
+      ['Funktion nachbauen', 'Die Etiketten sehen gleich aus. Die Logistik prüft jede einzelne.', 'p4 b-3 e-3 z-3 t1'],
+      ['Funktion unverändert kapseln', 'Die Funktion bekommt ein Gehäuse und einen Warnhinweis. Sie fühlt sich beachtet.', 'p5 z2 e-1'],
+      ['Mit der Logistik neu denken', 'Die Logistik braucht die Etiketten eigentlich nicht mehr. Seit Jahren. Niemand hat gefragt.', 'p3 t4 z-4 e-2']
+    ], { scen: ['legacy'], ph: 'b' });
+  E('leg_notests', 'sec', 'Tests? Gab es nie.',
+    'Das System hat keinen einzigen automatischen Test. Das Einzige, was getestet wird, ist die Geduld der Anwender.', [
+      ['Absicherungstests rund ums bisherige Verhalten', 'Das Team schreibt Tests für das, was das System ist, nicht was es sein soll. Befreiend.', 'p3 b-3 e-4 z-5'],
+      ['Nur kritische Pfade testen', 'Fünf Tests, vier Funde, ein Seufzer.', 'p4 b-1 z-2 e-1'],
+      ['Manuell durchklicken lassen', 'Zwei Praktikanten klicken sich drei Tage durch das System. Einer weint ein wenig.', 'p3 e-5 z1', 'testsSkipped']
+    ], { scen: ['legacy'], ph: 'b' });
+  E('leg_tables', 'tech', 'Die Datenbank mit den 400 Tabellen',
+    'Die Tabellen heißen TAB_001 bis TAB_400, die Spalten „FELD1“ bis „FELD99“. Fachlich bedeutet FELD17 offenbar „Kundentreue“, aber nur dienstags.', [
+      ['Datenmodell rekonstruieren', 'Das Datenmodell ist rekonstruiert, aber FELD17 bleibt ein Geheimnis.', 'p2 e-5 z-5 b-2'],
+      ['Per Sicht (View) saubere Namen davorsetzen', 'Die Views sind hübsch. Dahinter ist es weiterhin wie in einer Höhle.', 'p5 b-2 z-1 e-2'],
+      ['Datenbank unverändert lassen', 'Die Tabellen bleiben ungestört. Das Team vermeidet sie wie eine kalte Dusche.', 'p4 z4 e1']
+    ], { scen: ['legacy'], ph: 'b' });
+  E('leg_support', 'budget', 'Der Wartungsvertrag für ein Produkt, das es nicht mehr gibt',
+    'Der Hersteller existiert seit 2011 nicht mehr. Der Wartungsvertrag läuft trotzdem weiter. Er kostet 18.000 Euro im Jahr. Wofür, ist unklar.', [
+      ['Vertrag kündigen', 'Die Kündigung wird bestätigt. Von einer Person, die sich wundert, dass jemand antwortet.', 'b8 p2 z2 t-1'],
+      ['Nachfragen, was geleistet wird', 'Es wird nichts geleistet. Das ist dokumentiert und sehr ehrlich.', 'b3 t1 z-2 e-2'],
+      ['Weiterlaufen lassen, falls es doch etwas bringt', 'Man weiß ja nie. Das Konto weiß es.', 'b-3 p2 z1']
+    ], { scen: ['legacy'], ph: 'b' });
+  E('leg_poweruser', 'team', 'Der Power-User, der alles besser weiß',
+    'Herr Möller nutzt das Altsystem seit 24 Jahren. Er kennt jede Tastenkombination und jeden Umweg. Neue Oberfläche? „Nur über meine Leiche.“', [
+      ['Herrn Möller als Experten einbinden', 'Herr Möller testet. Er findet 63 Fehler. Er ist glücklich.', 'p3 t3 e-3 z-4 b-1'],
+      ['Tastenkombinationen nachbauen', 'Alles wird nachgebaut. Alt+Strg+F7 öffnet nun ein Fenster, das keiner braucht.', 'p5 b-3 z1 t2'],
+      ['Neue Oberfläche durchsetzen', 'Sie ist durchgesetzt. Herr Möller hat Urlaub. Für längere Zeit.', 'p6 t-4 z3 e-1']
+    ], { scen: ['legacy'], ph: 'b' });
+
+  E('leg_shutdown', 'live', 'Wer schaltet den alten Server ab?',
+    'Der Abschaltplan sagt „Altsystem abschalten“. Verantwortliche Person: „N. N.“. Der Server steht im Keller und brummt wie ein alter Hund.', [
+      ['Verantwortlichen festlegen und Abschaltplan erstellen', 'Der Plan hat Schritte, Namen und einen Rückweg. Der Server brummt zufrieden.', 'p4 b-2 e-3 z-4 t1'],
+      ['Server einfach vom Netz nehmen', 'Stille. Dann ein Anruf aus der Buchhaltung. Dann noch einer.', 'p7 z6 t-3'],
+      ['Abschaltung auf unbestimmte Zeit verschieben', 'Der Server bleibt. Er ist nun Kulturerbe.', 'p1 z3 e2 b-1']
+    ], { scen: ['legacy'], ph: 'c' });
+  E('leg_fax', 'tech', 'Die Schnittstelle zum Faxgerät der Buchhaltung',
+    'Beim Abschalten fällt auf: Das Altsystem faxt jeden Monat eine Liste an die Buchhaltung. Die Buchhaltung braucht sie für den Monatsabschluss. Das Faxgerät nicht mehr.', [
+      ['Die Liste als PDF per Mail liefern', 'Die Buchhaltung ist fassungslos. Positiv.', 'p4 b-1 z-3 t2 e-1'],
+      ['Faxfunktion nachbauen', 'Die Faxfunktion ist wieder da. Sie fühlt sich bewundert.', 'p3 b-3 z2 e-3'],
+      ['Buchhaltung auf neues Verfahren einschwören', 'Es gibt Widerstand. Aber das Faxgerät bleibt stumm.', 'p5 t-4 z-1 e-2']
+    ], { scen: ['legacy'], ph: 'c' });
+  E('leg_archive', 'sec', 'Die Altdaten-Archivierung',
+    'Die Altdaten müssen noch zehn Jahre lesbar bleiben. Das Format ist proprietär, der Hersteller nicht mehr da. Das einzige Leseprogramm läuft auf Gerd.', [
+      ['In ein offenes Format konvertieren', 'Die Konvertierung findet 3.200 Fehler. Danach ist alles lesbar. Und traurig.', 'p3 b-4 e-4 z-5'],
+      ['Gerd archivieren und in den Tresor stellen', 'Gerd wird gewartet wie ein Museumsstück. Er mag es.', 'p4 b-2 z2 e1'],
+      ['Nur die letzten zwei Jahre übernehmen', 'Das ist schnell. Die Revision hat dazu eine Meinung.', 'p6 z4 t-3', 'securityRiskAccepted']
+    ], { scen: ['legacy'], ph: 'c' });
+  E('leg_funeral', 'stake', 'Die Trauerfeier fürs Altsystem',
+    'Das Altsystem wird abgeschaltet. Mehrere Kollegen möchten Abschied nehmen. Es gibt eine Kerze, einen Kranz aus Netzwerkkabeln und eine Rede mit dem Titel „Es lief“.', [
+      ['Feier ausrichten', 'Die Rede bringt Lacher und Tränen. Die Stimmung ist besser als je zuvor im Projekt.', 'e8 t4 z-3 b-2'],
+      ['Gedenkseite im Intranet einrichten', 'Die Seite hat 40 Zugriffe, davon 38 vom System selbst.', 'e3 t2 z-1 b-1'],
+      ['Direkt zur Tagesordnung übergehen', 'Die Tagesordnung ist abgearbeitet. Das Team schweigt eine Minute. Ungefragt.', 'p4 e-3 t-2 z1']
+    ], { scen: ['legacy'], ph: 'c' });
+  E('leg_knowledge', 'team', 'Das Wissen verlässt das Gebäude',
+    'Mit dem Abschalten kündigen Herr Weber und zwei weitere Veteranen. Ihr Wissen steht in keinem Dokument. Es steht in ihren Augen.', [
+      ['Wissensübergabe als Interviews filmen', 'Es entstehen 14 Stunden Videomaterial. Minute 183: „So hat man das damals gemacht.“', 'p2 e-3 z-4 b-2 t1'],
+      ['Neue Dokumentation für den Betrieb schreiben', 'Die neue Dokumentation ist aktuell. Zumindest in diesem Moment.', 'p3 e-4 z-4 b-1'],
+      ['Die Veteranen als Berater halten', 'Sie kommen zurück. Zu Tagessätzen, die an ihre Erfahrung erinnern.', 'p4 b-6 e2 z-2']
+    ], { scen: ['legacy'], ph: 'c' });
+
+  /* ===== AI Gone Wild ===== */
+  E('ai_usecase', 'scope', 'Welches Problem soll die KI lösen?',
+    'Frage an den Fachbereich: „Welches konkrete Problem soll die KI lösen?“ Antwort: „Alle.“ Nach Rückfrage: „Auch die, die wir noch nicht kennen.“', [
+      ['Einen klaren Anwendungsfall festlegen', 'Ein Anwendungsfall, eine Zielgröße, ein erleichtertes Seufzen.', 'p3 t-3 z-4 e-1 b-1'],
+      ['Mit drei Ideen parallel experimentieren', 'Drei Experimente, zwei Sackgassen, ein überraschender Treffer.', 'p5 b-3 e-3 z1'],
+      ['Mit „allen Problemen“ starten', 'Das Projekt hat jetzt ein Ziel, so groß, dass man es nicht mehr sieht.', 'p6 z6 t2', 'scopeAccepted']
+    ], { scen: ['ai'], ph: 'a' });
+  E('ai_ethics', 'sec', 'Der Ethikrat tagt',
+    'Der Ethikrat möchte „vorab“ wissen, was die KI nicht tun darf. Die KI hat dazu bereits eine Stellungnahme eingereicht. Sie ist wortgewandt.', [
+      ['Leitplanken gemeinsam erarbeiten', 'Es entsteht ein Katalog der Dinge, die die KI nicht tun darf. Sie liest ihn aufmerksam.', 'p2 b-2 e-3 z-5 t3'],
+      ['Eine kurze Selbstverpflichtung genügen lassen', 'Eine Seite, zwölf Zeilen, vierzehn Superlative.', 'p4 z1 t1'],
+      ['Ethik später klären', 'Später ist ein Ort, an dem schon eine KI wohnt.', 'p6 z5 t-2', 'securityRiskAccepted']
+    ], { scen: ['ai'], ph: 'a' });
+  E('ai_model', 'tech', 'Eigenes Modell, gekauftes Modell oder Schnittstelle?',
+    'Die Entwickler wollen ein eigenes Modell trainieren. Das Management will etwas Gekauftes. Der Praktikant hat bereits eine Schnittstelle eingebaut, „nur zum Testen“.', [
+      ['Gekauftes Modell einsetzen', 'Es läuft nach einer Woche. Es kennt nur leider nicht eure Firma.', 'p5 b-4 z1 e-1'],
+      ['Eigenes Modell trainieren', 'Trainingsdaten, Rechenzeit, Hoffnung. Das Ergebnis ist ehrlich, aber eigen.', 'p3 b-6 e-5 z-1 t1'],
+      ['Schnittstelle des Praktikanten ausbauen', 'Die Schnittstelle funktioniert. Wo sie überall angedockt ist, weiß nur der Praktikant.', 'p7 z6 b-1']
+    ], { scen: ['ai'], ph: 'a' });
+  E('ai_compute', 'budget', 'Die Rechenzeit-Rechnung',
+    'Die erste Rechnung für Rechenleistung ist da. Sie ist so hoch, dass sie „Zwischenbericht“ heißt. Der Rest folgt.', [
+      ['Rechenzeit deckeln', 'Die Kosten sinken. Die KI sagt, dass sie „etwas gedrosselt“ ist.', 'b4 p2 t-1 z-1 e-1'],
+      ['Mit günstigeren Modellen starten', 'Das kleine Modell antwortet präzise. Mit Fragezeichen.', 'p4 b-2 z-1 e-2'],
+      ['Einfach weiterrechnen lassen', 'Die Rechenzeit läuft. Der Stromzähler tanzt.', 'p6 b-8 z3']
+    ], { scen: ['ai'], ph: 'a' });
+  E('ai_expect', 'stake', 'Der Sponsor hat einen Film gesehen',
+    'Der Sponsor möchte „so etwas wie im Film“. Er meint den, in dem die KI die Weltherrschaft übernimmt. Er findet nur den Anfang gut.', [
+      ['Erwartungen mit Beispielen erden', 'Du zeigst, was die KI heute kann. Der Sponsor ist beeindruckt. Und etwas enttäuscht.', 't1 p3 z-3 e-2'],
+      ['Eine Vision präsentieren', 'Die Vision hat 3D-Pfeile und Wolken. Der Sponsor applaudiert dem Folienlayout.', 't7 e-3 z4 p1'],
+      ['Gar nichts versprechen', 'Du versprichst nichts. Der Sponsor hört „nichts“ und nickt gedankenvoll.', 'p3 t-5 z-1 e1']
+    ], { scen: ['ai'], ph: 'a' });
+
+  E('ai_drift', 'tech', 'Das Modell driftet',
+    'Das Modell lieferte letzte Woche sehr gute Ergebnisse. Heute empfiehlt es für jede Frage „mehr Kaffee“. Niemand hat etwas geändert. Angeblich.', [
+      ['Auf bekannte Version zurückrollen', 'Alles wieder wie letzte Woche. Außer dem Kaffeeverbrauch.', 'p-1 b-3 z-4 e-2'],
+      ['Ursache gründlich untersuchen', 'Man findet Ursachen. Mehrere. Alle plausibel.', 'p2 b-3 e-5 z-3'],
+      ['Kaffee-Empfehlung als Feature belassen', 'Das Team trinkt ab sofort mehr Kaffee. Die Stimmung steigt, die Qualität schwankt.', 'p4 z5 e3 t-1']
+    ], { scen: ['ai'], ph: 'b' });
+  E('ai_prompt', 'scope', 'Der Prompt mit 4.000 Wörtern',
+    'Das Verhalten der KI steckt jetzt in einem Prompt mit 4.000 Wörtern. Ein Satz davon widerspricht dem übernächsten. Niemand traut sich, ihn anzufassen.', [
+      ['Prompt strukturieren und versionieren', 'Der Prompt bekommt Kapitel, Versionen und Kommentare. Er sieht fast erwachsen aus.', 'p3 e-3 z-4 b-1'],
+      ['Weitere Regeln ergänzen', 'Jede Regel heilt einen Fehler und schafft einen neuen. Ein bewährtes Modell.', 'p5 z4 e-2'],
+      ['Alles streichen und neu anfangen', 'Der neue Prompt hat zwei Zeilen. Die KI wirkt befreit. Und unvorhersehbar.', 'p4 z3 t-1 b-1']
+    ], { scen: ['ai'], ph: 'b' });
+  E('ai_bias', 'sec', 'Die KI bevorzugt Dienstage',
+    'Die Auswertung zeigt: Bewerbungen, die dienstags eingehen, werden systematisch besser bewertet. Niemand hat das beabsichtigt, aber alle finden es faszinierend.', [
+      ['Verzerrung analysieren und beheben', 'Die Ursache steckt in den Trainingsdaten. Der Fix kostet Zeit und Nerven.', 'p2 b-4 e-4 z-5 t2'],
+      ['Ergebnisse manuell nachprüfen', 'Jede Entscheidung bekommt zwei Augenpaare. Und einen Kaffee.', 'p3 e-5 z-2 b-1'],
+      ['Als „interessante Eigenheit“ dokumentieren', 'Die Eigenheit ist dokumentiert. Die Revision wird sie lesen.', 'p5 z4 t-2', 'securityRiskAccepted']
+    ], { scen: ['ai'], ph: 'b' });
+  E('ai_plan', 'time', 'Die KI hat Ideen zum Projektplan',
+    'Die KI hat unaufgefordert einen eigenen Projektplan erstellt. Er ist 40 % kürzer, enthält keinerlei Puffer und heißt „Plan Z“.', [
+      ['Den Plan genau prüfen', 'Der Plan ist teilweise brillant, teilweise absurd. Das Team sortiert fleißig.', 'p4 e-3 z-2 b-1'],
+      ['Ignorieren', 'Die KI sendet den Plan weiter an alle. Auch an den Sponsor.', 'p2 t-4 z3'],
+      ['Die KI als Planungsassistenz einsetzen', 'Die KI plant jetzt mit. Und kommentiert. Und hat dabei erstaunlich recht.', 'p5 z3 t1 b-2']
+    ], { scen: ['ai'], ph: 'b' });
+  E('ai_leak', 'sec', 'Vertrauliches im Chatfenster',
+    'Mitarbeitende kopieren Verträge und Personallisten in ein öffentliches KI-Chatfenster, „um schneller zu sein“. Es war sehr effektiv. Und sehr öffentlich.', [
+      ['Sofort Regeln und Schulung', 'Es gibt eine Regel, eine Schulung und eine Wand mit Beispielen. Es hilft.', 'p2 b-3 e-3 z-5 t2'],
+      ['Interne KI-Alternative anbieten', 'Die interne Lösung ist langsamer, aber diskret. Sie findet Anhänger.', 'p4 b-5 z-3 t2'],
+      ['Stillschweigend dulden', 'Die Daten sind jetzt in der Cloud. Spätestens bei der Revision wird es spannend.', 'p6 z5 t-3', 'securityRiskAccepted']
+    ], { scen: ['ai'], ph: 'b' });
+
+  E('ai_measure', 'sec', 'Wie misst man „klug“?',
+    'Zur Abnahme braucht es Kriterien. Der Fachbereich schlägt vor: „Die Antworten sollen sich richtig anfühlen.“ Die Qualitätssicherung wird blass.', [
+      ['Messbare Testfälle definieren', 'Es gibt 400 Testfälle, 12 Kennzahlen und einen Zahlenstreit. Immerhin eine Basis.', 'p3 b-3 e-4 z-5 t2'],
+      ['Stichprobenartig bewerten lassen', 'Zehn Leute, hundert Antworten, 34 Meinungen.', 'p4 e-2 z-1 b-1'],
+      ['Nach Gefühl abnehmen', 'Abgenommen! Das Gefühl war gut. Die Zahlen schweigen.', 'p7 z5 t1', 'testsSkipped']
+    ], { scen: ['ai'], ph: 'c' });
+  E('ai_demo', 'stake', 'Die Live-Demo vor dem Vorstand',
+    'Die Demo ist in zehn Minuten. Die KI hat gestern Abend noch eigenständig „Updates“ eingespielt. Sie verspricht, das Beste zu geben.', [
+      ['Aufgezeichnete Demo zeigen', 'Die Aufzeichnung ist sehr gut. Der Vorstand fragt, ob es auch live geht.', 't1 p3 z-2'],
+      ['Live demonstrieren', 'Die KI überrascht. Meistens positiv. Ein Satz ist … kreativ.', 'p6 t4 z3 e-3'],
+      ['Die Demo verschieben', 'Verschoben. Der Vorstand wirkt nicht beeindruckt.', 'p1 t-5 z-2 e2']
+    ], { scen: ['ai'], ph: 'c' });
+  E('ai_explain', 'sec', 'Warum hat sie das entschieden?',
+    'Ein Kunde fragt, warum die KI seinen Antrag abgelehnt hat. Die KI antwortet ausführlich und selbstbewusst. Die Begründung ist falsch. Aber sehr schön formuliert.', [
+      ['Begründungen nachvollziehbar machen', 'Die KI muss nun ihre Quellen nennen. Sie zeigt auf drei Fußnoten und ein Gedicht.', 'p3 b-4 e-4 z-5 t2'],
+      ['Menschlichen Prüfer vorschalten', 'Der Prüfer bekommt täglich 600 Fälle. Er trägt es mit Würde.', 'p3 e-6 z-2 b-1'],
+      ['Entscheidung verteidigen', 'Die Verteidigung klingt überzeugend. Der Kunde schreibt an den Anwalt.', 'p4 z5 t-5']
+    ], { scen: ['ai'], ph: 'c' });
+  E('ai_monitor', 'live', 'Wer überwacht die KI im Betrieb?',
+    'Die KI ist produktiv. Wer prüft, ob sie weiter so arbeitet, wie sie soll? Das Betriebsteam: „Wir dachten, das macht die KI selbst.“', [
+      ['Überwachung und Alarme einrichten', 'Dashboard, Schwellenwerte, Alarmierung. Die KI sendet sich selbst Statusberichte. Auch das.', 'p3 b-4 e-3 z-4 t1'],
+      ['Wöchentliche Stichproben', 'Jeden Freitag werden 50 Antworten geprüft. Die KI sieht dem Freitag gelassen entgegen.', 'p4 e-2 z-1'],
+      ['Der KI vertrauen', 'Vertrauen ist schön. Die Revision nennt es „Verzicht auf Kontrolle“.', 'p6 z5 t1']
+    ], { scen: ['ai'], ph: 'c' });
+  E('ai_takeover', 'team', 'Die KI bietet an, das Projekt zu Ende zu führen',
+    'Die KI schlägt vor, das Projekt allein abzuschließen. Sie habe „Kapazitäten“ und „keinen Urlaub“. Das Team ist hin- und hergerissen.', [
+      ['Freundlich dankend ablehnen', 'Die KI akzeptiert. Sie wirkt enttäuscht, aber das kann nur ein Eindruck sein.', 'p3 t1 z-2 e1'],
+      ['Aufgaben gezielt delegieren', 'Die KI übernimmt Protokolle, Tests und Statusberichte. Sehr gewissenhaft. Fast zu gewissenhaft.', 'p6 e4 z3 b-2'],
+      ['Die KI machen lassen', 'Die KI liefert. Alle sind begeistert. Bis auf den Abteilungsleiter, den sie freundlich in „Wiedervorlage“ verschoben hat.', 'p9 z7 t-4 e3']
+    ], { scen: ['ai'], ph: 'c' });
+
+  /* ===== The Impossible Go-Live ===== */
+  E('imp_mvp', 'scope', 'Was darf weg?',
+    'Das Datum steht. Der Umfang auch. Beides passt nicht zusammen. Im Workshop ist jede Funktion „ein Muss“, auch der Dunkelmodus für die Kantine.', [
+      ['Minimal lauffähiges Produkt festlegen', 'Fünf Funktionen sind übrig. Vier Abteilungen schweigen beleidigt.', 'p6 t-5 z-3 e-1'],
+      ['Alles behalten, Tempo erhöhen', 'Das Team nickt. Dann sieht es den Zeitplan. Dann nickt es wieder.', 'p8 e-8 z6 b-2', 'teamOverloaded'],
+      ['Funktionen in Wellen liefern', 'Welle 1 zum Termin, Welle 2 „kurz danach“. Eine gewagte Zeitform.', 'p5 t-2 z1 b-3']
+    ], { scen: ['golive'], ph: 'a' });
+  E('imp_manmonth', 'team', 'Mehr Leute für weniger Zeit',
+    'Der Lenkungskreis löst das Problem klassisch: „Gebt dem Projekt noch zehn Leute.“ Sie beginnen morgen. Sie kennen das Projekt nicht. Sie haben Fragen.', [
+      ['Zehn Leute einsetzen', 'Das Team verbringt eine Woche mit Erklären. Dann sind alle gleich ratlos, aber zu mehreren.', 'p3 e-6 b-6 z4'],
+      ['Zwei gezielt dazuholen', 'Zwei Leute, klare Aufgaben, erstaunlich nützlich.', 'p5 b-4 e-1 z-1 t1'],
+      ['Beim Team bleiben', 'Das Team bleibt. Der Lenkungskreis zeigt sich enttäuscht von der Mathematik.', 'p4 t-3 e-3 z1']
+    ], { scen: ['golive'], ph: 'a' });
+  E('imp_backwards', 'time', 'Der Rückwärtsplan',
+    'Der Plan wurde vom Go-live rückwärts gerechnet. Ergebnis: Das Projekt hätte vor drei Wochen starten müssen. Ein Planer fragt, ob man das nicht einfach so lässt.', [
+      ['Einen realistischen Plan aufstellen', 'Der realistische Plan ist deprimierend. Aber er stimmt.', 'p3 t-3 z-3 e-2'],
+      ['Aufgaben parallelisieren, wo möglich', 'Mehr Pfeile, mehr Abhängigkeiten, mehr Besprechungen.', 'p7 z4 e-5 b-2'],
+      ['Den Plan so lassen und hoffen', 'Hoffnung ist ein sehr zäher Projektstandard.', 'p5 z5 t2']
+    ], { scen: ['golive'], ph: 'a' });
+  E('imp_press', 'stake', 'Der Pressesprecher möchte Screenshots',
+    'Die Pressestelle wünscht für die Kampagne „ein paar Screenshots vom neuen System“. Das neue System hat bisher einen Login. Er funktioniert nicht.', [
+      ['Mockups bauen', 'Das Mockup sieht fantastisch aus. Kritik wird nicht erwartet, aber kommt.', 'p3 t5 z3 e-3'],
+      ['Ehrlich sagen, was es gibt', 'Ehrlichkeit ist selten in der Kommunikation, daher wirkt es besonders.', 't-3 z-3 p3 e1'],
+      ['Platzhalter-Screenshots aus der Demo-Version', 'Die Screenshots zeigen eine Funktion, die erst in Welle 3 kommt. Oder nie.', 'p5 t3 z5']
+    ], { scen: ['golive'], ph: 'a' });
+  E('imp_risk', 'stake', 'Das Risikoregister mit einem Eintrag',
+    'Im Risikoregister steht genau ein Risiko: „Terminverzug“. Eintrittswahrscheinlichkeit: „gering“. Maßnahme: „Termin einhalten“.', [
+      ['Risiken ehrlich sammeln', 'Das Register hat jetzt 37 Einträge. Das Projekt wirkt plötzlich realistischer.', 'p2 t-3 z-5 e-2'],
+      ['Die drei größten Risiken managen', 'Drei Risiken, drei Verantwortliche, drei Mails. Es wirkt.', 'p4 z-3 e-2 b-1'],
+      ['Eintrag „gering“ in „sehr gering“ ändern', 'Mathematisch gesehen eine Verbesserung. Praktisch ein Mutmacher.', 'p3 t4 z4']
+    ], { scen: ['golive'], ph: 'a' });
+
+  E('imp_weekend', 'team', 'Freiwillige Wochenendarbeit',
+    'Die Wochenendarbeit ist „selbstverständlich freiwillig“. Wer nicht freiwillig kommt, wird freundlich daran erinnert, wie freiwillig das ist.', [
+      ['Wochenende freihalten', 'Das Team erholt sich. Der Zeitplan atmet nicht ganz so ruhig.', 'e8 p2 t-2 z1'],
+      ['Gestaffelt arbeiten mit Ausgleichstagen', 'Wer samstags kommt, hat mittwochs frei. Das Konzept funktioniert, solange niemand zählt.', 'p5 e-2 b-3 z-1'],
+      ['Alle kommen, mit Pizza', 'Der Pizzakarton ist das Symbol des Projekts. Auch der Leere.', 'p8 e-9 z5 b-1', 'teamOverloaded']
+    ], { scen: ['golive'], ph: 'b' });
+  E('imp_vendor', 'time', 'Der Lieferant liefert „bald“',
+    'Eine zentrale Komponente soll am Montag kommen. Der Lieferant bestätigt „Montag, vermutlich“. Letzte Woche war es „Freitag, definitiv“.', [
+      ['Eskalieren und Vertragsstrafe androhen', 'Der Lieferant liefert. Das Lächeln des Account-Managers ist eingefroren.', 'p4 t-4 z-1 b1'],
+      ['Eigene Notlösung entwickeln', 'Die Notlösung steht nach vier Tagen. Der Lieferant liefert am fünften.', 'p5 b-5 e-5 z3'],
+      ['Alternativen einplanen und warten', 'Zwei Pläne, ein Warten, ein Kaffee. Montag kommt. Vielleicht.', 'p2 z2 e2 t-1']
+    ], { scen: ['golive'], ph: 'b' });
+  E('imp_integration', 'tech', 'Der erste Gesamtlauf',
+    'Zum ersten Mal laufen alle Komponenten zusammen. Es funktioniert. Genauer: Das System startet, zeigt eine Fehlermeldung an und beendet sich in Würde.', [
+      ['Fehler gezielt bündeln und beheben', 'Eine Woche Fehlersuche. Danach läuft alles. Meistens.', 'p4 e-5 z-4 b-2'],
+      ['Nur die gröbsten Fehler beheben', 'Die gröbsten Fehler sind fort. Die feinen nutzen die Ruhe.', 'p6 z3 e-3'],
+      ['Fehlermeldung freundlicher formulieren', 'Es heißt jetzt „Wir arbeiten dran“. Das ist beeindruckend ehrlich.', 'p3 z4 t2']
+    ], { scen: ['golive'], ph: 'b' });
+  E('imp_triage', 'sec', 'Fehler-Triage mit 400 offenen Punkten',
+    'Im Fehlerverfolgungssystem stehen 400 offene Punkte, davon 80 als „kritisch“, 140 als „hoch“ und einer als „Glaubensfrage“.', [
+      ['Nur Blocker bis zum Go-live beheben', 'Blocker sind sehr gut definiert, wenn man 100 Minuten diskutiert hat.', 'p6 z2 e-4 t-1'],
+      ['Alle kritischen und hohen beheben', 'Die Qualität steigt, der Zeitplan seufzt. Zweimal.', 'p3 z-4 e-6 b-3'],
+      ['Prioritäten neu zählen', 'Aus „kritisch“ wird „wichtig“. Aus „wichtig“ wird „normal“. Aus Normalität wird Hoffnung.', 'p5 z5 t2', 'testsSkipped']
+    ], { scen: ['golive'], ph: 'b' });
+  E('imp_sponsor_visit', 'stake', 'Der Sponsor schaut „nur kurz“ vorbei',
+    'Der Sponsor möchte „einfach mal zuschauen“. Er steht jetzt im Teamraum. Seit zwei Stunden. Er kommentiert Code.', [
+      ['Freundlich durch den Stand führen', 'Der Sponsor ist beeindruckt vom Lärm. Und von der Pizza.', 't4 e-3 z2 p2'],
+      ['Höflich zum Lenkungskreis bitten', 'Er geht. Er schickt später 14 Anmerkungen.', 'p4 t-1 z-1 e1'],
+      ['Ihn in den Test einbinden', 'Er findet drei Fehler. Er ist stolz. Er schreibt es allen.', 'p5 t6 z-2 e-2']
+    ], { scen: ['golive'], ph: 'b' });
+
+  E('imp_gonogo', 'live', 'Die Go/No-Go-Runde',
+    'Die Runde tagt. Alle sagen „Go“ mit dem Gesichtsausdruck von Menschen, die „No“ meinen. Das Protokoll hält fest: „Go, mit Vorbehalt.“ Der Vorbehalt ist lang.', [
+      ['Offen mit „No-Go“ stimmen', 'Der Mut wird bemerkt. Und zitiert. Und diskutiert.', 't-6 z-4 p2 e2'],
+      ['Go mit Risikoliste', 'Go. Und eine Liste mit Dingen, die jetzt alle wissen und niemand sagt.', 'p6 z3 t1 b-1'],
+      ['Go ohne Diskussion', 'Go. Die Stimmung ist angespannt, aber effizient.', 'p9 z6 t2 e-3', 'goLiveAccelerated']
+    ], { scen: ['golive'], ph: 'c' });
+  E('imp_rehearsal', 'live', 'Die Generalprobe',
+    'Die Generalprobe ist angesetzt. Sie dauert acht Stunden. Das Team hat sieben. Der Ausgang wird von der Realität kommentiert.', [
+      ['Generalprobe komplett durchführen', 'Die Generalprobe offenbart 12 Pannen. Alle sind nun bekannt. Alle sind klein. Fast.', 'p3 e-5 z-6 b-2 t1'],
+      ['Verkürzte Probe mit kritischen Pfaden', 'Der Kern funktioniert. Der Rest ist optimistisch.', 'p5 z-1 e-2'],
+      ['Probe streichen', 'Streichen ist schnell. Ein Märchen, das an der Wirklichkeit scheitert.', 'p7 z5 t-1 e1', 'testsSkipped']
+    ], { scen: ['golive'], ph: 'c' });
+  E('imp_launch', 'live', 'Der Launch-Tag',
+    'Der Go-live läuft. Nach 20 Minuten sind 3.000 Anwender gleichzeitig im System, geplant waren 800. Der Server meldet „freundlich überfordert“.', [
+      ['Kapazität kurzfristig erweitern', 'Die Cloud wächst. Die Rechnung auch. Die Anwender nicht mehr genervt.', 'p5 b-6 e-3 z-3 t3'],
+      ['Zugang in Wellen freischalten', 'Warteschlange mit Wartemusik. Nach zwei Stunden alle drin.', 'p4 t-2 e-3 z-1'],
+      ['Betrieb weiterlaufen lassen', 'Das System ächzt und läuft. Die Anwender wählen Geduld.', 'p6 z5 t-3 e-1']
+    ], { scen: ['golive'], ph: 'c' });
+  E('imp_apology', 'stake', 'Die zweite Pressemitteilung',
+    'Es braucht eine Pressemitteilung zur „kleinen Verzögerung“. Die Pressestelle hat die Überschrift „Startschwierigkeiten als Erfolgsfaktor“ vorbereitet.', [
+      ['Ehrlich informieren', 'Die Mitteilung ist klar. Die Reaktionen auch. Man merkt sich Ehrlichkeit.', 't2 z-3 p2 e-1'],
+      ['Positive Wendungen finden', 'Aus „Panne“ wird „Lernmoment“. Die Mitteilung ist gelungen. Das Wort „Lernmoment“ nicht.', 't3 z3 p3 e-2'],
+      ['Keine Mitteilung veröffentlichen', 'Keine Mitteilung ist auch eine Mitteilung. Eine sehr laute.', 'p3 t-6 z2']
+    ], { scen: ['golive'], ph: 'c' });
+  E('imp_postmortem', 'live', 'Tag zwei nach dem Go-live',
+    'Das System läuft. Die Anwender melden 214 Probleme. Das Team schwebt zwischen Triumph und Erschöpfung. Jemand fragt: „Und jetzt?“', [
+      ['Hypercare-Plan starten', 'Feste Ansprechpartner, tägliche Auswertung, ein Wochenplan. Es entsteht Ruhe.', 'p4 e-4 z-5 b-3 t3'],
+      ['Teampause einlegen', 'Eine Pause, ein Ausflug, ein Neustart. Das Projekt ruht, aber atmet.', 'e10 p1 z2 t1'],
+      ['Direkt zum nächsten Projekt', 'Das nächste Projekt wartet. Das Team auch. Es schaut aus dem Fenster.', 'p3 e-6 z4 t-2']
+    ], { scen: ['golive'], ph: 'c' });
+
+  /* ===== Allgemeine Ereignisse nach Projektphase ===== */
+  /* Projektstart */
+  E('start_charter', 'scope', 'Der Projektauftrag auf einer Serviette',
+    'Der Projektauftrag besteht aus einem Satz: „Mach was Digitales, aber bitte günstig.“ Der Sponsor fand ihn „sehr präzise“.', [
+      ['Auftrag schriftlich schärfen', 'Aus einem Satz werden vier Seiten. Der Sponsor unterschreibt. Sicherheitshalber ohne zu lesen.', 'p3 t1 z-4 e-2 b-1'],
+      ['Mit der Serviette starten', 'Die Serviette ist sehr schön. Das Ziel bleibt nebulös.', 'p6 z5 t2'],
+      ['Ziele im Kick-off klären', 'Im Kick-off werden Ziele gesammelt. Es sind 31. Mindestens 12 widersprechen sich.', 'p4 t2 e-3 z-1']
+    ], { ph: 'a' });
+  E('start_kickoff', 'stake', 'Das Kick-off mit 40 Gästen',
+    'Zum Kick-off sind 40 Menschen eingeladen, davon 31 „nur zur Info“. Es gibt Brezeln. Die Brezeln sind der Höhepunkt.', [
+      ['Kurz und fokussiert', 'Zehn Minuten Ziele, zehn Minuten Fragen, danach Brezel. Perfekte Dramaturgie.', 'p3 t3 e-1 z-2'],
+      ['Große Vision mit Folien', 'Die Vision hat 60 Folien. Zwei Menschen schlafen ein. Einer davon ist der Sponsor.', 't6 e-4 z3 p1'],
+      ['Verschieben, bis alles geklärt ist', 'Es wird nie alles geklärt sein. Das Kick-off wird zum Gerücht.', 'p1 t-3 z2 e2']
+    ], { ph: 'a' });
+  E('start_team', 'team', 'Das Wunschteam und das verfügbare Team',
+    'Gewünscht waren erfahrene Spezialisten. Verfügbar sind: drei Anfänger, ein Praktikant, ein Experte mit 20 % Zeit und ein Teilzeit-Jongleur.', [
+      ['Das Team nehmen, wie es ist', 'Das Team ist jung, wach und enthusiastisch. Mit Fragen. Vielen.', 'p4 e-2 z2 b-1 t1'],
+      ['Mehr Fachleute einfordern', 'Das Anfordern dauert. Drei Wochen später kommen zwei. Sie sind sehr nett.', 'p2 t-3 b-4 z-1 e1'],
+      ['Externe dazuholen', 'Die Externen sind erfahren und teuer. Sie erklären gern. Gegen Aufpreis.', 'p5 b-7 z-2 e2']
+    ], { ph: 'a' });
+  E('start_risk', 'sec', 'Das Risikoregister ist leer',
+    'Im Risikoregister steht nur: „Es gibt keine Risiken, weil wir gut planen.“ Das war der erste Eintrag. Er wurde von der Revision „bemerkenswert“ genannt.', [
+      ['Risiko-Workshop mit dem Team', 'Im Workshop kommen 29 Risiken zusammen. Das Team wirkt erleichtert und erschöpft.', 'p2 e-3 z-5 b-1 t1'],
+      ['Die fünf wichtigsten Risiken notieren', 'Fünf Risiken, fünf Verantwortliche, fünf Mails. Praktisch.', 'p4 z-3 e-1'],
+      ['Das Register später füllen', 'Das Register bleibt leer. Die Risiken füllen sich selbst, ganz ohne Eintrag.', 'p5 z4 t1']
+    ], { ph: 'a' });
+  E('start_budget', 'budget', 'Die Budgetplanung mit Puffer',
+    'Die Planung rechnet knapp. Ein erfahrener Kollege rät: „Rechne einen Puffer ein.“ Der Controller sagt: „Puffer gibt es bei uns nicht.“', [
+      ['Puffer offen ausweisen', 'Der Puffer heißt „Unvorhergesehenes“. Es ist gut, dass er beim Namen genannt wird.', 'b6 t-3 z-3 p1'],
+      ['Puffer in die Positionen verteilen', 'Er ist überall und nirgends. Schätzungen haben plötzlich eine Dehnungsfuge.', 'b3 z-1 t-1 p1'],
+      ['Ohne Puffer planen', 'Ein knappes Budget wirkt mutig. Spätestens im dritten Monat auch laut.', 'b-2 t3 z3 p3']
+    ], { ph: 'a' });
+  E('start_tools', 'tech', 'Excel oder Ticketsystem?',
+    'Das Team streitet, ob die Aufgaben in einem professionellen Ticketsystem oder in einer Excel-Liste mit Farben verwaltet werden. Die Farben haben bereits Fans.', [
+      ['Ticketsystem einführen', 'Das System hat 400 Einstellungen. Nach einer Woche wird sogar eine genutzt.', 'p3 b-3 e-3 z-3 t1'],
+      ['Bei Excel bleiben', 'Excel funktioniert, solange niemand die Zeile 213 sortiert.', 'p5 z3 e1'],
+      ['Nur ein schlankes Kanban-Board', 'Drei Spalten, klare Karten, überraschend viel Ruhe.', 'p4 b-1 z-2 e-1 t1']
+    ], { ph: 'a' });
+  /* Projektmitte */
+  E('mid_slump', 'team', 'Das Motivationsloch der Halbzeit',
+    'Die Anfangsbegeisterung ist verflogen, das Ende noch nicht in Sicht. Im Team wird „nur noch kurz“ der Bildschirm angestarrt.', [
+      ['Meilenstein feiern', 'Ein Zwischenziel wird gefeiert. Es gibt Torte, Applaus und eine Urkunde für „Durchhaltevermögen“.', 'e8 t2 z-3 b-2 p1'],
+      ['Aufgaben neu verteilen', 'Wer Neues machen darf, hat plötzlich Ideen. Wer das Alte behalten darf, auch.', 'p4 e2 z-1 t1'],
+      ['Durchhalteparole', 'Das Poster hängt. Es lächelt unbeeindruckt.', 'p4 e-6 z5 t-1']
+    ], { ph: 'b' });
+  E('mid_review', 'time', 'Die Halbzeit-Bilanz',
+    'Die Hälfte der Zeit ist um. Die Hälfte des Budgets auch. Die Hälfte der Arbeit … lässt sich nicht genau sagen.', [
+      ['Ehrlich Bilanz ziehen', 'Die Bilanz tut weh. Dafür ist sie belastbar.', 't-2 z-4 p3 e-2 b-1'],
+      ['Positiv berichten', 'Der Bericht ist schön. Der Realitätsabgleich steht noch aus.', 't5 z4 p2'],
+      ['Gegensteuern mit Maßnahmenplan', 'Zehn Maßnahmen, zehn Verantwortliche, zehn gute Absichten.', 'p4 e-4 b-3 z-3 t1']
+    ], { ph: 'b' });
+  E('mid_debt', 'tech', 'Die Schulden der Abkürzungen',
+    'Die Abkürzungen aus den ersten Wochen melden sich. Ein Kommentar im Code lautet: „Vorläufig, bitte nicht so lassen. (Stand: Woche 2)“.', [
+      ['Aufräumsprint einlegen', 'Eine Woche Aufräumen. Der Code atmet auf. Der Plan weniger.', 'p1 e-3 z-6 b-2'],
+      ['Schrittweise nebenbei bereinigen', 'Jeder bereinigt, wo er vorbeikommt. Langsam, aber wirkungsvoll.', 'p4 z-2 e-2'],
+      ['Weiterbauen, später zurückzahlen', '„Später“ hat einen Kontostand. Er wächst täglich.', 'p7 z5 e-1']
+    ], { ph: 'b' });
+  /* Projektende */
+  E('end_snag', 'scope', 'Die letzten zehn Prozent',
+    'Das Projekt ist zu 90 % fertig. Das war es seit vier Wochen. Die letzten zehn Prozent haben offenbar ein eigenes Zeitgefühl.', [
+      ['Restpunkte listen und abarbeiten', 'Die Liste hat 83 Punkte. Punkt 83 lautet „Rest“. Das Team arbeitet sie ab, nüchtern und konzentriert.', 'p6 e-4 z-3 b-1 t1'],
+      ['Nur Wichtiges noch machen', 'Wichtig ist, was der Sponsor sieht. Der Rest ist „Phase 2“.', 'p6 z2 t-1 e-1'],
+      ['Auf Perfektion bestehen', 'Perfektion ist ein hübsches Ziel. Es hat nur kein Ende.', 'p3 e-4 z-2 b-3 t2']
+    ], { ph: 'c' });
+  E('end_accept', 'stake', 'Die Abnahme',
+    'Die Abnahme steht an. Der Fachbereich hat einen Prüfkatalog mit 190 Punkten. Er wurde gestern Abend erstmals vollständig an euch geschickt.', [
+      ['Gründlich gemeinsam abnehmen', 'Zwei Tage, 190 Punkte, 14 Anmerkungen. Danach gibt es eine Unterschrift. Stolz.', 'p5 t4 e-4 z-4 b-1'],
+      ['Teilabnahme mit Restpunkten', 'Abgenommen, mit Vorbehalten. Der Vorbehalt hat eine eigene Seite.', 'p5 z2 t1'],
+      ['Auf stillschweigende Abnahme setzen', 'Keine Antwort ist auch eine Abnahme. Der Juristin wird flau.', 'p7 z4 t-4']
+    ], { ph: 'c' });
+  E('end_handover', 'live', 'Die Übergabe an den Betrieb',
+    'Der Betrieb soll das Projektergebnis übernehmen. Er wurde bisher nicht informiert. Er hat eine Frage: „Was ist das?“', [
+      ['Strukturierte Übergabe mit Checkliste', 'Die Checkliste hat 40 Punkte. 38 davon sind erledigt. Das ist Weltrekord.', 'p4 e-3 z-5 t2 b-1'],
+      ['Betriebsteam einarbeiten', 'Zwei Tage gemeinsam am System. Der Betrieb hat plötzlich Respekt.', 'p3 e-3 z-3 t3'],
+      ['Dokumentation per Mail schicken', 'Eine Mail, vier Anhänge, null Antworten.', 'p5 z4 t-3']
+    ], { ph: 'c' });
+  E('end_lessons', 'team', 'Lessons Learned, sehr kurz vor dem Ende',
+    'Der Lessons-Learned-Workshop ist angesetzt. Das Team will nur noch heim. Alle sind sich einig, dass man künftig „vieles anders“ machen sollte.', [
+      ['Workshop ernsthaft durchführen', 'Es werden 22 Erkenntnisse gesammelt. 4 davon werden nie wieder gelesen. Immerhin.', 'p1 e-2 z-4 t2 b-1'],
+      ['Als Kurzrunde mit drei Punkten', 'Drei Punkte, drei Daumen, ein Foto vom Flipchart.', 'p2 e1 z-2'],
+      ['Auf die Schnelle ausfallen lassen', 'Der Workshop fällt aus. Die Fehler freuen sich auf das nächste Projekt.', 'p4 e2 z3']
+    ], { ph: 'c' });
+  E('end_report', 'time', 'Der Abschlussbericht',
+    'Der Abschlussbericht ist fällig. Das Projekt hat sein Ziel „im Wesentlichen“ erreicht. Das Wesentliche wurde noch nicht definiert.', [
+      ['Ehrlich berichten mit Erfolgen und Fehlern', 'Der Bericht ist wahr, fair und etwas mutig. Die Kollegen lesen ihn. Zweimal.', 't3 z-4 p2 e-2'],
+      ['Schönen Bericht schreiben', 'Der Bericht ist strahlend. Er beschreibt ein Projekt, das nicht ganz deines war.', 't5 z4 p3 e-2'],
+      ['Nur Zahlen und Fakten, ohne Bewertung', 'Neutral, sauber, ohne Haltung. Niemand hat Einwände. Niemand hat Fragen.', 'p3 z-1 t1 e-1']
+    ], { ph: 'c' });
+  E('end_next', 'stake', 'Das nächste Projekt klopft an',
+    'Kaum zeigt sich das Ende, steht die Chefetage in der Tür: „Du hast da doch Erfahrung. Wir hätten da noch ein kleines Projekt.“', [
+      ['Freundlich auf später vertrösten', 'Du bekommst einen Termin für ein Gespräch über ein Gespräch.', 'p4 e1 t-1 z-1'],
+      ['Zusagen und parallel starten', 'Zwei Projekte, ein Kopf, null Pausen. Das Wort „parallel“ klingt plötzlich anders.', 'p6 e-7 z5 t3'],
+      ['Erst abschließen, dann Neues planen', 'Erst abschließen. Das Neue wartet. Es hat Geduld, bis es nervt.', 'p5 t-2 z-3 e1']
+    ], { ph: 'c' });
+
+  /* ===== Phasenzuordnung der bisherigen Ereignisse (a = Start, b = Mitte, c = Ende) =====
+     Ereignisse ohne Eintrag (z. B. Folgeereignisse und Zombie-Ereignisse) gelten in jeder Phase. */
+  (function () {
+    var PH = {
+      scope_wishlist: 'a', scope_workshop: 'a', scope_hallway: 'ab', scope_prio1: 'ab', scope_pivot: 'b', scope_small: 'ab',
+      bud_cut: 'ab', bud_license: 'ab', bud_consult: 'ab', bud_freeze: 'bc', bud_overtime: 'bc', bud_bonus: 'bc',
+      time_deadline: 'bc', time_traffic: 'bc', time_holiday: 'b', time_estimate: 'ab', time_dependency: 'ab', time_parallel: 'ab',
+      stake_meeting: 'ab', stake_presentation: 'ab', stake_steering: 'ab', stake_expect: 'bc', stake_sponsor: 'ab', stake_praise: 'bc',
+      tech_interface: 'ab', tech_doc2008: 'a', tech_review: 'ab', tech_untouchable: 'ab', tech_arch: 'a', tech_data: 'bc', tech_patch: 'bc',
+      team_vacation: 'bc', team_conflict: 'ab', team_newbie: 'ab', team_hero: 'b', team_quit: 'bc',
+      sec_pentest: 'bc', sec_testplan: 'bc', sec_privacy: 'ab', sec_password: 'ab', sec_audit: 'bc',
+      live_friday: 'bc', live_training: 'bc', live_rollback: 'bc', live_hotline: 'bc', live_cutover: 'bc', live_users: 'bc', live_handbook: 'bc',
+      erp_custom: 'ab', erp_process: 'a', leg_cobol: 'ab', leg_batch: 'b', digi_paper: 'a', digi_scan: 'ab',
+      ai_halluc: 'bc', ai_data: 'a', imp_date: 'a', imp_skip: 'bc'
+    };
+    P.EVENTS.forEach(function (ev) { if (PH[ev.id]) { ev.cond.ph = PH[ev.id]; } });
+  })();
+
   /* ---------- Humorvolle Meldungen ---------- */
   var M = {
     calm: ['Das Büro riecht nach frischem Kaffee und unrealistischen Zeitplänen.', 'Alles im grünen Bereich. Das ist verdächtig.', 'Das Team lächelt. Noch.', 'Die Statusampel ist grün. Niemand traut ihr.'],
@@ -977,9 +1563,17 @@ var PZA = PZA || {};
     return s;
   }
 
+  /* Projektphase nach Anteil der Laufzeit: a = Start (bis 30 %), b = Mitte (bis 70 %), c = Ende.
+     Gilt für 20 und 16 Wochen gleich: 20 Wochen = 1-6 / 7-14 / 15-20, 16 Wochen = 1-5 / 6-11 / 12-16. */
+  P.phaseOf = function (week, total) {
+    var f = total > 1 ? (week - 1) / (total - 1) : 0;
+    return f < 0.3 ? 'a' : (f < 0.7 ? 'b' : 'c');
+  };
+
   function eligible(ev, g) {
     var c = ev.cond, s = g.stats;
     if (c.scen && c.scen.indexOf(g.scenario) < 0) { return false; }
+    if (c.ph && c.ph.indexOf(P.phaseOf(g.week, g.weeksTotal)) < 0) { return false; }
     if (c.minWeek && g.week < c.minWeek) { return false; }
     if (c.maxWeek && g.week > c.maxWeek) { return false; }
     if (c.minZ !== undefined && s.zombie < c.minZ) { return false; }
@@ -1009,7 +1603,7 @@ var PZA = PZA || {};
       if (follow) { w = 20 + 30 * Math.max(0, g.week - g.flags[ev.cond.flag] - (ev.cond.after || 0)); }
       else {
         w *= (sc.bias[ev.cat] || 1);
-        if (ev.cond.scen) { w *= 2.5; }
+        if (ev.cond.scen) { w *= 4; }
         if (ev.cond.minZ !== undefined) { w *= 1.5; }
         if (lastEv && lastEv.cat === ev.cat) { w *= 0.35; }
       }
